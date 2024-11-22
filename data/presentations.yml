@@ -1,0 +1,70 @@
+name: Presentations
+source:
+
+  - title: Nextcloud - Did you know?
+    summary: Over the years, Nextcloud became a powerful content collaboration platform. Even long-time Nextcloud users often overlook many of the (often) small but really useful features. In order to change this, it was time for a "Nextcloud - Did you know?" talk.
+    date: 2023
+    location: Bolzano (SFSCon)
+    image: 2023-11-10 Nextcloud - did you know.png
+    slides: 2023-11-10 Nextcloud - did you know.pdf
+    language: en
+
+  - title: Nextcloud Hub
+    summary: A introduction about the current state of Nextcloud given at RigaComm with the sub-title "Your complete GDPR compliant content collaboration platform"
+    date: 2023
+    location: Riga
+    image: 2023-10-07 - rigacomm.png
+    slides: 2023-10-07 - rigacomm.pdf
+    language: en
+
+  - title: The next 40 years of Free Software
+    summary: The talk was given at the GNU 40th Anniversary. I was pleased to be invited as the only representative of a Free Software company. The talk gives a positive outlook for the future and shows how new challenges can be solved by using Nextcloud and the latest development in the area of AI as an exemple. 
+    date: 2023
+    location: Bienne
+    image: 2023-09-27 - GNU 40.png
+    slides: 2023-09-27 - GNU 40.pdf
+    language: en
+
+  - title: Nextcloud Talk
+    summary: Real-time commuinication in a file sync&share environment. Nextcloud envolved from a file sync & share solution to a full featured but still modular collaboration platform. Nextcloud Talk is a component which becomes more and more popular and enables Nextcloud users to perform 1:1 or group chats, video and audio calls. This presentation gives a introduction to the latest version of Nextcloud Talk, released together with Nextcloud 18 
+    date: 2003
+    location: Copenhagen, Sweden (CS3)
+    image: 2022-03-07 - Nextcloud Talk.png
+    slides: 2022-03-07 - Nextcloud Talk.pdf
+    language: en
+
+  - title: New Challenges for Free Software business models
+    summary: Different Free Software business models evolved over the past and the most successful are threaten these days by the raise of IaaS providers. What does this mean for the future of economical success of Free Software? 
+    date: 2019
+    location: Bolzano (SFSCon)
+    image: 2019-11-16 - New Challenges for Free Software business models.png
+    slides: 2019-11-16 - New Challenges for Free Software business models.pdf
+    article: /articles/2019/11/17/new-challenges-for-free-software-business-models/
+    language: en
+
+  - title: Freie Software - Eine Einführung
+    summary: In diesem Wintersemester organisiert die Hochschulgruppe “Freie Software und Freies Wissen Dresden” die Ringvorlesung “Freie Software und Freies Wissen als Beruf” an der HTW Dresden. Im Rahmen dieser Vorlesung wurde ich eingeladen eine Einführung in die Geschichte und Philosophie der Freien Software zu halten.
+    date: 2018
+    location: Dresden
+    image: 2018-10-17 - Freie Software - Eine Einführung.png
+    slides: 2018-10-17 - Freie Software - Eine Einführung.pdf
+    article: /articles/2018/10/17/eine-einführung-in-freie-software/
+    language: de
+
+  - title: Software Freedom in the Cloud
+    summary: This is part of my day-to-day job but I also work on this project and on various apps in my spare time.
+    date: 2018
+    location: Strasbourg (RMLL)
+    image: 2018-07-07 - software-freedom-in-the-cloud.png
+    slides: 2018-07-07 - software-freedom-in-the-cloud.pdf
+    article: /articles/2017/11/14/software-freedom-in-the-cloud/
+    language: en
+
+  - title: Digitale Abhängigkeit vermeiden
+    summary: Wie kann man mit Freier Software nachhaltig für eine gute Bildung und eine starke und unabhängige Wirtschaft sorgen, dass war mein Thema auf den Fellbacher Weltwochen
+    date: 2017
+    location: Fellback
+    image: 2017 - Fellbacher Weltwochen.png
+    slides: 2017 - Fellbacher Weltwochen.pdf
+    article: /articles/2017/09/22/freie-software-auf-den-fellbacher-weltwochen/
+    language: de

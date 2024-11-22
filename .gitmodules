@@ -1,0 +1,3 @@
+[submodule "themes/schiessle.eu-theme"]
+	path = themes/schiessle.eu-theme
+	url = git@codeberg.org:bjoern/schiessle.eu-theme.git

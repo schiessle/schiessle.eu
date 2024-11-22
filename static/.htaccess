@@ -1,0 +1,5 @@
+RewriteEngine On
+ErrorDocument 404 "/404.html"
+RewriteRule ^.well-known/host-meta(.*)$ https://mastodon.schiessle.org/.well-known/host-meta$1 [L,R=301]
+RewriteCond %{HTTP_HOST} !^www\.schiessle\.org
+RewriteRule (.*) https://www\.schiessle\.org/$1 [L,R=301]

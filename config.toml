@@ -1,0 +1,141 @@
+baseurl = "https://www.schiessle.eu/"
+title = "Björn Schießle - I came for the code but stayed for the freedom"
+theme = "schiessle.eu-theme"
+copyright = "Creative Commons Attribution-ShareAlike 4.0 International License."
+
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = true
+
+
+[languages]
+  [languages.de]
+    contentDir = 'content/de'
+    disabled = false
+    languageCode = 'de-DE'
+    languageDirection = 'ltr'
+    languageName = 'de'
+    title = 'Björn Schießle'
+    weight = 1
+    [languages.de.params]
+      subtitle = 'Referenz, Tutorials und Erklärungen'
+      description = "Ein paar Gedanken zu Politik, Gesellschaft und Technologie"
+      
+    ## Main Menu
+    [[languages.de.menu.main]]
+      name = "Blog"
+      weight = 100
+      identifier = "articles"
+      url = "/de/articles/"
+    [[languages.de.menu.main]]
+      name = "Vorträge"
+      weight = 100
+      identifier = "speaking"
+      url = "/de/presentations"
+    [[languages.de.menu.main]]
+      name = "Veröffentlichungen"
+      identifier = "publications"
+      weight = 200
+      url = "/de/publications/"
+    [[languages.de.menu.main]]
+      name = "Kontakt"
+      weight = 300
+      identifier = "contact"
+      url = "/de/contact/"
+    [[languages.de.menu.main]]
+      name = "🇩🇪 / 🇬🇧"
+      weight = 400
+      identifier = "en"
+      url = "/en/"
+    [languages.de.params.social]
+      Mastodon      = "https://gruene.social/@bjoern"
+      RSS           = "/de/articles/index.xml"
+  [languages.en]
+    contentDir = 'content/en'
+    disabled = false
+    languageCode = 'en-US'
+    languageDirection = 'ltr'
+    languageName = 'en'
+    title = 'Björn Schießle'
+    weight = 2
+    [languages.en.params]
+      subtitle = 'Reference, Tutorials, and Explanations'
+      description = "My random thoughts about politics, society and technology"
+    ## Main Menu
+    [[languages.en.menu.main]]
+      name = "Blog"
+      weight = 100
+      identifier = "articles"
+      url = "/en/articles/"
+    [[languages.en.menu.main]]
+      name = "Speaking"
+      weight = 100
+      identifier = "speaking"
+      url = "/en/presentations"
+    [[languages.en.menu.main]]
+      name = "Publications"
+      identifier = "publications"
+      weight = 200
+      url = "/en/publications/"
+    [[languages.en.menu.main]]
+      name = "Contact"
+      weight = 300
+      identifier = "contact"
+      url = "/en/contact/"
+    [[languages.en.menu.main]]
+      name = "🇩🇪 / 🇬🇧"
+      weight = 400
+      identifier = "de"
+      url = "/de/"
+    [languages.en.params.social]
+      RSS           = "/en/articles/index.xml"
+
+[permalinks]
+articles = "/articles/:year/:month/:day/:slug"
+
+[author]
+    name = "Björn Schießle"
+    email = "bjoern@schiessle.org"
+    bio= "Active in the [Free Software](https://fsfe.org/about/basics/freesoftware) movement since 1995.<br> Long-term volunteer at [FSFE](https://fsfe.org) and member of the General Assembly.<br>Co-founder and PreSales-Lead of [Nextcloud](https://nextcloud.com).<br>"
+    avatar = "profile.jpg"
+    frontimage = "frontimage.jpg"
+    fediverse = "@bjoern@mastodon.social"
+    #motivation="These are the core values that guide my daily decisions and actions. "
+
+[outputs]
+   home = ["HTML","RSS","JSON"]
+
+
+[markup.goldmark.renderer]
+    unsafe= true
+
+[params]
+  blogHeaderImage = ""
+  custom_css = ['css/custom.css', 'css/mastodon-timeline.min.css']
+  custom_js  = ['js/mastodon-timeline.umd.js', 'js/embed-mastodon.js']
+
+[params.comments]
+  issoBaseUrl="https://softwarefreedom.rocks/isso"
+
+[taxonomies]
+tag = "tags"
+category = "categories"
+series = "series"
+
+[params.social]
+  Mastodon      = "https://mastodon.social/@bjoern"
+  LinkedIn      = "schiessle"
+
+  CommentsProvider = "https://mastodon.schiessle.org/@blog"
+  Webmentions = true
+
+[params.social.share]
+  GNUSocial  = true
+  Diaspora   = true
+  Mastodon   = true
+  Twitter    = true
+  Reddit     = true
+  HackerNews = true
+  Facebook   = false
+  GooglePlus = false
+
+
