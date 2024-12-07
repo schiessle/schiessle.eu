@@ -14,7 +14,7 @@ tags:
   - OpenSource
   - terminology
   - fsfe
-
+aliases: /articles/2012/05/11/free-software-open-source-foss-floss-same-same-but-different/
 ---
 There are two major terms connected to software you can freely use, study, share and improve: Free Software and Open Source. Based on them you can also find different combinations and translations like FOSS, Libre Software, FLOSS and so on. Reading articles about Free Software or listening to people involved in Free Software often raises the question: Why do they use one term or another and how they differ from each other?
 

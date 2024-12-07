@@ -8,7 +8,7 @@ categories:
   - deutsch
 tags:
   - swpat
-
+aliases: /articles/2007/12/09/amazon-patent-aufgehoben/
 ---
 Der Förderverein für eine Freie Informationelle Infrastruktur ([FFII][1]) hatte vor dem Europäischen Patentamt (EPA) Einspruch gegen das Patent zur Online-Geschenkbestellung ([EP0927945][2]) von Amazon eingelegt. Das Patent wurde 2003 erteilt. Letztlich beschreibt das Patent eine ganz normale Online Bestellung wie sie in fast jedem Online-Shop durchgeführt wird, mit dem Unterschied, dass der Besteller die Ware als Geschenk an einen anderen Empfänger verschicken lässt.
 

@@ -1,11 +1,16 @@
-+++
-date = "2023-07-04T08:00:00+02:00"
-categories = ["english"]
-type = "post"
-tags = ["Nextcloud", "openid"]
-title = "Nextcloud and OpenID-Connect"
-headerImage = "nextcloud.png"
-+++
+---
+date: 2023-07-04T08:00:00+02:00
+categories: ["english"]
+type: "post"
+tags: ["Nextcloud", "openid"]
+title: "Nextcloud and OpenID-Connect"
+headerImage: "nextcloud.png"
+aliases: "/articles/2023/07/04/nextcloud-and-openid-connect/"
+comments:
+  host: mastodon.social
+  username: bjoern
+  id: 110668566059760564
+---
 
 This is a updated version of a [ old blog post from 2020](/articles/2020/07/26/nextcloud-and-openid-connect/). The guide here was tested with Nextcloud Hub 5 and Keycloak 21.1.2.
 

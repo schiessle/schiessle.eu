@@ -9,7 +9,7 @@ categories:
 tags:
   - federation
   - owncloud
-
+aliases: /articles/2016/03/14/federated-sharing-whats-new-in-owncloud-9-0/
 ---
 Privacy, control and freedom was always one of the main reasons to run your own cloud instead of storing your data on a proprietary and centralized service. Only if you run your own cloud service you know exactly where your data is stored and who can access it. You are in control of your data. But this also introduces a new challenge. If everyone runs his own cloud service it become inevitable harder to share pictures with your friends or to work together on a document. That&#8217;s the reason why we at ownCloud are working at a feature called [Federated Cloud Sharing][1]. The aim of Federated Cloud Sharing is to close this gap by allowing people to connect their clouds and easily share data across different ownCloud installations. For the user it should make no difference whether the recipient is on the same server or not. 
 

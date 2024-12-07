@@ -16,6 +16,7 @@ image: articles/slides/GJKarlsruhe14/slide1.jpg
 summary: Workshop bei der Grünen Jugend Baden-Württember zur politischen und gesellschaftlichen Bedeutung Freier Software.
 location: Karlsruhe, Germany
 headerImage: fsfs.jpg
+aliases: /articles/2014/10/25/freie-software-in-politik-und-gesellschaft-bei-der-grünen-jugend-baden-württemberg/
 ---
 Ich war heute bei der Grünen Jugend Baden Württemberg zu einem Workshop in Karlsruhe
 eingeladen. Thema des Workshops war die politische und gesellschaftliche Bedeutung

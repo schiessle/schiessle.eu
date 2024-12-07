@@ -2,8 +2,8 @@
 title: "Publications"
 layout: "static"
 headerimage: "/img/bib.jpg"
-quote: "What you do makes a difference, and you have to decide what kind of difference you want to make."
-quoteauthor: "Jane Goodall"
+quote: "Before the publication, the author has an undeniable and unlimited right. Think of a man like Dante, Molière, Shakespeare. Imagine him at the time when he has just finished a great work. His manuscript is there, in front of him; suppose that he gets the idea to throw it into the fire; nobody can stop him. Shakespeare can destroy Hamlet, Molière Tartufe, Dante the Hell. But as soon as the work is published, the author is not any more the master. It is then that other persons seize it: call them what you will: human spirit, public domain, society."
+quoteauthor: "Victor Hugo (1870)"
 ---
 
 Die meisten meiner Veröffentlichungen sind auf Deutsch, einige wenige aber auch auf Englisch. Einige der Artikel wurden nur von mir geschrieben, andere zusammen mit Co-Autoren – bekannten Experten auf ihrem Gebiet. Die Artikel wurden in Online-Magazinen, Print-Magazinen, Büchern und als Lehrmaterialien veröffentlicht. Wenn Sie einen Autor für Ihr nächstes Projekt suchen, zögern Sie nicht, [mich zu kontaktieren]((/de/contact).

@@ -9,6 +9,7 @@ summary = "Different Free Software business models evolved over the past and the
 location = "Bolzano, South Tyrol"
 slides = "true"
 headerImage = "fsfs.jpg"
+aliases = '/articles/2019/11/17/new-challenges-for-free-software-business-models/'
 +++
 
 This year the FSFE community meeting was combined with the "South Tyrol Free Software Conference" (SFScon) in Bolzano. For me this was a special event because the first international FSFE community meeting ever happened as well at the SFScon in 2006. Back then I met many people from FSFE in person for the first time. For me this was the starting point for getting more and more involved in the Free Software Foundation Europe.

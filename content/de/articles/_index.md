@@ -1,5 +1,5 @@
 ---
 Title: Articles
-headerimage: "/img/discuss.jpg"
+headerimage: "/img/writing.jpg"
 ---
 

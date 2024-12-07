@@ -12,6 +12,7 @@ tags:
   - münchen
   - fsfe
   - policy
+aliases: /articles/2017/02/14/rolle-ruckwarts-in-munchen-diese-fragen-sollte-man-sich-stellen/
 ---
 <img src="/img/articles/limux.png" width="300" style="float: right" />
 

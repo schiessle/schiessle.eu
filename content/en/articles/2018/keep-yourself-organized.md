@@ -5,6 +5,7 @@ type = "post"
 tags = ["zim", "productivity"]
 title = "Keep yourself organized"
 image = "articles/keep-yourself-organized-zim.png"
+aliases = '/articles/2018/11/01/keep-yourself-organized/'
 +++
 
 Over the years I tried various tools to organize my daily work and manage my ToDo list, including Emacs [org-mode](https://orgmode.org/), [ToDo.txt](http://todotxt.org/), [Kanban boards](https://apps.nextcloud.com/apps/deck) and simple plain text files. This are all great tools but I was never completely happy with it, over time it always became to unstructured and crowded or I didn't managed to integrate it into my daily workflow.

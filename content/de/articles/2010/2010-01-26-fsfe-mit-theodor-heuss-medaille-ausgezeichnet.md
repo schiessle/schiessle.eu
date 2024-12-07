@@ -9,7 +9,7 @@ categories:
 tags:
   - fsfe
   - stuttgart
-
+aliases: /articles/2010/01/26/fsfe-mit-theodor-heuss-medaille-ausgezeichnet/
 ---
 Die überparteiliche [Theodor Heuss Stiftung][1] wurde 1964 gegründet und trägt den Namen des ersten Bundespräsidenten der Bundesrepublik Deutschland. Die Stiftung vergibt seit ihrer Gründung alljährlich den Theodor Heuss Preis und die dem Preis ebenbürtigen Theodor Heuss Medaillen, um bürgerschaftliche Initiative und Zivilcourage zu fördern. Die Stiftung will damit &#8220;auf etwas hinweisen, was in unserer Demokratie getan und gestaltet werden muss, ohne dass es bereits vollendet ist&#8221; (Carl Friedrich v. Weizsäcker, 1965).
 

@@ -1,12 +1,17 @@
 +++
 author = "Björn Schießle"
+heading = "Björn Schießle - I came for the code but stayed for the freedom"
 +++
 
 # Willkommen
 
-<em>I came for the code; but stayed for the freedom!</em> An diesem Leitsatz hat sich seit meiner ersten Webseite in den 90ern nichts geändert. Der Hauptgrund warum ich damals eine Seite eingerichtet habe war mein Einsatz für [Freie Software](freesoftware).
+Björn Schießle ist seit Mitte der 90er Jahre in der [Freie-Software](freesoftware)-Bewegung aktiv. Anfangs begeistert durch die technischen Möglichkeiten traten bald auch die politischen und gesellschaftlichen Aspekte in den Vordergrund. Dadurch entstand auch das Motto dieser Seite:
 
-Seitdem ist die Seite etwas vielseitiger geworden. Zum Beispiel findet man hier heute auch einige Artikel zu <a href="">Nextcloud</a>, ein Unternehmen das ich mitbegründet habe um Menschen zu ermöglichen die Kontrolle über ihre Daten erhalten.
+<em>I came for the code; but stayed for the freedom!</em>
 
-Das dritte Thema, welches in den letzten Jahren verstärkt dazu gekommen ist betrifft mein ehrenamtlichen Einsatz in der <a href="">Politik</a>, hauptsächlicher auf lokaler Ebene.
+
+Hauptberuflich hatte er bisher immer das Glück, ausschließlich Freie Software entwickeln zu können. Zunächst an der Universität als Doktorand, später bei ownCloud und seit 2016 bei [Nextcloud](nextcloud), einem Unternehmen, das er mitbegründet hat und dessen PreSales-Team er derzeit leitet.
+<!--Erst bei ownCloud und später bei [Nextcloud](nextcloud), ein Unternehmen das er mitbegründet hat und dessen PreSales-Team er heute leitet.-->
+
+Neben dem Einsatz für Freie Software und digitaler Souveränität engagiert er sich auch in der lokal [Politik](politik).
 

@@ -15,7 +15,7 @@ tags:
   - selfhosting
 headerImage: articles/coding.jpg
 headerImageCopyright: By Christiaan Colen (CC BY-SA 2.0)
-
+aliases: /articles/2016/02/12/the-next-generation-of-code-hosting-platforms/
 ---
 
 The last few weeks there has been a lot of rumors about GitHub. GitHub is a code hosting platform which tries to make it as easy as possible to develop software and collaborate with people. The main achievement from GitHub is probably to moved the social part of software development to a complete new level. As more and more Free Software initiatives started using GitHub it became really easy to contribute a bug fix or a new feature to the 3rd party library or application you use. With a few clicks you can create a fork, add your changes and send them back to the original project as a pull request. You don&#8217;t need to create a new account, don&#8217;t need to learn the tools used by the project, etc. Everybody is on the same platform and you can contribute immediately. In many cases this improves the collaboration between projects a lot. Also the ability to mention the developer of other projects easily in your pull request or issue improved the social interactions between developers and makes collaboration across different projects the default. 

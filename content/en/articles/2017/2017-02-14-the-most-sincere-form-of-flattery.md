@@ -12,6 +12,7 @@ tags:
   - nextcloud
 headerImage: articles/looking-for-freedom.jpg
 headerImageCopyright: By Daniel Lee (CC BY-ND 2.0)
+aliases: /articles/2017/02/14/the-most-sincere-form-of-flattery/
 ---
 
 [Nextcloud][1] now exists for almost exactly 8 months. During this time we put a lot of efforts in polishing existing features and developing new functionality which is crucial to the success of our users and customers.

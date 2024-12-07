@@ -6,6 +6,7 @@ tags = ["Nextcloud", "openid"]
 title = "Nextcloud and OpenID-Connect"
 headerImage = "nextcloud.png"
 unlisted = true
+aliases = '/articles/2020/07/26/nextcloud-and-openid-connect/'
 +++
 
 **NOTE:** There is a updated version of the article which works with the latest Nextcloud and Keycloak. [Please continue here!](/articles/2023/07/04/nextcloud-and-openid-connect/)

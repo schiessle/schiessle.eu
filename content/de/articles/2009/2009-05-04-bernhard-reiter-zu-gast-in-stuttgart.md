@@ -10,7 +10,7 @@ tags:
   - fsfe
   - stuttgart
   - uni
-
+aliases: /articles/2009/05/04/bernhard-reiter-zu-gast-in-stuttgart/
 ---
 Vom 6. bis 7. Mai wird Bernhard Reiter, Deutschland-Koordinator der [FSFE][1], zu Gast in Stuttgart sein. Wir wollen die Gelegenheit für ein spontanes Fellowship-Treffen nutzen. Das Treffen wird wie immer im Unithekle in Stuttgart/Vaihingen stattfinden. Eine genaue Uhrzeit wird auf der Wiki Seite der [Fellowship-Gruppe Stuttgart][2] noch bekannt gegeben. Wie immer sind alle Fellows und Freie Software interessierte eingeladen daran teilzunehmen.
 

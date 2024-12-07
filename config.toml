@@ -6,7 +6,6 @@ copyright = "Creative Commons Attribution-ShareAlike 4.0 International License."
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = true
 
-
 [languages]
   [languages.de]
     contentDir = 'content/de'
@@ -19,7 +18,7 @@ defaultContentLanguageInSubdir = true
     [languages.de.params]
       subtitle = 'Referenz, Tutorials und Erklärungen'
       description = "Ein paar Gedanken zu Politik, Gesellschaft und Technologie"
-      
+      aboutAuthor = "Aktiv in der [Freie-Software](/de/freesoftware)-Bewegung seit den 90er.<br> Mitglied der Generalversammlung der [FSFE](https://fsfe.org/index.de.html).<br>Mitbegründer und Pre-Sales Lead von [Nextcloud](/de/nextcloud).<br>"
     ## Main Menu
     [[languages.de.menu.main]]
       name = "Blog"
@@ -41,13 +40,13 @@ defaultContentLanguageInSubdir = true
       weight = 300
       identifier = "contact"
       url = "/de/contact/"
-    [[languages.de.menu.main]]
-      name = "🇩🇪 / 🇬🇧"
-      weight = 400
-      identifier = "en"
-      url = "/en/"
+    #[[languages.de.menu.main]]
+    #  name = "🇩🇪 / 🇬🇧"
+    #  weight = 400
+    #  identifier = "en"
+    #  url = "/en/"
     [languages.de.params.social]
-      Mastodon      = "https://gruene.social/@bjoern"
+      #Mastodon      = "https://mastodon.de/@bjoern"
       RSS           = "/de/articles/index.xml"
   [languages.en]
     contentDir = 'content/en'
@@ -60,6 +59,7 @@ defaultContentLanguageInSubdir = true
     [languages.en.params]
       subtitle = 'Reference, Tutorials, and Explanations'
       description = "My random thoughts about politics, society and technology"
+      aboutAuthor= "Active in the [Free Software](/en/freesoftware) movement since 1995.<br> Long-term volunteer at [FSFE](https://fsfe.org) and member of the General Assembly.<br>Co-founder and PreSales-Lead of [Nextcloud](/en/nextcloud).<br>"
     ## Main Menu
     [[languages.en.menu.main]]
       name = "Blog"
@@ -81,11 +81,11 @@ defaultContentLanguageInSubdir = true
       weight = 300
       identifier = "contact"
       url = "/en/contact/"
-    [[languages.en.menu.main]]
-      name = "🇩🇪 / 🇬🇧"
-      weight = 400
-      identifier = "de"
-      url = "/de/"
+    #[[languages.en.menu.main]]
+    #  name = "🇩🇪 / 🇬🇧"
+    #  weight = 400
+    #  identifier = "de"
+    #  url = "/de/"
     [languages.en.params.social]
       RSS           = "/en/articles/index.xml"
 
@@ -99,7 +99,7 @@ articles = "/articles/:year/:month/:day/:slug"
     avatar = "profile.jpg"
     frontimage = "frontimage.jpg"
     fediverse = "@bjoern@mastodon.social"
-    #motivation="These are the core values that guide my daily decisions and actions. "
+    #fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern']
 
 [outputs]
    home = ["HTML","RSS","JSON"]
@@ -112,6 +112,7 @@ articles = "/articles/:year/:month/:day/:slug"
   blogHeaderImage = ""
   custom_css = ['css/custom.css', 'css/mastodon-timeline.min.css']
   custom_js  = ['js/mastodon-timeline.umd.js', 'js/embed-mastodon.js']
+        otherLanguage = 'foo'
 
 [params.comments]
   issoBaseUrl="https://softwarefreedom.rocks/isso"

@@ -6,6 +6,7 @@ tags = ["culture", "technology", "software", "kulturtechnik", "FreeSoftware"]
 title = "Cultural Techniques"
 headerImage = "articles/culture.jpg"
 headerImageCopyright = "By Paulis (CC BY-SA 3.0, Wikimedia: https://commons.wikimedia.org/w/index.php?curid=16135556)"
+aliases = '/articles/2019/01/02/cultural-techniques/'
 +++
 
 These days I looked up the German word "Kulturtechnik" at [Wikipedia][1] which translates to "cultural techniques" in English. Surprisingly there is no English Wipipedia article for it, so I have to quote the German one. This section attracted my attention the most:

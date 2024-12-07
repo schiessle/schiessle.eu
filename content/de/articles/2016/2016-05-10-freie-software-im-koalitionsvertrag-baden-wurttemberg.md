@@ -15,6 +15,7 @@ tags:
   - fsfe
   - election
 headerImage: articles/baden-wuerttemberg.png
+aliases: /articles/2016/05/10/freie-software-im-koalitionsvertrag-baden-wurttemberg/
 ---
 
 Am 13. März wurde in Baden-Württemberg der neue Landtag gewählt. Die nächsten 5 Jahre werden politisch von einer Koalition aus Bündnis 90/Die Grünen und der CDU gestaltet. Am letzten Wochenende wurde hierfür der [Koalitionsvertrag][1] von beiden Parteien bestätigt. Ich nahm diese Gelegenheit zum Anlass, um mir den Koalitionsvertrag genauer anzusehen, insbesondere mit Blick auf [Freie Software][2]. Dabei wurde ich an mehreren Stellen fündig.

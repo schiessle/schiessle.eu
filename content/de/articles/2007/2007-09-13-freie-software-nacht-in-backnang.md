@@ -9,7 +9,7 @@ categories:
 tags:
   - FreeSoftware
   - sfd
-
+aliases: /articles/2007/09/13/freie-software-nacht-in-backnang/
 ---
 <img src="/img/articles/sfd2007.png" class="article-image" style="float: right;" />
 Der 15. September wird von verschiedenen Gruppierungen international als [&#8220;Software Freedom Day&#8221;][1] ausgerufen. Weltweit finden Veranstaltungen statt, um auf die Vorzüge Freier Software &#8212; welche von jedem Menschen uneingeschränkt benutzt, verändert und weitergegeben werden darf &#8212; aufmerksam zu machen.

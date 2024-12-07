@@ -10,7 +10,7 @@ tags:
   - augsburg
   - FreeSoftware
   - fsfe
-
+aliases: /articles/2012/03/26/ruckblick-auf-den-augsburger-linux-infotag-2012/
 ---
 <img src="/img/articles/augsburg-linux-info-tag-2012-1.jpg" class="article-image" style="float: right; width: 300px" />
 Letztes Wochenende war es wieder so weit, der [&#8220;Augsburger Linux-Infotag&#8221;][2] stand vor der Tür. Dank der Organisation von Rolf und Wolfgang war die [FSFE][3] auch dieses Jahr wieder mit einem Stand vertreten. Auch durch die strategisch gute Position unseres Standes, ungefähr in der Mitte des Gangs direkt gegenüber den Räumen in denen die Vorträge statt fanden,  konnten wir uns über zahlreichen Besuch an unserem Stand zwischen den Vorträgen freuen.

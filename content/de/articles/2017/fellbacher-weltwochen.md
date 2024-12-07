@@ -9,6 +9,7 @@ summary = "Wie kann man mit Freier Software nachhaltig für eine gute Bildung un
 location = "Fellbacher Weltwochen, Germany"
 slides = "true"
 headerImage = "fsfs.jpg"
+aliases = '/articles/2017/09/22/freie-software-auf-den-fellbacher-weltwochen/'
 +++
 
 Am 20. Oktober werde ich auf den [Fellbacher Weltwochen](http://weltwochen.ichbinbaff.de/) zum Thema Freie Software sprechen. Der Titel meines Vortrags lautet "Digitale Abhängigkeit vermeiden - Mit Freier Software für gute Bildung und eine starke und unabhängigen Wirtschaft sorgen" und darum geht es:

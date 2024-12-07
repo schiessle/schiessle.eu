@@ -9,6 +9,7 @@ summary = "Enable large organisations to scale Nextcloud beyond the typical limi
 location = "Krakow, Poland"
 slides = "true"
 headerImage = "globalscale.jpg"
+aliases = '/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/'
 +++
 
 At this years [CS3 Workshop in Krakow](http://cs3.cyfronet.pl/) I presented the current state of Nextcloud's Global Scale architecture. Probably the most interesting part of the talk was the current development in the area of Federated Cloud Sharing, a central component of Global Scale. Originally, Federated Cloud Sharing was developed [by Frank Karlitschek and me in 2014](https://www.schiessle.org/articles/2016/07/04/history-and-future-of-cloud-federation/) at ownCloud. These day it enables cloud solutions from ownCloud, Pydio and Nextcloud to exchange files.

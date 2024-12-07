@@ -8,6 +8,7 @@ title = "Software freedom in the Cloud"
 friendica = "https://soc.schiessle.org/display/blog/14541"
 headerImage = "articles/cloud-in-your-hand.jpg"
 headerImageCopyright = "By Lionel Abrial (Unsplash: https://unsplash.com/photos/0DosbK_etK8)"
+aliases = '/articles/2017/11/14/software-freedom-in-the-cloud/'
 +++
 
 What does software freedom actually means, in a world where more and more software no longer runs on our own computer but in the cloud? I keep thinking about this topic for quite some time and from time to time I run into some discussions about this topic. For example a few days ago at [Mastodon](https://mastodon.social/@bjoern/98906420670923130). Therefore I think it is time to write down my thoughts on this topic.

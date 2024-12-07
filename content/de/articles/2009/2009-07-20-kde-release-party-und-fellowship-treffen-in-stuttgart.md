@@ -10,7 +10,7 @@ tags:
   - fsfe
   - kde
   - stuttgart
-
+aliases: /articles/2009/07/20/kde-release-party-und-fellowship-treffen-in-stuttgart/
 ---
 Es wird mal wieder Zeit für ein [Fellowship][1]-Treffen in Stuttgart!
 

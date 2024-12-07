@@ -13,6 +13,7 @@ tags:
   - personal
 headerImage: articles/road-ahead.jpg
 headerImageCopyright: By Nicholas A. Tonelli (CC BY 2.0)
+aliases: /articles/2016/05/26/road-ahead/
 ---
 
 I just realized that at June, 1 it is exactly four years since I joined [ownCloud Inc][1]. That&#8217;s a perfect opportunity to look back and to tell you about some upcoming changes. I will never forget how all this get started. It was FOSDEM 2012 when I met [Frank][2], we already knew each other from various Free Software activities. I told him that I was looking for new job opportunities and he told me about ownCloud Inc. The new company around the [ownCloud][3] initiative which he just started together with the help of others. I was directly sold to the idea of ownCloud and a few months later I was employee number six at ownCloud Inc. 

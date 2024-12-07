@@ -10,7 +10,7 @@ tags:
   - fsfe
   - stuttgart
   - uni
-
+aliases: /articles/2008/01/31/vortrag-an-der-universitat-stuttgart/
 ---
 Gestern (am 30. Januar 2008) habe ich an der Universität Stuttgart im Rahmen der [inf.misc][1] Reihe einen Vortrag über Freie Software gehalten. Inf.misc ist ein Veranstaltung der Fachschaft Informatik und Softwaretechnik, die von Studenten für Studenten gehalten wird. Dabei geht es um Themen, die von offiziellen Veranstaltungen der Fakultät nicht gelehrt werden.
 

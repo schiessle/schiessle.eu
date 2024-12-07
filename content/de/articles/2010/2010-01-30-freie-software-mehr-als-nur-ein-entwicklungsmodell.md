@@ -16,6 +16,7 @@ summary: In diesem Vortrag auf der Open Fair, eine Parallelveranstaltung zum Wel
 location: Stuttgart, Germany
 slides: true
 headerImage: fsfs.jpg
+aliases: /articles/2010/01/30/freie-software-mehr-als-nur-ein-entwicklungsmodell/
 ---
 <img src="/img/articles/stuttgart-open-fair-2010.png" class="article-image" style="float: right;" />
 **Freie Software &#8211; Mehr als nur ein Entwicklungsmodell**, dass war der Titel meines Vortrags auf der diesjährigen [Stuttgart Open Fair][1] (eine Parallelveranstaltung zum Weltsozialforum) im Rahmen des Workshops &#8220;Gemeingüter zwischen traditionellem Wissen und neuartigen Produktionsweisen&#8221;.

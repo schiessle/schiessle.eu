@@ -9,6 +9,7 @@ summary = "Nextcloud envolved from a file sync & share solution to a full featur
 location = "Copenhagen, Sweden (CS3) and Brussels, Belgium (FOSDEM)"
 slides = "true"
 headerImage = "nextcloud.png"
+aliases = '/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/'
 +++
 
 At the beginning of this year I gave two times a presentation about Nextcloud Talk. First at the annual CS3 conference in Copenhagen and just one week later at FOSDEM in Brussels. Nextcloud Talk provides a full featured real-time communication platform. Completely Free Software, self-hosted and nicely integrated with all the other aspects of Nextcloud.

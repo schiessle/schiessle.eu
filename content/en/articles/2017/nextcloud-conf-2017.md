@@ -9,6 +9,7 @@ summary = "Lightening talk about Free Software licensing and how it is handled a
 location = "Nextcloud Conference 2017 in Berlin, Germany"
 slides = "true"
 headerImage = "nextcloud.png"
+aliases = '/articles/2017/09/25/nextcloud-conference-2017-free-software-licenses-in-a-nutshell/'
 +++
 
 At this years Nextcloud conference I gave a lightening talk about Free Software licenses. Free Software developers often like to ignore the legal aspects of their project, still I think it is important to know at least some basics. The license you chose and other legal decisions you make are a important cornerstone to define the basic rules of the community around your code. Making good choices can enable a level playing field for a large, diverse and growing community.

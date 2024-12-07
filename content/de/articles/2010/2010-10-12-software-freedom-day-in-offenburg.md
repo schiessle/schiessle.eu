@@ -9,7 +9,7 @@ categories:
 tags:
   - fsfe
   - sfd
-
+aliases: /articles/2010/10/12/software-freedom-day-in-offenburg/
 ---
 
 <img src="/img/articles/sfd2010.jpg" class="article-image" style="float: right; width: 400px" />

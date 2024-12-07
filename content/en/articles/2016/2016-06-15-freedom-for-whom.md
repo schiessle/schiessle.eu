@@ -13,7 +13,7 @@ tags:
   - nextcloud
 headerImage: articles/we-want-freedom.jpg
 headerImageCopyright: By Quinn Dombrowski (CC BY-SA 2.0)
-
+aliases: /articles/2016/06/15/freedom-for-whom/
 ---
 
 This discussion is really old. Since the first days of the Free Software movement people like to debate to whom the freedom in Free Software is directed? The users? The code? The developers? Often this goes along with a discussion about [copyleft][1] vs non-protecting Free Software licenses like the BSD- and the MIT-License. I don&#8217;t want to repeat this discussion but look at the question from a complete different angle. I want to look at it from the position of a software company and its business model.

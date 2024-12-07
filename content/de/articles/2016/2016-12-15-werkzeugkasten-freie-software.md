@@ -12,6 +12,7 @@ tags:
   - school
   - FreeSoftware
 headerImage: articles/werkzeugkasten-freie-software.jpg
+aliases: /articles/2016/12/15/werkzeugkasten-freie-software/
 ---
 
 Nach viel Arbeit, die dank einem tollen Autoren-Team und Herausgeber mindestens genauso viel Spaß gemacht hat, freue ich mich das der [Werkzeugkasten Freie Software][2] veröffentlicht wurde. Ganz im Sinn der [Open Education Resources][3] ist der Werkzeugkasten unter der [Creative Commons By-SA Lizenz][4] erhältlich. Damit können alle Inhalte im und außerhalb des Unterrichts frei verwendet werden, solange die Quelle benannt wird. Auch Anpassungen und Erweiterungen sind durch die Lizenz erlaubt. Hierfür steht der vollständige Werkzeugkasten als HTML, PDF, DOCX und ODT zum Download bereit. 
