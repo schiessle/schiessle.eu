@@ -8,7 +8,7 @@ quoteauthor: "Augustinus Aurelius"
 
 # Freie Software
 
-Ich habe mich nie mit reinem Faktenwissen zufrieden gegeben. Für mich stand immer die Frage nach dem "Warum?" im Vordergrund. Nur so kann man Zusammenhänge erkennen und die Welt verstehen in der wir leben.  Das ist wahrscheinlich auch der Grund, warum mein erster Computer mich schnell zum programmieren und zu Freier Software geführt hat.
+Ich habe mich nie mit reinem Faktenwissen zufrieden gegeben. Für mich stand immer die Frage nach dem "Warum?" im Mittelpunkt. Nur so kann man Zusammenhänge erkennen und die Welt verstehen in der wir leben.  Das ist wahrscheinlich auch der Grund, warum mein erster Computer mich schnell zum programmieren und zu Freier Software geführt hat.
 
 [Freie Software](https://fsfe.org/freesoftware/index.de.html) (auch bekannt als Open Source) ermöglicht es Software beliebig zu verwenden, zu verstehen, zu teilen und anzupassen. Software ist heute allgegenwärtig, sie entscheidet über unseren Zugang zu Bildung, Kultur und Arbeit. Es gibt kaum eine Tätigkeit im Alltag die nicht direkt oder indirekt mit Software in Kontakt steht. Das macht Software zu einer Kulturtechnik, als solche muss sie allen zugänglich sein und einer demokratischen Kontrolle unterliegen. Demokratie und Freiheit sind nur möglich, wenn wir in der Lage sind, die Regeln die unser Leben bestimmen zu verstehen und zu gestalten. Aus diesem Grund bin ich seit vielen Jahren ehrenamtlich bei der [Free Software Foundation Europe (FSFE)](https://fsfe.org/index.de.html) aktiv, eine gemeinnützige Verein, der Menschen im selbstbestimmten Umgang mit Technik unterstützt. 
 
