@@ -10,7 +10,7 @@ tags:
   - education
   - fsfe
   - stuttgart
-aliases: /2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/
+aliases: /articles/2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/
 ---
 In den letzten Monaten gab es leider keine Treffen der [Fellowship-Gruppe Stuttgart][1]. Das wollen wir im Jahr 2010 wieder ändern! Daher möchte wir euch am Donnerstag, den 11. Februar zum Fellowship-Treffen in Stuttgart einladen. Wir werden uns in [Sophies Brauhaus][2] ab 20 Uhr treffen.
 
