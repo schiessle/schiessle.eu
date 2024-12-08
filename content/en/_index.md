@@ -5,9 +5,7 @@ heading = "Björn Schießle - I came for the code but stayed for the freedom"
 
 # Welcome
 
-Björn Schießle has been active in the [Free Software](freesoftware/) movement since the mid-1990s. Initially excited by the technical possibilities, the political and social aspects soon became the main reason why he stayed involved until today. This also led to the motto of this site:
-
-<em>I came for the code; but stayed for the freedom!</em>
+Björn Schießle has been active in the [Free Software](freesoftware/) (aka Open Source) movement since the mid-1990s. Initially excited by the technical possibilities, the political and social aspects soon became the main reason why he stayed involved until today.
 
 Professionally, he has always been fortunate enough to work exclusively on Free Software. First at the University during his PhD studies, later at ownCloud and since 2016 at [Nextcloud](nextcloud), a company he co-founded and whose PreSales team he currently leads.
 
