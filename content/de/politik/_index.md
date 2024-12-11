@@ -59,3 +59,4 @@ Ein letzter Gedanke: Ich bin davon überzeugt, dass in der Transformation zur kl
 ### Das könnte dich auch interessieren
 
 - [LONA Urbach](https://lona-urbach.de/) - Forum und bürgerschaftliche Initiative, die in der Gemeinde nachhaltige Projekte anstoßen und begleiten will.
+- [Netzpolitik.org](https://netzpolitik.org) - Die deutssprachige Quelle rund um (digitale) Bürgerrechte.
