@@ -18,7 +18,7 @@ defaultContentLanguageInSubdir = true
     [languages.de.params]
       subtitle = 'Referenz, Tutorials und Erklärungen'
       description = "Ein paar Gedanken zu Politik, Gesellschaft und Technologie"
-      aboutAuthor = "Aktiv in der [Freie-Software](/de/freesoftware)-Bewegung seit den 90er.<br> Mitglied der Generalversammlung der [FSFE](https://fsfe.org/index.de.html).<br>Mitbegründer und Pre-Sales Lead von [Nextcloud](/de/nextcloud).<br>"
+      aboutAuthor = "Aktiv in der [Freie-Software](/de/freesoftware)-Bewegung seit den 90er.<br> Mitglied der Generalversammlung der [FSFE](https://fsfe.org/index.de.html).<br>Mitbegründer und Pre-Sales Lead von [Nextcloud](/de/nextcloud).<br>Vorort aktiv bei [Bündnis 90 / Die Grünen](https://gruene-urbach.de).<br>"
     ## Main Menu
     [[languages.de.menu.main]]
       name = "Blog"
