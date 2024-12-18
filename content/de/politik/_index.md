@@ -53,7 +53,7 @@ Ein letzter Gedanke: Ich bin davon überzeugt, dass in der Transformation zur kl
 
 ### Weiterführende Links
 
-- [Meine Blog-Artikel aus dem Bereich Politik](/de/tags/policy/)
+- [Meine Blog-Artikel aus dem Bereich Politik](/de/tags/politik/)
 - [Mein Mastodon Account](https://gruene.social/@bjoern) der sich mit Politk beschäftigt.
 
 ### Das könnte dich auch interessieren
