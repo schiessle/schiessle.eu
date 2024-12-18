@@ -10,7 +10,7 @@ tags:
   - grüne
   - netzpolitik
   - piraten
-  - policy
+  - politik
 aliases: /articles/2012/10/30/140-zeichen-eine-menschenrechtsverletzung/
 ---
 Gerade habe ich einen Bericht auf [Zeit-Online][1] über eine Matinee des Zeit-Verlages mit dem Titel &#8220;Demokratie 2.0&#8221; gelesen. Hierbei trafen Claudia Roth von Bündnis90/Die Grünen und Bernd Schlömer von der Piratenpartei zum ersten mal aufeinander. Während der Diskussion antwortete Frau Roth auf die Frage, ob sie denn auch twittere mit &#8220;Nein, denn für mich ist es fast eine Menschenrechtsverletzung, immer nur mit 140 Zeichen zu kommunizieren&#8221;.

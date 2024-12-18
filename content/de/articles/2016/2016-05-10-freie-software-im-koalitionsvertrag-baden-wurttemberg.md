@@ -11,7 +11,7 @@ tags:
   - cdu
   - FreeSoftware
   - grüne
-  - policy
+  - politik
   - fsfe
   - election
 headerImage: articles/baden-wuerttemberg.png

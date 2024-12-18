@@ -7,7 +7,7 @@ categories:
   - deutsch
 tags:
   - grüne
-  - policy
+  - politik
   - FreeSoftware
   - fsfe
   - slides

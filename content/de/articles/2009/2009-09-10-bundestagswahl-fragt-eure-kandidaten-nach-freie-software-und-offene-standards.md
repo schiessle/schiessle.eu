@@ -11,7 +11,7 @@ tags:
   - FreeSoftware
   - fsfe
   - OpenStandards
-  - policy
+  - politik
   - swpat
 aliases: /articles/2009/09/10/bundestagswahl-fragt-eure-kandidaten-nach-freie-software-und-offene-standards/
 ---
