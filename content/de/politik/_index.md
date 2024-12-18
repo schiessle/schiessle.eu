@@ -10,7 +10,7 @@ quoteAuthor: "East Side Gallery, Berlin"
 
 <em>Ein paar persönliche Worte.</em> Ich war schon immer ein politischer Mensch, wie man an meinem Einsatz für [Freie Software](/de/freesoftware) sieht, ein durch und durch politisches Thema.
 
-Ich habe mich in der Vergangenheit bewusst aus anderen politischen Themen öffentlich herausgehalten. Aber Zeiten ändern sich. Wir befinden uns in einer Zeit großer Herausforderungen, die bedeutende Veränderungen mit sich bringen. Die Entscheidungen, die wir in den kommenden Jahren treffen, werden das Leben zukünftiger Generationen maßgeblich beeinflussen. Gleichzeitig erstarken politische Kräfte aus den dunkelsten Zeiten unserer Geschichte, die unsere grundlegenden Werte infrage stellen. Daher habe ich mich entschieden meinen bescheidenen Beitrag zur Lösung dieser Aufgaben und zu einer freien und offenen Gesellschaft beizutragen – sei er auch noch so klein.
+Ich habe mich in der Vergangenheit bewusst aus anderen politischen Themen öffentlich herausgehalten. Aber Zeiten ändern sich. Wir befinden uns in einer Zeit großer Herausforderungen, die bedeutende Veränderungen mit sich bringen. Die Entscheidungen, die wir in den kommenden Jahren treffen, werden das Leben zukünftiger Generationen maßgeblich beeinflussen. Gleichzeitig erstarken politische Kräfte aus den dunkelsten Zeiten unserer Geschichte, die unsere grundlegenden Werte infrage stellen. Daher habe ich mich dazu entschieden meinen Beitrag für einer freien und offenen Gesellschaft zu leisten – sei er auch noch so klein.
 
 <blockquote>Es ist nicht deine Schuld, dass die Welt ist, wie sie ist. Es wär nur deine Schuld, wenn sie so bleibt. <cite> Die Ärzte</blockquote>
 
