@@ -4,6 +4,7 @@ type: "post"
 tags: ["politik", "btw25"]
 title: "TV-Duell zur Bundestagswahl 2025"
 headerImage: "articles/2024/kanzlerduell/trio.webp"
+aliases: /de/articles/2024/12/18/kanzlerduell-2025/
 ---
 
 Ich mache heute etwas, was ich zum ersten mal mache. Ich habe einen Brief an die ARD-Programmdirektoren geschrieben. Warum? Liest selbst:
