@@ -2,7 +2,7 @@
 date: 2024-12-18T08:00:00+02:00
 type: "post"
 tags: ["politik", "btw25"]
-title: "Kanzlerduell 2025"
+title: "TV-Duell zur Bundestagswahl 2025"
 headerImage: "articles/2024/kanzlerduell/trio.webp"
 ---
 
