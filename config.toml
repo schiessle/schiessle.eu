@@ -99,7 +99,7 @@ articles = "/articles/:year/:month/:day/:slug"
     avatar = "profile.jpg"
     frontimage = "frontimage.jpg"
     fediverse = "@bjoern@mastodon.social"
-    #fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern']
+    fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern']
 
 [outputs]
    home = ["HTML","RSS","JSON"]
