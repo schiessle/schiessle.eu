@@ -1,5 +1,0 @@
-AuthType Basic
-AuthName "Verzeichnisschutz"
-AuthUserFile /var/www/virtual/bes1/html/.htpasswd
-Require valid-user
-
