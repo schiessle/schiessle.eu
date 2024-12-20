@@ -2,6 +2,8 @@
 title: "Nextcloud"
 layout: "static"
 headerimage: "/img/nextcloud-header.jpg"
+quote: "Consider what you are actually achieving, consider in what context and for what purposes your work is being applied. Then ask yourself: Do I want to serve these purposes with my own hands?"
+quoteauthor: "Joseph Weizenbaum"
 ---
 
 # Nextcloud
