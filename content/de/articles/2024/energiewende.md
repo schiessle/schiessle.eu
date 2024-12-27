@@ -2,7 +2,7 @@
 date: 2024-12-27T08:00:00+02:00
 type: "post"
 tags: ["politik", "energiewende", "strompreise"]
-title: "Engergiewende - Der Markt regel es schon!"
+title: "Energiewende - Der Markt regel es schon!"
 headerImage: "articles/2024/strompreis/energiemix.jpg"
 headerImageCopyright: "Marco Verch (CC-By-2.0)"
 ---
