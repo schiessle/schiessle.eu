@@ -24,8 +24,6 @@ layout: "static"
 
 <div class="membership">
 <a href="https://fiff.de" title="FIfF - Forum InformatikerInnen für Frieden und gesellschaftliche Verantwortung"><img src="/img/fiff.png"></a>
-<a href="https://vcd.org" title="Bündnis 90 / Die Grünen"><img src="/img/gruene.jpg"></a>
 <a href="https://netzpolitik.org" title="Netzpolitik.org - Ein Medium für digitale Freiheitsrechte"><img src="/img/netzpolitik.png"></a>
-<a href="https://vcd.org" title="Verkehrsclub Deutschland e.V - Mobilität für Menschen"><img src="/img/vcd.png"></a>
 <a href="https://fsfe.org" title="Free Software Foundation Europe"><img src="/img/fsfe.png"></a>
 </div>
