@@ -5,6 +5,7 @@ tags: ["politik", "energiewende", "strompreise"]
 title: "Energiewende - Der Markt regel es schon!"
 headerImage: "articles/2024/strompreis/energiemix.jpg"
 headerImageCopyright: "Marco Verch (CC-By-2.0)"
+description: "Ein Gedankenexperiment - was wäre, wenn wir die Strompreise wirklich dem Markt überlassen würden, ganz ohne (versteckte) direkte oder indirekte Subventionen?"
 comments:
   host: gruene.social
   username: bjoern
