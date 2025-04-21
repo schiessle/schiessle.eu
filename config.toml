@@ -92,15 +92,6 @@ defaultContentLanguageInSubdir = true
 [permalinks]
 articles = "/articles/:year/:month/:day/:slug"
 
-[author]
-    name = "Björn Schießle"
-    email = "bjoern@schiessle.org"
-    bio= "Active in the [Free Software](https://fsfe.org/about/basics/freesoftware) movement since 1995.<br> Long-term volunteer at [FSFE](https://fsfe.org) and member of the General Assembly.<br>Co-founder and PreSales-Lead of [Nextcloud](https://nextcloud.com).<br>"
-    avatar = "profile.jpg"
-    frontimage = "frontimage.jpg"
-    fediverse = "@bjoern@mastodon.social"
-    fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern']
-
 [outputs]
    home = ["HTML","RSS","JSON"]
 
@@ -112,10 +103,19 @@ articles = "/articles/:year/:month/:day/:slug"
   blogHeaderImage = ""
   custom_css = ['css/custom.css', 'css/mastodon-timeline.min.css']
   custom_js  = ['js/mastodon-timeline.umd.js', 'js/embed-mastodon.js']
-        otherLanguage = 'foo'
 
 [params.comments]
   issoBaseUrl="https://softwarefreedom.rocks/isso"
+
+[params.Author]
+    name = "Björn Schießle"
+    email = "bjoern@schiessle.org"
+    bio= "Active in the [Free Software](https://fsfe.org/about/basics/freesoftware) movement since 1995.<br> Long-term volunteer at [FSFE](https://fsfe.org) and member of the General Assembly.<br>Co-founder and PreSales-Lead of [Nextcloud](https://nextcloud.com).<br>"
+    avatar = "profile.jpg"
+    frontimage = "frontimage.jpg"
+    fediverse = "@bjoern@social.schiessle.eu"
+    fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern', 'https://social.schiessle.eu/@bjoern', 'https://social.schiessle.eu/@blog']
+
 
 [taxonomies]
 tag = "tags"
@@ -123,10 +123,10 @@ category = "categories"
 series = "series"
 
 [params.social]
-  Mastodon      = "https://mastodon.social/@bjoern"
+  Mastodon      = "https://social.schiessle.eu/@bjoern"
   LinkedIn      = "schiessle"
 
-  CommentsProvider = "https://mastodon.schiessle.org/@blog"
+  CommentsProvider = "https://social.schiessle.ei/@blog"
   Webmentions = true
 
 [params.social.share]
