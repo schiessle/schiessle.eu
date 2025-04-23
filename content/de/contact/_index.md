@@ -14,11 +14,14 @@ layout: "static"
 
 # Soziale Netzwerke
 
-<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://mastodon.social/@bjpern">Mastodon (meistens auf Englisch)</a> - viel Freie Software, Technik etc
+<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://social.schiessle.eu/@bjoern">Mastodon</a> - Das freie und dezentrale Soziale Netzwerk
+<!--
+<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://mastodon.social/@bjoern">Mastodon (meistens auf Englisch)</a> - viel Freie Software, Technik etc
 
 <i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://gruene.social/@bjoern">Mastodon (deutsch)</a> - für alle die an politischen Themen interessiert sind
+-->
 
-<i class="fa fa-linkedin" aria-hidden="true"></i> <a href="http://linkedin.com/in/schiessle">LinkedIn</a> - berufliche Themen
+<i class="fa fa-linkedin" aria-hidden="true"></i> <a href="http://linkedin.com/in/schiessle">LinkedIn</a> - Mein berufliches Netzwerk
 
 # Mitglied oder Fördermitglied
 

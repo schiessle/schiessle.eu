@@ -14,9 +14,13 @@ layout: "static"
 
 # Social Networks
 
-<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://mastodon.social/@bjpern">Mastodon (mostly Englisch)</a> - Free Software, Tech stuff, etc
+<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://social.schiessle.eu/@bjoern">Mastodon</a> - the free and decentralized social network
+
+<!--
+<i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://mastodon.social/@bjoern">Mastodon (mostly Englisch)</a> - Free Software, Tech stuff, etc
 
 <i class="fa fa-mastodon" aria-hidden="true"></i> <a href="https://gruene.social/@bjoern">Mastodon (German)</a> - talking about politics
+-->
 
 <i class="fa fa-linkedin" aria-hidden="true"></i> <a href="http://linkedin.com/in/schiessle">LinkedIn</a> - professional network
 
