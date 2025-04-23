@@ -12,9 +12,9 @@ Nextcloud ist die datenschutzfreundliche Open-Source-Lösung für die digitale Z
 
 ### Ein paar Stationen meiner Karriere
 
-- Als Softwareentwickler entwickelte ich Schlüsselmerkmale von Nextcloud wie viele der Sharing-Funktionen, Verschlüsselung, Föderation und Global Scale, eine Architektur, die für Millionen von Nutzern skaliert.
-- Nach vielen Jahren der Softwareentwicklung wollte ich näher an die Menschen herankommen, die die Software tatsächlich nutzen, und ihnen helfen, dabei erfolgreich zu sein. Deshalb wurde ich ein Teil des Sales Engineering Teams.
-- Heute bin ich der PreSales-Lead von Nextcloud und leite ein internationales Team von Sales Engineers.
+- Als Softwareentwickler bei Nextcloud war ich maßgeblich an der Entwicklung zentraler Funktionen beteiligt, darunter Dateifreigaben, Ende-zu-Ende-Verschlüsselung, Föderation sowie Global Scale – eine Architektur, die für den Einsatz bei Millionen von Nutzern ausgelegt ist.
+- Nach mehreren Jahren in der Softwareentwicklung wollte ich den direkten Kontakt zu den Menschen und Organisationen suchen, die unsere Lösungen einsetzen. Dies führte zu meinem Wechsel in den Bereich Sales Engineering, wo ich unsere Kunden gezielter dabei unterstützen kann, mit unserer Technologie erfolgreich zu sein.
+- Heute bin ich als PreSales-Leiter bei Nextcloud tätig und verantworte ein verteiltes Team, das über verschiedene Zeitzonen und kulturelle Hintergründe hinweg zusammenarbeitet. Ich setze mich für vielfältige Teams und für remote sowie asynchrones Arbeiten ein – für mich sind sie entscheidend, um in der heutigen Welt starke und effektive Teams aufzubauen.
 
 ### Weiterführende Links
 

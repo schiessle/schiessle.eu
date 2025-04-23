@@ -12,9 +12,9 @@ Nextcloud is the privacy-friendly, fully Free Software, content collaboration pl
 
 ### A few highlights
 
-- As a software engineer I developed key features of Nextcloud such as the sharing capabilities, encryption, federation and Global Scale, a architecture which scales for millions of users.
-- After many years developing software I wanted to get closer to the people who actually use the software and help them to be successful, therefore I joined the Sales Engineering team.
-- These days I'm the PreSales-Lead at Nextcloud and manage a international team of Sales Engineers around the globe, from Brazil, across whole European countries up to Taiwan.
+- As a software engineer at Nextcloud, I played a key role in the development of core features including file sharing capabilities, end-to-end encryption, federation, and Global Scale — an architecture designed to support deployments serving millions of users.
+- After several years focused on software development, I sought to engage more directly with the individuals and organizations using our solutions. This led me to transition into Sales Engineering, where I could better support clients in achieving success with our technology.
+- Today, I serve as the PreSales Lead at Nextcloud, where I manage a distributed team operating across multiple time zones and cultural backgrounds.
 
 ### Additional resources
 
