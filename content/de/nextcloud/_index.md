@@ -8,7 +8,7 @@ quoteauthor: "Joseph Weizenbaum"
 
 # Nextcloud
 
-Nextcloud ist die datenschutzfreundliche Open-Source-Lösung für die digitale Zusammenarbeit. Als On-Premise-Lösung entscheidest du alleine wo deine Daten gespeichert sind und wer darauf Zugriff hat.
+[Nextcloud](https://nextcloud.com) ist die datenschutzfreundliche Open-Source-Lösung für die digitale Zusammenarbeit. Als On-Premise-Lösung entscheidest du alleine wo deine Daten gespeichert sind und wer darauf Zugriff hat.
 
 ### Ein paar Stationen meiner Karriere
 
@@ -26,3 +26,4 @@ Ich arbeite seit über 20 Jahren in der Open-Source-Softwarebranche. Meine Karri
 - [Vorträge](/en/presentations)
 - [Veröffentlichungen](/en/publications)
 - [Mein LinkedIn Profil (Englisch)](http://linkedin.com/in/schiessle)
+- [Offizielle Nextcloud website](https://nextcloud.com)

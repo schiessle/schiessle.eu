@@ -26,3 +26,4 @@ I worked in the Open Source software industry for over 20 years. I started out a
 - [Presentations and talks](/en/presentations)
 - [Publications](/en/publications)
 - [My LinkedIn Profile](http://linkedin.com/in/schiessle)
+- [Official Nextcloud website](https://nextcloud.com)
