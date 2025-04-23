@@ -8,9 +8,11 @@ quoteauthor: "Joseph Weizenbaum"
 
 # Nextcloud
 
-Nextcloud ist die datenschutzfreundliche Open-Source-Lösung für die digitale Zusammenarbeit. Als On-Premise-Lösung entscheidest du alleine wo deine Daten gespeichert sind und wer darauf Zugriff hat. Ich begann als Softwareentwickler bei ownCloud, gründete Nextcloud mit und habe über die Jahre viele verschiedene Rollen begleitet.
+Nextcloud ist die datenschutzfreundliche Open-Source-Lösung für die digitale Zusammenarbeit. Als On-Premise-Lösung entscheidest du alleine wo deine Daten gespeichert sind und wer darauf Zugriff hat.
 
 ### Ein paar Stationen meiner Karriere
+
+Ich arbeite seit über 20 Jahren in der Open-Source-Softwarebranche. Meine Karriere begann ich als Softwareentwickler bei ownCloud, war Mitbegründer von Nextcloud und habe seitdem verschiedene Verantwortungsbereiche übernommen.
 
 - Als Softwareentwickler bei Nextcloud war ich maßgeblich an der Entwicklung zentraler Funktionen beteiligt, darunter Dateifreigaben, Ende-zu-Ende-Verschlüsselung, Föderation sowie Global Scale – eine Architektur, die für den Einsatz bei Millionen von Nutzern ausgelegt ist.
 - Nach mehreren Jahren in der Softwareentwicklung wollte ich den direkten Kontakt zu den Menschen und Organisationen suchen, die unsere Lösungen einsetzen. Dies führte zu meinem Wechsel in den Bereich Sales Engineering, wo ich unsere Kunden gezielter dabei unterstützen kann, mit unserer Technologie erfolgreich zu sein.
