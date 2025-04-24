@@ -16,7 +16,7 @@ I worked in the Open Source software industry for over 20 years. I started out a
 
 - As a software engineer at Nextcloud, I played a key role in the development of core features including file sharing capabilities, end-to-end encryption, federation, and Global Scale — an architecture designed to support deployments serving millions of users.
 - After several years focused on software development, I sought to engage more directly with the individuals and organizations using our solutions. This led me to transition into Sales Engineering, where I could better support clients in achieving success with our technology.
-- Today, I serve as the PreSales Lead at Nextcloud, where I manage a distributed team operating across multiple time zones and cultural backgrounds. I'm a strong advocate of diverse teams and remote, asynchronous ways of working — I see them as key to building strong, effective teams in today’s world.
+- Today, I serve as the PreSales Lead at Nextcloud, where I manage a distributed team operating across multiple time zones and cultural backgrounds. I'm a strong advocate of diverse teams and remote, asynchronous and self-organized ways of working — I see them as key to building strong, effective teams in today’s world.
 
 ### Additional resources
 
