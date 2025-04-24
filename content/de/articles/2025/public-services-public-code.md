@@ -5,6 +5,10 @@ tags: ["politik", "FreieSoftware", "PMPC", "PublicCode", "DigitaleSouveränität
 title: "'Public Services; Public Code' - der logische nächste Schritt?!"
 headerImage: "pmpc.jpg"
 headerImageCopyright: "Public Money; Public Code Bild der FSFE"
+comments:
+  host: social.schiessle.eu
+  username: blog
+  id: 114394786759739403
 ---
 
 *Jetzt da die ganze Welt das Prinzip "Public Money; Public Code" verinnerlicht hat ist es an der Zeit für den zweiten Schritt, jetzt muss neben der Entwicklung Freier Software auch der langfristige Einsatz und damit die langfristige Finanzierung folgen.*
