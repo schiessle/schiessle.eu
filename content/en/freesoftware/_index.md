@@ -8,9 +8,9 @@ quoteauthor: "Augustinus Aurelius"
 
 # Free Software
 
-I have never been satisfied with mere factual knowledge. I'm always driven by the question of "Why?". Only by answering this question we can recognize connections and understand the world we live in. This is probably also the reason why my first computer quickly led me to programming and to Free Software.
+I have never been satisfied with mere factual knowledge. I'm always driven by the question of "Why?". Only by answering this question we can recognize connections and understand the world we live in. This is probably also the reason why my first computer quickly led me into the word of programming and Free Software.
 
-[Free Software](https://fsfe.org/freesoftware) (also known as Open Source) enables everyone to understand, share and improve the software they are using. Software is omnipresent today; it determines our access to education, culture, and work. There is hardly any activity in daily life that is not directly or indirectly connected to software. This makes software a cultural technique, and as such, it must be accessible to everyone and subject to democratic control. Democracy and freedom are only possible if we are able to understand and shape the rules that govern our lives. Therefore I have been actively volunteering with the Free Software Foundation Europe ([FSFE](https://fsfe.org)) for many years, a charity that empowers users to control technology.
+[Free Software](https://fsfe.org/freesoftware) (also known as Open Source) enables everyone to understand, share and improve the software they are using. Software is omnipresent today; it determines our access to education, culture, and work. There is hardly any activity in daily life that is not directly or indirectly connected to software. This makes software a cultural technique, and as such, it must be accessible to everyone and subject to democratic control. Democracy and freedom are only possible if we are able to understand and shape the rules that govern our live. Therefore I have been actively volunteering with the Free Software Foundation Europe ([FSFE](https://fsfe.org)) for many years, a charity that empowers users to control technology.
 
 ### A few highlights of my volunteer work
 
