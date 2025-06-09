@@ -13,7 +13,7 @@ defaultContentLanguageInSubdir = true
     languageCode = 'de-DE'
     languageDirection = 'ltr'
     languageName = 'de'
-    title = 'Björn Schießle'
+    title = 'Björn Schießle - I came for the code but stayed for the freedom'
     weight = 1
     [languages.de.params]
       subtitle = 'Referenz, Tutorials und Erklärungen'
@@ -54,7 +54,7 @@ defaultContentLanguageInSubdir = true
     languageCode = 'en-US'
     languageDirection = 'ltr'
     languageName = 'en'
-    title = 'Björn Schießle'
+    title = 'Björn Schießle - I came for the code but stayed for the freedom'
     weight = 2
     [languages.en.params]
       subtitle = 'Reference, Tutorials, and Explanations'
