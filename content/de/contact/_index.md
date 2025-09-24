@@ -26,7 +26,8 @@ layout: "static"
 # Mitglied oder Fördermitglied
 
 <div class="membership">
-<a href="https://fiff.de" title="FIfF - Forum InformatikerInnen für Frieden und gesellschaftliche Verantwortung"><img src="/img/fiff.png"></a>
+<a href="https://freiheitsrechte.org/" title="Gesellschaft füre Freiheitsrechte"><img src="/img/gff.png"></a>
+<a href="https://edri.org" title="EDRi - European network defending rights and freedoms online"><img src="/img/edri.png"></a>
 <a href="https://netzpolitik.org" title="Netzpolitik.org - Ein Medium für digitale Freiheitsrechte"><img src="/img/netzpolitik.png"></a>
-<a href="https://fsfe.org" title="Free Software Foundation Europe"><img src="/img/fsfe.png"></a>
+<a href="https://fsfe.org" title="Free Software Foundation Europe"><img src="/img/fsfe-logo-cut.png"></a>
 </div>
