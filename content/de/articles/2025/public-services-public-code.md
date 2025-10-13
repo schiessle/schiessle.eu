@@ -2,7 +2,7 @@
 date: 2025-04-23
 type: "post"
 tags: ["politik", "FreieSoftware", "PMPC", "PublicCode", "DigitaleSouveränität"]
-title: "'Public Services; Public Code' - der logische nächste Schritt?!"
+title: "'Public Money; Public Code' - der logische nächste Schritt?!"
 headerImage: "pmpc.jpg"
 headerImageCopyright: "Public Money; Public Code Bild der FSFE"
 comments:
@@ -25,7 +25,7 @@ Daher habe ich die Aussage von Jutta Horstmann (zu dem Zeitpunkt noch Vorsitzend
 
 > „Wir können uns kritische Abhängigkeiten unserer öffentlichen IT-Infrastruktur von den USA nicht länger leisten. Die öffentliche Verwaltung muss zwischen Alternativen wählen können, sie muss mitgestalten und auf Anbieter Einfluss nehmen können. Am besten geht das mit Open-Source-Software. **Wir fordern daher einen verpflichtenden, schrittweise steigenden Mindestanteil von Open-Source-Software bei der Software-Beschaffung der öffentlichen Hand.**“
 
-Eine ähnlich deutliche Forderung hat es leider nicht in den Koalitionsvertrag der kommenden Regierung geschafft. Trotzdem, jetzt da alle "Public Money; Public Code" verinnerlicht haben brauchen wir den zweiten Schritt: Aus **Public Money; Public Code** muss ein langfristiger Einsatz dieser Software entstehen und entsprechend beschafft werden. Jetzt muss es heißen **Public Services; Public Code**.
+Eine ähnlich deutliche Forderung hat es leider nicht in den Koalitionsvertrag der kommenden Regierung geschafft. Trotzdem, jetzt da alle "Public Money; Public Code" verinnerlicht haben brauchen wir den zweiten Schritt: Die öffentliche Verwaltung muss nicht nur die Entwicklung Freier Software unterstützen sondern diese am Ende auch für den täglichen Einsatz beschaffen und sich dadurch nachhaltig an der Finanzierung der Software beteiligen.
 
 Nur wenn es selbstverständlich ist, dass nicht nur bei der Entwicklung neuer Software(-Funktionen) sondern auch bei der Beschaffung fertiger Lösungen Freie Software bevorzugt wird. Wenn es zu einer Selbstverständlichkeit wird, dass man über die gesamte Betriebszeit vertraglich zugesichert den Hauptentwicklern und denen die Dienste darum herum anbieten ähnliche Beträge zahlt wie man sonst für proprietäre Lösungen ausgeben würde. Nur dann werden wir ein nachhaltiges Freie Software Ökosystem in Deutschland und Europa aufbauen können welche uns die dringend benötigte digitale Souveränität sichert.
 
