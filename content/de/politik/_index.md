@@ -8,7 +8,7 @@ quoteAuthor: "East Side Gallery, Berlin"
 
 # Politik. Grün.
 
-Ich glaube an Veränderung und Fortschritt. So wie die Welt vor zwanzig Jahren in vielen Bereichen noch völlig anders aussah, wird sie sich auch in Zukunft wandeln. Als progressive Partei versuchen Bündnis 90 / Die Grünen, diese Entwicklung in vielen wichtigen Bereichen konstruktiv mitzugestalten. Hierzu möchte ich einen Beitrag leisen. 
+Ich glaube an Fortschritt und Veränderung. So wie die Welt vor zwanzig Jahren in vielen Bereichen noch völlig anders aussah, wird sie sich auch in Zukunft wandeln. Als progressive Partei versuchen Bündnis 90 / Die Grünen, diese Entwicklung in vielen wichtigen Bereichen konstruktiv mitzugestalten. Hierzu möchte ich einen Beitrag leisen. 
 
 <!--<em>Ein paar persönliche Worte.</em> Ich war schon immer ein politischer Mensch, wie man an meinem Einsatz für [Freie Software](/de/freesoftware) sieht, ein durch und durch politisches Thema.
 
