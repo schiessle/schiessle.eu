@@ -8,9 +8,11 @@ quoteAuthor: "East Side Gallery, Berlin"
 
 # Politik. Grün.
 
-<em>Ein paar persönliche Worte.</em> Ich war schon immer ein politischer Mensch, wie man an meinem Einsatz für [Freie Software](/de/freesoftware) sieht, ein durch und durch politisches Thema.
+Ich glaube an Veränderung und Fortschritt. So wie die Welt vor zwanzig Jahren in vielen Bereichen noch völlig anders aussah, wird sie sich auch in Zukunft wandeln. Als progressive Partei versuchen Bündnis 90 / Die Grünen, diese Entwicklung in vielen wichtigen Bereichen konstruktiv mitzugestalten. Hierzu möchte ich einen Beitrag leisen. 
 
-Obwohl ich schon lange bei Bündnis 90 / Die Grünen Mitglied bin habe mich in der Vergangenheit bewusst aus anderen politischen Themen öffentlich herausgehalten. Aber Zeiten ändern sich. Wir befinden uns in einer Zeit großer Herausforderungen, die bedeutende Veränderungen mit sich bringen. Entscheidungen, die wir in den kommenden Jahren treffen, werden das Leben zukünftiger Generationen maßgeblich beeinflussen. Gleichzeitig erstarken politische Kräfte aus den dunkelsten Zeiten unserer Geschichte, die unsere grundlegenden Werte infrage stellen. Daher habe ich mich dazu entschieden meinen Beitrag für einer freien und offenen Gesellschaft zu leisten – sei er auch noch so klein.
+<!--<em>Ein paar persönliche Worte.</em> Ich war schon immer ein politischer Mensch, wie man an meinem Einsatz für [Freie Software](/de/freesoftware) sieht, ein durch und durch politisches Thema.
+
+Obwohl ich schon lange bei Bündnis 90 / Die Grünen Mitglied bin habe mich in der Vergangenheit bewusst aus anderen politischen Themen öffentlich herausgehalten. Aber Zeiten ändern sich. Wir befinden uns in einer Zeit großer Herausforderungen, die bedeutende Veränderungen mit sich bringen. Entscheidungen, die wir in den kommenden Jahren treffen, werden das Leben zukünftiger Generationen maßgeblich beeinflussen. Gleichzeitig erstarken politische Kräfte aus den dunkelsten Zeiten unserer Geschichte, die unsere grundlegenden Werte infrage stellen. Daher habe ich mich dazu entschieden meinen Beitrag für einer freien und offenen Gesellschaft zu leisten – sei er auch noch so klein.-->
 
 <blockquote>Es ist nicht deine Schuld, dass die Welt ist, wie sie ist. Es wär nur deine Schuld, wenn sie so bleibt. <cite> Die Ärzte</blockquote>
 
