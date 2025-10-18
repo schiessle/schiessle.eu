@@ -10,6 +10,7 @@ comments:
   host: gruene.social
   username: bjoern
   id: 113725143629936465
+draft: true
 ---
 
 Unabhängig davon wie die Wahl im Februar ausgeht ist bereits heute abzusehen, dass sich Klimaschutzmaßnahmen weg von klugen politischen Lösungen hin zu marktwirtschaftlichen Instrumenten verschieben werden. Ganz nach dem Motto: *"Der Markt regelt es!"*

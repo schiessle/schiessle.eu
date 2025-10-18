@@ -11,6 +11,7 @@ tags:
   - selfhosting
 headerImage: articles/wallabag.jpg
 headerImageCopyright: Wallabag 2.0.1
+draft: true
 ---
 
 [Wallabag][1] describes itself as a self hostable application for saving web pages. I&#8217;m using Wallabag already for quite some time and I really enjoy it to store my bookmarks, organize them by tags and access them through many different clients like the web app, the official Android app or the Firefox plug-in. 

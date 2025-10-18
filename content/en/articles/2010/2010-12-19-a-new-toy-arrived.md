@@ -11,7 +11,7 @@ tags:
   - hardware
   - kolab
   - owncloud
-
+draft: true
 ---
 <img alt="Thin Client" src="/img/articles/qbox270-homeserver.jpg" class="article-image" style="float: right; width: 300px;" />
 

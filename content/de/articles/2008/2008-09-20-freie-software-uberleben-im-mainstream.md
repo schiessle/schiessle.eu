@@ -10,6 +10,7 @@ tags:
   - FreeSoftware
   - fsfe
 aliases: /articles/2008/09/20/freie-software-uberleben-im-mainstream/
+draft: true
 ---
 Shane Coughlan, Koordinator der Freedom Task Force ([FTF][1]) der [FSFE][2], wurde von der [Wiener Fellowship-Gruppe][3] eingeladen, um über die Professionalisierung  Freier Software zu referieren. Diese gelegenheit nutze das ORF für ein ausführliches [Interview][4]:
 

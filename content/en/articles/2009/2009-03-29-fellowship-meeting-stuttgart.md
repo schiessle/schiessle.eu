@@ -12,7 +12,7 @@ tags:
   - stuttgart
 
 ---
-<img src="/img/articles/fsfe-plussy.png" class="article-image" style="float: left" />It&#8217;s time for the next [Fellowship][1] meeting in Stuttgart. It will take place at Thursday, 2 April at 19:00! We are going to meet in the &#8220;Unithekle&#8221;, Allmandring 17 , 70596 Stuttgart. Short term changes are announced in the [wiki][2]. 
+<img src="/img/articles/fsfe-plussy.png" class="article-image" style="float: left; padding: 20px;" />It&#8217;s time for the next [Fellowship][1] meeting in Stuttgart. It will take place at Thursday, 2 April at 19:00! We are going to meet in the &#8220;Unithekle&#8221;, Allmandring 17 , 70596 Stuttgart. Short term changes are announced in the [wiki][2]. 
 
 This time we want to talk about [Free Software in education][3]. I think this is an interesting and important topic. We live in the digital age. Therefore pupils should learn how to use and develop information technology in an social and sustainable way and all pupils should have equal opportunities. So if you know pupils, teachers or parents which are interested in [Free Software][4], just take them with you to the Fellowship meeting.
 

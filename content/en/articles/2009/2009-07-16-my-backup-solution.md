@@ -9,7 +9,7 @@ categories:
 tags:
   - bash
   - hacking
-
+draft: true
 ---
 For a long time I have made backups of my home partition by hand, starting from time to time [rdiff-backup][1]. But as you can imagine, this approach doesn&#8217;t generate regular and reliable backups.
 

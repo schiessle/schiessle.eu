@@ -11,6 +11,7 @@ tags:
   - support
   - FreeSoftware
 aliases: /articles/2010/12/02/freie-software-unterstutzen-i-joined-the-game/
+draft: true
 ---
 <img src="/img/articles/kde-join-the-game.png" class="article-image" style="float: right; width: 211px" />
 [&#8220;Join the Game&#8221;][1] wurde auf dem diesjährigen Linuxtag vorgestellt. Dabei handelt es sich um ein Programm des [KDE e.V.][2], welches es ermöglicht das [KDE Projekt][3] finanziell zu unterstützen.

@@ -4,6 +4,7 @@ type: "post"
 tags: ["homepage", "personal"]
 title: "From schiessle.org to schiessle.eu"
 headerImage: "articles/2024/org2eu/2002to2024.jpg"
+draft: true
 ---
 This website has been around since 2002, or at least that's the year the first copy was archived on archive.org. If you look at the top, you can see a few screenshots showing how the site has evolved over the years.
 

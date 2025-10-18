@@ -9,6 +9,7 @@ comments:
   host: gruene.social
   username: bjoern
   id: 113679323603863248
+draft: true
 ---
 
 Ich mache heute etwas, was ich zum ersten mal mache. Ich habe einen Brief an die ARD-Programmdirektoren geschrieben. Warum? Liest selbst:

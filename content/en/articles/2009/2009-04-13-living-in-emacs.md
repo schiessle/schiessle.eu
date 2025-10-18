@@ -11,7 +11,7 @@ tags:
   - gnu
   - gnus
   - org-mode
-
+draft: true
 ---
 E-Mail, News, Editing, Writing, Programming,&#8230; Since a few year now I use [GNU][1] [Emacs][2] for almost everything i do regularly on my computer. But there is still so many to discover and learn. The last few weeks I started to use [org-mode][3] for notes, ToDo lists, etc and i really love it. Especially the feature to link from your ToDo list or note directly to an mail in [Gnus][4]. Just copy (C-c l) the link to the mail in Gnus and insert (C-c C-l) it into the note. Now I can click on the link in my ToDo list and Emacs will show me directly the corresponding mail/thread in my mail client. Great!
 

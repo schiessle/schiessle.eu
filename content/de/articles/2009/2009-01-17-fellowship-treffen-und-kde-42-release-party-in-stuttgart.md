@@ -11,6 +11,7 @@ tags:
   - kde
   - stuttgart
 aliases: /articles/2009/01/17/fellowship-treffen-und-kde-42-release-party-in-stuttgart/
+draft: true
 ---
 <img src="/img/articles/fsfe-plussy.png" class="article-image" style="float: left;" />
 Am Freitag, den 30. Januar findet um 18:00 Uhr wieder ein [Fellowship][1]-Treffen in Stuttgart statt. Veranstaltungsort wird das Unithekle/Unitop an der Universität Stuttgart (Campus Vaihingen) sein.

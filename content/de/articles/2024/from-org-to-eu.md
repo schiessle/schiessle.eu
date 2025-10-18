@@ -4,6 +4,7 @@ type: "post"
 tags: ["homepage", "personal"]
 title: "Von schiessle.org zu schiessle.eu"
 headerImage: "articles/2024/org2eu/2002to2024.jpg"
+draft: true
 ---
 Diese Webseite gibt es seit 2002, zumindest ist es das Jahr, in dem die erste Kopie auf archive.org archiviert wurde. Wenn du nach oben schaust, kannst du einige Screenshots sehen, die zeigen, wie sich die Seite im Laufe der Jahre verändert hat.
 

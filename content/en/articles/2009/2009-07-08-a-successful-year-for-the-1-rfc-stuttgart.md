@@ -22,13 +22,13 @@ Here you can see a summary of the final game in Hanover against Osnabrück (Stut
 
 But this was not the end of our success in 2009. Last week we went to Graz, Austria for the RoboCup world championship. Like a few weeks ago in Hanover it was again a hard week. At the end we went home with two cups! First we won the free challenge with the presentation of our &#8220;Automatic Camera Man&#8221; and at Sunday we finally won the final and became world champion for the first time!
   
-<img class="article-image" style="float: right; width: 200px" src="/img/articles/robocup09_result.png" />
+<img class="article-image" style="float: right; width: 220px; padding: 20px;" src="/img/articles/robocup09_result.png" />
   
 The tournament started quite well with 6:0 wins in the first round robin. In the second round robin we had our only defeat and finished the round with 3:1 wins. The third round robin ended with 2:0 wins. In the semifinal we won against MRL (Iran) 4:1. Than in the final we met Tech United (Eindhoven, Netherlands) and beat them 4:1 for the world championship.
 
 This is the team which made all this happen:
   
-<img class="article-image center" style="width: 400px;" src="/img/articles/robocup09_team.png" />
+<img class="article-image center" style="width: 420px; padding: 20px;" src="/img/articles/robocup09_team.png" />
 
 Below you can see a video, recorded by Tech United, from the final (Stuttgart = magenta; Tech United = cyan).
 

@@ -9,6 +9,7 @@ categories:
 tags:
   - fsfe
 aliases: /articles/2009/11/14/die-fsfe-braucht-dich/
+draft: true
 ---
 **_Die [Free Software Foundation Europe (FSFE)][1] leistet mittlerweile seit 2001 erfolgreiche Arbeit für [Freie Software][2] in Europa._** Viele wichtigen Ziele wurden in den Jahren erreicht, vom erfolgreichen [aufbrechen von Monopolen][3] über die abwehren von [Softwarepatenten][4] bis hin zum Aufbau der [Freedom Task Force][5], Europas führende Netzwerk zu Rechtsfragen Rund um Freier Software. All dies war nur durch die großartige Unterstützung möglich, die die FSFE bisher erfahren hat.
 

@@ -7,6 +7,7 @@ title = "The Power of Workflow Scripts"
 headerImage = "articles/gears.jpg"
 headerImageCopyright = "By Malcolm Lightbody (Unsplash: https://unsplash.com/photos/401OD83Ke6o)"
 aliases = '/articles/2019/04/05/the-power-of-workflow-scripts/'
+draft = true
 +++
 
 [Nextcloud][1] has the ability to define some conditions under which external scripts are executed. The app which makes this possible is called ["Workflow Script"][2]. I always knew that this powerful tool exists, yet I never really had a use case for it. This changed last week.

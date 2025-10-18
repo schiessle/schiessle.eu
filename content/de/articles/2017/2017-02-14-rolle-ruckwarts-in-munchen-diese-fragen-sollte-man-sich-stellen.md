@@ -14,7 +14,7 @@ tags:
   - politik
 aliases: /articles/2017/02/14/rolle-ruckwarts-in-munchen-diese-fragen-sollte-man-sich-stellen/
 ---
-<img src="/img/articles/limux.png" width="300" style="float: right" />
+<img src="/img/articles/limux.png" width="320" style="float: right; padding: 20px;" />
 
 Bereits diesen Mittwoch soll die Entscheidung fallen: München will bis 2021 die Nutzung des GNU/Linux-Desktop-Clients &#8220;LiMux&#8221; beenden und damit ein erfolgreiches Leuchtturmprojekt beenden. Ich habe dazu einen ausführlichen [Artikel auf Netzpolitik.org veröffentlicht][1]. Bürger haben ein Recht darauf, dass der Stadtrat verantwortungsvoll und professionell arbeitet. Angesichts der Tragweite der Entscheidung sollte auf jede der folgenden Fragen den beteiligten Stadträten die Antwort daher bereits vorliegen. Gerne dürfen diese Fragen auch als Grundlage verwendendet werden um die Entscheidungsträger zu kontaktieren.
 

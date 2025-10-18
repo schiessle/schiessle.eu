@@ -12,7 +12,7 @@ tags:
 aliases: /articles/2010/10/12/software-freedom-day-in-offenburg/
 ---
 
-<img src="/img/articles/sfd2010.jpg" class="article-image" style="float: right; width: 400px" />
+<img src="/img/articles/sfd2010.jpg" class="article-image" style="float: right; width: 420px; padding: 20px;" />
 
 Letzten Samstag durfte ich den diesjährigen [Software Freedom Day (SFD)][1] an der FH Offenburg feiern. Organisiert wurde die Veranstaltung von der [LugOG][2] und der [FreieSoftwareOG][3]-Gemeinschaft. Es wurde ein abwechslungsreiches Programm mit zwei Vortragsreihen zusammengestellt. Dabei hatte ich die Ehre die Keynote zu halten. Beim Thema habe ich mich von [Reinhard Müller][4] und dem [&#8220;Mach dich Frei!&#8221;-T-Shirt][5] der FSFE inspirieren lassen. Nach dem Feedback zu urteilen ist der Vortrag sehr gut angekommen, daher werde ich diesen in der einen oder anderen Form sicher wiederverwenden. Die Folien dazu gibt es [hier][6].
 
