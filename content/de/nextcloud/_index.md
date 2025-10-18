@@ -8,16 +8,21 @@ quoteauthor: "Joseph Weizenbaum"
 
 # Nextcloud
 
-Nextcloud ist die datenschutzfreundliche Open-Source-Lösung für die digitale Zusammenarbeit. Als On-Premise-Lösung entscheidest du alleine wo deine Daten gespeichert sind und wer darauf Zugriff hat.
+Nextcloud ist die führenden OpenSource Plattform für digitale Souveränität und Zusammenarbeit. Als On-Premise-Lösung hat man zu jeder Zeit die volle Kontrolle darüber wo die Daten gespeichert sind und wer darauf Zugriff hat.
 
 ### Ein paar Stationen meiner Karriere
 
-Ich arbeite seit über 20 Jahren in der Open-Source-Softwarebranche. Meine Karriere begann ich als Softwareentwickler bei ownCloud, war Mitbegründer von Nextcloud und habe seitdem verschiedene Verantwortungsbereiche übernommen.
+Ich bin seit über zwei Jahrzehnte in der Open-Source-Softwarebranche tätig. Meine Karriere begann als Softwareentwickler bei ownCloud. Anschließend war ich Mitgründer von Nextcloud und habe dort im Laufe der Jahre verschiedene strategische und operative Aufgaben übernommen.
 
-- Als Softwareentwickler bei Nextcloud war ich maßgeblich an der Entwicklung zentraler Funktionen beteiligt, darunter Dateifreigaben, Ende-zu-Ende-Verschlüsselung, Föderation sowie Global Scale – eine Architektur, die für den Einsatz bei Millionen von Nutzern ausgelegt ist.
-- Nach mehreren Jahren in der Softwareentwicklung habe ich den direkten Kontakt zu den Menschen und Organisationen gesucht, die unsere Lösungen einsetzen. Dies führte zu meinem Wechsel in den Bereich Sales Engineering, wo ich unsere Kunden gezielt dabei unterstützen kann, Nextcloud erfolgreich in ihren Arbeitsabläufen zu integrieren.
-- Mit meiner Erfahrung aus mehr als 30 Jahren in der Freien-Software-Gemeinschaft unterstütze ich unsere Teams und Kunden bei allen Fragen rund um Open Source Lizenzen.
-- Heute leite ich das PreSales-Team bei Nextcloud und verantworte ein verteiltes Team, das über verschiedene Zeitzonen und kulturelle Hintergründe hinweg zusammenarbeitet. Ich bin ein überzeugter Verfechter diverser Teams sowie von remote, asynchronen und selbstorganisierten Arbeitsweisen – für mich sind sie der Schlüssel zu starker und effektiver Teams in der heutigen Welt. Zusammen unterstützen wir unseren Kunden dabei Nextcloud erfolgreich in ihre Abreitsabläufe zu integrieren.
+Heute bin ich **PreSales Lead bei Nextcloud** und leite ein verteiltes Team, das über mehrere Zeitzonen hinweg zusammenarbeitet. Ich bin überzeugt davon, dass Vielfalt sowie remote, asynchrone und selbstorganisierte Arbeitsweisen entscheidend sind, um in der heutigen Welt erfolgreiche Teams aufzubauen. Gemeinsam mit meinem Team unterstütze ich Unternehmen dabei, Nextcloud nahtlos in ihre Geschäftsprozesse zu integrieren und so Effizienz, Sicherheit und nachhaltigen Erfolg zu fördern.
+
+Mein umfangreiches Open-Source-Erfahrung – das bis in die 1990er-Jahre zurückreicht – bringe ich ein, um sowohl unsere internen Teams als auch unsere Kunden bei allen Fragen rund um den Einsatz von Open Source zu unterstützen.
+
+**Stationen meiner bisherigen Laufbahn**
+
+- **Softwareentwicklung bei Nextcloud:** Wesentliche Beiträge zur Entwicklung zentraler Funktionen wie Dateifreigabe, serverseitige und Ende-zu-Ende-Verschlüsselung, Föderation sowie der „Global Scale“-Architektur, die Installationen mit Millionen von Nutzern ermöglicht.
+
+- **Wechsel in den Bereich Sales Engineering:** Nach mehreren Jahren in der Entwicklung wollte ich enger mit unseren Anwendern und Kunden zusammenarbeiten. Heute nutze ich meine technische Expertise, um Unternehmen umfassend bei der erfolgreichen Einführung und Nutzung von Nextcloud zu begleiten.
 
 ### Weiterführende Links
 

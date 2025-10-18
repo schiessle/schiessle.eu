@@ -8,16 +8,22 @@ quoteauthor: "Joseph Weizenbaum"
 
 # Nextcloud
 
-Nextcloud is the privacy-friendly, fully Free Software, content collaboration platform. As a on-premise solution only you decide where your data is stored and who has access to it.
+Nextcloud is the leading Open Source platform for digital sovereignty and collaboration. As an on-premises solution, it gives organizations full control at all times over where their data is stored and who has access to it.
 
 ### A few highlights
 
-I worked in the Open Source software industry for over 20 years. I started out as a software engineer at ownCloud, co-founded Nextcloud and and took over various responsibilities since than.
+I have been active in the Open Source software industry for more than two decades. My career began as a software engineer at ownCloud, after which I co-founded Nextcloud and have since taken on a range of strategic and operational responsibilities within the organization.
 
-- As a software engineer at Nextcloud, I played a key role in the development of core features including file sharing capabilities, end-to-end encryption, federation, and Global Scale — an architecture designed to support deployments serving millions of users.
-- After several years focused on software development, I wanted to engage more directly with the individuals and organizations using our solutions. This led me to transition into Sales Engineering, where I support clients in successfully introducing Nextcloud into their organizations.
-- With my experience from more than 30 years in the Free Software community, I support our teams and customers with all questions related to Open Source licenses.
-- Today, I serve as the PreSales Lead at Nextcloud, where I manage a distributed team operating across multiple time zones and cultural backgrounds. I'm a strong advocate of diverse teams and remote, asynchronous and self-organized ways of working — I see them as key to building strong, effective teams in today’s world. Together, we enable our customers to seamlessly integrate Nextcloud into their business processes for maximum efficiency and success.
+Currently, I serve as the **PreSales Lead at Nextcloud**, where I manage a distributed team spanning across multiple time zones. I’m a strong advocate of diversity and remote, asynchronous, and self-organized work models — approaches I believe are essential to building high-performing teams in today’s global environment. Together with my team, I help organizations integrate Nextcloud seamlessly into their business processes, driving efficiency, security, and long-term success.
+
+Drawing on my extensive Open Source background — dating back to the 1990s — I also advise both internal teams and customers on best practices for adopting and leveraging Open Source software effectively.
+
+
+**Career highlights include:**
+
+- **Software Engineering at Nextcloud:** Contributed to the development of key platform components such as file sharing, server-side and end-to-end encryption, federation, and the Global Scale architecture supporting deployments for millions of users.
+
+- **Transition to Sales Engineering:** After several years in development, I shifted focus toward customer engagement, leveraging my technical expertise to provide comprehensive, solution-oriented support that bridges technology and business needs.
 
 ### Additional resources
 
