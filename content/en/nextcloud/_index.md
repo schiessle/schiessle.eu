@@ -10,14 +10,13 @@ quoteauthor: "Joseph Weizenbaum"
 
 Nextcloud is the leading Open Source platform for digital sovereignty and collaboration. As an on-premises solution, it gives organizations full control at all times over where their data is stored and who has access to it.
 
-### A few highlights
+### My role at Nextcloud
 
 I have been active in the Open Source software industry for more than two decades. My career began as a software engineer at ownCloud, after which I co-founded Nextcloud and have since taken on a range of strategic and operational responsibilities within the organization.
 
 Currently, I serve as the **PreSales Lead at Nextcloud**, where I manage a distributed team spanning across multiple time zones. I’m a strong advocate of diversity and remote, asynchronous, and self-organized work models — approaches I believe are essential to building high-performing teams in today’s global environment. Together with my team, I help organizations integrate Nextcloud seamlessly into their business processes, driving efficiency, security, and long-term success.
 
 Drawing on my extensive Open Source background — dating back to the 1990s — I also advise both internal teams and customers on best practices for adopting and leveraging Open Source software effectively.
-
 
 **Career highlights include:**
 

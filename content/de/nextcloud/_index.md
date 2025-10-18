@@ -10,7 +10,7 @@ quoteauthor: "Joseph Weizenbaum"
 
 Nextcloud ist die führenden OpenSource Plattform für digitale Souveränität und Zusammenarbeit. Als On-Premise-Lösung hat man zu jeder Zeit die volle Kontrolle darüber wo die Daten gespeichert sind und wer darauf Zugriff hat.
 
-### Ein paar Stationen meiner Karriere
+### Meine Rolle bei Nextcloud
 
 Ich bin seit über zwei Jahrzehnte in der Open-Source-Softwarebranche tätig. Meine Karriere begann als Softwareentwickler bei ownCloud. Anschließend war ich Mitgründer von Nextcloud und habe dort im Laufe der Jahre verschiedene strategische und operative Aufgaben übernommen.
 
