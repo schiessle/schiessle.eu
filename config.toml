@@ -114,7 +114,7 @@ articles = "/articles/:year/:month/:day/:slug"
     avatar = "profile.jpg"
     frontimage = "frontimage.jpg"
     fediverse = "@bjoern@social.schiessle.eu"
-    fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern', 'https://social.schiessle.eu/@bjoern', 'https://social.schiessle.eu/@blog']
+    fediverseaccounts = ['https://mastodon.social/@bjoern', 'https://gruene.social/@bjoern', 'https://social.schiessle.eu/@bjoern']
 
 
 [taxonomies]
@@ -125,6 +125,9 @@ series = "series"
 [params.social]
   Mastodon      = "https://social.schiessle.eu/@bjoern"
   LinkedIn      = "schiessle"
+  #EMail         = "bjoern@schiessle.org"
+  #Matrix        = "https://matrix.to/#/@bjoern:schiessle.org"
+  #Gnupg         = "/data/gpg-key.txt"
 
   CommentsProvider = "https://social.schiessle.ei/@blog"
   Webmentions = true
