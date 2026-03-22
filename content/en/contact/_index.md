@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-headerimage: "/img/talk.jpg"
+headerimage: "/img/contact.png"
 layout: "static"
 ---
 
@@ -24,7 +24,7 @@ layout: "static"
 
 <i class="fa fa-linkedin" aria-hidden="true"></i> <a href="http://linkedin.com/in/schiessle">LinkedIn</a> - professional network
 
-## Member or supporter of
+# Member or supporter of
 
 <div class="membership">
 <a href="https://freiheitsrechte.org/" title="Gesellschaft füre Freiheitsrechte"><img src="/img/gff.png"></a>

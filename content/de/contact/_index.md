@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-headerimage: "/img/talk.jpg"
+headerimage: "/img/contact.png"
 layout: "static"
 ---
 
