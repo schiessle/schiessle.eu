@@ -2,17 +2,3 @@
     Header always set Access-Control-Allow-Origin "*"
 </IfModule>
 
-RewriteEngine On
-RewriteBase /
-
-# Redirect any schiessle.net (with or without www) to schiessle.eu (non-www, HTTPS)
-RewriteCond %{HTTP_HOST} ^(www\.)?schiessle\.net$ [NC]
-RewriteRule ^ https://schiessle.eu%{REQUEST_URI} [L,R=301]
-
-# Redirect any schiessle.org (with or without www) to schiessle.eu (non-www, HTTPS)
-RewriteCond %{HTTP_HOST} ^(www\.)?schiessle\.org$ [NC]
-RewriteRule ^ https://schiessle.eu%{REQUEST_URI} [L,R=301]
-
-# Redirect www.schiessle.* to schiessle.* without www
-RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
-RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
