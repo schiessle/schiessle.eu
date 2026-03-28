@@ -1,44 +1,58 @@
 name: Presentations
 source:
 
+  - title: Digital Sovereignty or Digital Dependency
+    summary: According to innovation theory, success depends not only on having a great idea but also on introducing it at the right time. Since the 1980s, the Free Software movement (aka Open Source) has emphasized independence and control over our digital lives. In recent years, shifting political circumstances have led to growing recognition of these principles — now widely discussed under the term “Digital Sovereignty.” Today, we have a unique opportunity to drive positive change in both public institutions and private enterprises. Let’s seize it!
+    date: 2026
+    location: Stuttgart, Germany - OpenChain & Friends
+    image: 2026-03-24 - Digital Sovereignty or Digital Dependency.png
+    language: en
+
+  - title: Your Infrastructure; Your Rules
+    summary: Operating an on‑premise solution differs fundamentally from providing software-as-a-service — especially when it comes to deployment and operation. On‑premise solution must empower the organization itself to operate the service efficiently within its own technical and organizational context. This requires flexibility to adapt to diverse infrastructures, existing expertise, and established workflows. Nextcloud provides everything you need to run the service the way you want it.
+    date: 2026
+    location: Oslo, Norway - CS3
+    image: 2026-03-17 - Your Infrastructure, Your Rules.png
+    language: en
+
   - title: Nextcloud - Did you know?
     summary: Over the years, Nextcloud became a powerful content collaboration platform. Even long-time Nextcloud users often overlook many of the (often) small but really useful features. In order to change this, it was time for a "Nextcloud - Did you know?" talk.
     date: 2023
-    location: Bolzano (SFSCon)
+    location: Bolzano, South Tyrol -SFSCon
     image: 2023-11-10 Nextcloud - did you know.png
-    slides: 2023-11-10 Nextcloud - did you know.pdf
+#    slides: 2023-11-10 Nextcloud - did you know.pdf
     language: en
 
   - title: Nextcloud Hub
     summary: A introduction about the current state of Nextcloud given at RigaComm with the sub-title "Your complete GDPR compliant content collaboration platform"
     date: 2023
-    location: Riga
+    location: Riga, Latvia
     image: 2023-10-07 - rigacomm.png
-    slides: 2023-10-07 - rigacomm.pdf
+#    slides: 2023-10-07 - rigacomm.pdf
     language: en
 
   - title: The next 40 years of Free Software
     summary: The talk was given at the GNU 40th Anniversary. I was pleased to be invited as the only representative of a Free Software company. The talk gives a positive outlook for the future and shows how new challenges can be solved by using Nextcloud and the latest development in the area of AI as an exemple. 
     date: 2023
-    location: Bienne
+    location: Bienne, Switzerland
     image: 2023-09-27 - GNU 40.png
-    slides: 2023-09-27 - GNU 40.pdf
+#    slides: 2023-09-27 - GNU 40.pdf
     language: en
 
   - title: Nextcloud Talk
     summary: Real-time commuinication in a file sync&share environment. Nextcloud envolved from a file sync & share solution to a full featured but still modular collaboration platform. Nextcloud Talk is a component which becomes more and more popular and enables Nextcloud users to perform 1:1 or group chats, video and audio calls. This presentation gives a introduction to the latest version of Nextcloud Talk, released together with Nextcloud 18 
     date: 2003
-    location: Copenhagen, Sweden (CS3)
+    location: Copenhagen, Sweden - CS3
     image: 2022-03-07 - Nextcloud Talk.png
-    slides: 2022-03-07 - Nextcloud Talk.pdf
+#    slides: 2022-03-07 - Nextcloud Talk.pdf
     language: en
 
   - title: New Challenges for Free Software business models
     summary: Different Free Software business models evolved over the past and the most successful are threaten these days by the raise of IaaS providers. What does this mean for the future of economical success of Free Software? 
     date: 2019
-    location: Bolzano (SFSCon)
+    location: Bolzano - SFSCon
     image: 2019-11-16 - New Challenges for Free Software business models.png
-    slides: 2019-11-16 - New Challenges for Free Software business models.pdf
+#    slides: 2019-11-16 - New Challenges for Free Software business models.pdf
     article: /articles/2019/11/17/new-challenges-for-free-software-business-models/
     language: en
 
@@ -47,16 +61,16 @@ source:
     date: 2018
     location: Dresden
     image: 2018-10-17 - Freie Software - Eine Einführung.png
-    slides: 2018-10-17 - Freie Software - Eine Einführung.pdf
+#    slides: 2018-10-17 - Freie Software - Eine Einführung.pdf
     article: /articles/2018/10/17/eine-einführung-in-freie-software/
     language: de
 
   - title: Software Freedom in the Cloud
     summary: This is part of my day-to-day job but I also work on this project and on various apps in my spare time.
     date: 2018
-    location: Strasbourg (RMLL)
+    location: Strasbourg, France - RMLL
     image: 2018-07-07 - software-freedom-in-the-cloud.png
-    slides: 2018-07-07 - software-freedom-in-the-cloud.pdf
+#    slides: 2018-07-07 - software-freedom-in-the-cloud.pdf
     article: /articles/2017/11/14/software-freedom-in-the-cloud/
     language: en
 
@@ -65,6 +79,6 @@ source:
     date: 2017
     location: Fellback
     image: 2017 - Fellbacher Weltwochen.png
-    slides: 2017 - Fellbacher Weltwochen.pdf
+#    slides: 2017 - Fellbacher Weltwochen.pdf
     article: /articles/2017/09/22/freie-software-auf-den-fellbacher-weltwochen/
     language: de
