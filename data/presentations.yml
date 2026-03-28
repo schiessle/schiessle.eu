@@ -26,7 +26,7 @@ source:
   - title: Nextcloud Hub
     summary: A introduction about the current state of Nextcloud given at RigaComm with the sub-title "Your complete GDPR compliant content collaboration platform"
     date: 2023
-    location: Riga, Latvia
+    location: Riga, Latvia - RigaComm
     image: 2023-10-07 - rigacomm.png
 #    slides: 2023-10-07 - rigacomm.pdf
     language: en
@@ -50,9 +50,17 @@ source:
   - title: New Challenges for Free Software business models
     summary: Different Free Software business models evolved over the past and the most successful are threaten these days by the raise of IaaS providers. What does this mean for the future of economical success of Free Software? 
     date: 2019
-    location: Bolzano - SFSCon
+    location: Bolzano, South Tyrol - SFSCon
     image: 2019-11-16 - New Challenges for Free Software business models.png
 #    slides: 2019-11-16 - New Challenges for Free Software business models.pdf
+    article: /articles/2019/11/17/new-challenges-for-free-software-business-models/
+    language: en
+
+  - title: Using strong Copyleft to build a sustainable business
+    summary: Many Free Software projects use non-protective licenses and then build additional governance structures around the project to welcome a diverse community of contributors — from enterprises and NGOs to individual developers. At Nextcloud, we take a different approach. The legal foundation for everyone is defined by the GNU AGPLv3, ensuring a level playing field where all contributors share the same rights and responsibilities. This clear legal framework allows us to maintain a leaner, more transparent, and highly efficient governance structure.
+    date: 2019
+    location: Brussels, Belgium - CopyleftConf
+    image: 2019 - Using strong copyleft to build a sustainable business.png
     article: /articles/2019/11/17/new-challenges-for-free-software-business-models/
     language: en
 
