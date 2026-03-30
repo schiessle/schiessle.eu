@@ -16,7 +16,7 @@ source:
     language: en
 
   - title: Nextcloud - Did you know?
-    summary: Over the years, Nextcloud became a powerful content collaboration platform. Even long-time Nextcloud users often overlook many of the (often) small but really useful features. In order to change this, it was time for a "Nextcloud - Did you know?" talk.
+    summary: Over the years, Nextcloud became a powerful content collaboration platform. Even long-time Nextcloud users sometimes overlook many of the (often) small but really powerful features. In order to change this, it was time for a "Nextcloud - Did you know?" talk.
     date: 2023
     location: Bolzano, South Tyrol -SFSCon
     image: 2023-11-10 Nextcloud - did you know.png
@@ -24,7 +24,7 @@ source:
     language: en
 
   - title: Nextcloud Hub
-    summary: A introduction about the current state of Nextcloud given at RigaComm with the sub-title "Your complete GDPR compliant content collaboration platform"
+    summary: A introduction about the current state of Nextcloud given at RigaComm with the sub-title with the focus on how to run a GDPR compliant content collaboration platform in your organization.
     date: 2023
     location: Riga, Latvia - RigaComm
     image: 2023-10-07 - rigacomm.png
@@ -32,7 +32,7 @@ source:
     language: en
 
   - title: The next 40 years of Free Software
-    summary: The talk was given at the GNU 40th Anniversary. I was pleased to be invited as the only representative of a Free Software company. The talk gives a positive outlook for the future and shows how new challenges can be solved by using Nextcloud and the latest development in the area of AI as an exemple. 
+    summary: This talk was given at the GNU 40th Anniversary. It was an honor to be invited as the only representative from a Free Software company. The presentation offers an optimistic outlook on the future of Free Software. Free Software originally emerged as a positive, forward-looking response to the rise of proprietary software. Today, we face new challenges — from artificial intelligence to mobile operating systems and beyond. How can we preserve this positive spirit in addressing them, and how can Nextcloud contribute to that mission?
     date: 2023
     location: Bienne, Switzerland
     image: 2023-09-27 - GNU 40.png
@@ -40,7 +40,7 @@ source:
     language: en
 
   - title: Nextcloud Talk
-    summary: Real-time commuinication in a file sync&share environment. Nextcloud envolved from a file sync & share solution to a full featured but still modular collaboration platform. Nextcloud Talk is a component which becomes more and more popular and enables Nextcloud users to perform 1:1 or group chats, video and audio calls. This presentation gives a introduction to the latest version of Nextcloud Talk, released together with Nextcloud 18 
+    summary: Real-time communication in a file sync&share environment. Nextcloud evolved from a file sync & share solution to a full featured but still modular collaboration platform. Nextcloud Talk is a component which becomes more and more popular and enables Nextcloud users to perform 1-to-1 or group chats, video- and audio-calls. This presentation gives a introduction to the latest version of Nextcloud Talk, released together with Nextcloud 18.
     date: 2003
     location: Copenhagen, Sweden - CS3
     image: 2022-03-07 - Nextcloud Talk.png
@@ -48,7 +48,7 @@ source:
     language: en
 
   - title: New Challenges for Free Software business models
-    summary: Different Free Software business models evolved over the past and the most successful are threaten these days by the raise of IaaS providers. What does this mean for the future of economical success of Free Software? 
+    summary: Over the years, various Free Software business models have emerged — yet today, many of the most successful ones are being challenged by the rise of large cloud providers. What does this shift mean for the future economic sustainability and success of Free Software?
     date: 2019
     location: Bolzano, South Tyrol - SFSCon
     image: 2019-11-16 - New Challenges for Free Software business models.png
@@ -73,7 +73,7 @@ source:
     language: de
 
   - title: Software Freedom in the Cloud
-    summary: This is part of my day-to-day job but I also work on this project and on various apps in my spare time.
+    summary: Originally, Free Software was defined around the user’s rights regarding software running on their own computers — rights that were tied to possession of a copy of the software. In the era of Software-as-a-Service (SaaS), however, many people use software that runs on other people’s computers and never actually receive a copy themselves. What does this shift mean for the principles of Free Software, and how can the concept of software freedom be reinterpreted in today’s world of cloud computing?
     date: 2018
     location: Strasbourg, France - RMLL
     image: 2018-07-07 - software-freedom-in-the-cloud.png
