@@ -11,6 +11,7 @@ tags:
   - kde
   - stuttgart
 aliases: /articles/2009/07/20/kde-release-party-und-fellowship-treffen-in-stuttgart/
+draft: true
 ---
 Es wird mal wieder Zeit für ein [Fellowship][1]-Treffen in Stuttgart!
 

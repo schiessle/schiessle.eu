@@ -8,7 +8,7 @@ categories:
   - english
 tags:
   - fsfe
-
+draft: true
 ---
 Today the Free Software Foundation Europe (FSFE) [celebrates][1] his 2<SUP>3</SUP> birthday! For 8 years now, the FSFE works for basic rights and freedom in the digital age, a world in which our life increasingly depends on software.
 

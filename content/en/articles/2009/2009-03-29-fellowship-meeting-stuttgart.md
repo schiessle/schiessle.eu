@@ -10,7 +10,7 @@ tags:
   - education
   - fsfe
   - stuttgart
-
+draft: true
 ---
 <img src="/img/articles/fsfe-plussy.png" class="article-image" style="float: left; padding: 20px;" />It&#8217;s time for the next [Fellowship][1] meeting in Stuttgart. It will take place at Thursday, 2 April at 19:00! We are going to meet in the &#8220;Unithekle&#8221;, Allmandring 17 , 70596 Stuttgart. Short term changes are announced in the [wiki][2]. 
 

@@ -10,7 +10,7 @@ tags:
   - FreeSoftware
   - open standards
   - pdf
-
+draft: true
 ---
 As a GNU/Linux user i&#8217;m used to have PDF export in almost every program. With Office 2007 Microsoft finally wants to offer this common feature to their users too. But it seems like Adobe doesn&#8217;t like this idea. As cnet [reported][1] Adobe asked Microsoft to remove the PDF export feature or pay a fee for it.
   

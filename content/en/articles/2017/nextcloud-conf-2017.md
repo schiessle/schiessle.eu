@@ -8,7 +8,7 @@ title = "Nextcloud Conference 2017: Free Software licenses in a Nutshell"
 summary = "Lightening talk about Free Software licensing and how it is handled at Nextcloud."
 location = "Nextcloud Conference 2017 in Berlin, Germany"
 slides = "true"
-headerImage = "nextcloud.png"
+headerImage = "articles/slides/ncconf2017-licenses/free-software-licenses.png"
 aliases = '/articles/2017/09/25/nextcloud-conference-2017-free-software-licenses-in-a-nutshell/'
 +++
 

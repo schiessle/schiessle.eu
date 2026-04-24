@@ -9,7 +9,7 @@ categories:
 tags:
   - copyright
   - drm
-
+draft: true
 ---
 The so-called &#8220;iPod law&#8221; contains reduced fines for file sharing and forced companies to open their DRM specification to enable competition.
 

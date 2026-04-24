@@ -9,7 +9,7 @@ categories:
 tags:
   - education
   - FreeSoftware
-
+draft: true
 ---
 At the moment Free Software in education is one of my main interests in the Free Software ecosystem. [FSFE&#8217;s Fellowship wiki][1] already provides some useful information on this topic. It&#8217;s quite interesting to see the development in this area. Further I think schools play an important role for the adoption of Free Software in many areas. What pupils learn and get used to during school is what they want to use and what they demand if they enter the business world. I also think that it is important to get as early as possible at least a basic idea about the role of software in the information society. 
 

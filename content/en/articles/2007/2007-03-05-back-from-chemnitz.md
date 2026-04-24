@@ -8,7 +8,7 @@ categories:
   - english
 tags:
   - fsfe
-
+draft: true
 ---
 <img src="/img/articles/clt07_fsfe_booth.png" class="article-image" style="float: right;" />
 At this weekend Rainer and I were in Chemnitz at the [&#8220;Chemnitzer Linux Tage&#8221; (CLT)][1]. It was the first time that FSFE had a booth at this event and for me it was the first time going to a fair especially to work at the FSFE booth.

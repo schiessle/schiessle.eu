@@ -8,7 +8,7 @@ title = "Real-time communication and collaboration in a file sync & share enviro
 summary = "Nextcloud envolved from a file sync & share solution to a full featured but still modular collaboration platform. Nextcloud Talk is a component which becomes more and more popular and enables Nextcloud users to perform 1:1 or group chats, video and audio calls. This presentation gives a introduction to the latest version of Nextcloud Talk, released together with Nextcloud 18"
 location = "Copenhagen, Sweden (CS3) and Brussels, Belgium (FOSDEM)"
 slides = "true"
-headerImage = "nextcloud.png"
+headerImage = "nextcloud-talk.png"
 aliases = '/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/'
 +++
 

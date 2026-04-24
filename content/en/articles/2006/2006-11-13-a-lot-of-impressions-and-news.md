@@ -10,7 +10,7 @@ tags:
   - fsfe
   - java
   - FreeSoftware
-
+draft: true
 ---
 I&#8217;m back from the SFSCon and the first international FSFE Fellowship Meeting in Bolzano (Italy). For me i can say that it was a great event and it gaves me the opportunity to meet a lot of great people from the Free Software Foundation Europe and around Free Software in general.
 

@@ -4,7 +4,7 @@ categories: ["english"]
 type: "post"
 tags: ["Nextcloud", "openid"]
 title: "Nextcloud and OpenID-Connect"
-headerImage: "nextcloud.png"
+headerImage: "articles/2023/nextcloud-oidc.png"
 aliases: "/articles/2023/07/04/nextcloud-and-openid-connect/"
 comments:
   host: mastodon.social

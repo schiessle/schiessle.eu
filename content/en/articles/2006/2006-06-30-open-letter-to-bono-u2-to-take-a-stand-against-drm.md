@@ -9,7 +9,7 @@ categories:
 tags:
   - copyright
   - drm
-
+draft: true
 ---
 [DefectiveByDesign][1], a [FSF][2] campaign to eliminate DRM, has written an open letter to [Bono][3] the lead singer of the Irish rock band [U2][4] to take a stand against Digital Restrictions Management (DRM). The group has focused on Bono because of his social activism and leadership in the music industry. The aim is to collect 10.000 signatures, at which point they will seek an audience with Bono, discuss with him the threats posed by DRM and request that he be the final signer.
 

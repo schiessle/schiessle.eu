@@ -12,6 +12,7 @@ tags:
   - hacking
   - python
 headerImage: articles/guake.png
+draft: true
 ---
 
 [Guake][1] is a top-down &#8220;Quake-style&#8221; terminal. I use it on a daily basis on the Xfce desktop. The only drawback, Guake doesn&#8217;t work the way I want it on a multi-monitor setup. On such a setup the terminal always starts on the main (left) monitor. But for many people, including myself, the left monitor is the small Laptop monitor. Therefor many people prefer to open the terminal on the secondary (right) monitor. If you search for &#8220;Guake multi-monitor&#8221; you can find many patches to achieve this behavior.

@@ -9,7 +9,7 @@ categories:
 tags:
   - FreeSoftware
   - fun
-
+draft: true
 ---
 While browsing the Web i have found the video presentation [&#8220;Free Software and the Matrix&#8221;][1] by Alexandre Oliva.
 

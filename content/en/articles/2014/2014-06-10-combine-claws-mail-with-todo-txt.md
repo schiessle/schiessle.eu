@@ -10,7 +10,7 @@ tags:
   - claws
   - hacking
   - todo.txt
-
+draft: true
 ---
 I use [Claws Mail][1] for many years now. I like to call it &#8220;the mutt mail client for people who prefer a graphical user interface&#8221;. Like Mutt, Claws is really powerful and allows you to adjust it exactly to your needs. During the last year I began to enjoy managing my open tasks with [ToDo.txt][2]. A powerful but still simple way to manage your tasks based on text files. This allows me not only to manage my tasks on my computer but also to keep it in sync with my mobile devices. But there is one thing I always missed. Often a task starts with an email conversation and I always wanted to be able to transfer a mail easily to as task in a way, that the task links back to the original mail conversation. Finally I found some time to make it happen and this is the result:
 

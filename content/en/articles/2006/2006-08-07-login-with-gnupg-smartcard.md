@@ -9,7 +9,7 @@ categories:
 tags:
   - gnupg
   - smartcard
-
+draft: true
 ---
 Libpam-poldi allows you to use your Fellowship crypto card to log in your GNU/Linux system.
 

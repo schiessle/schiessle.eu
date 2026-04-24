@@ -10,6 +10,7 @@ tags:
   - fsfe
   - stuttgart
 aliases: /articles/2008/08/18/erstes-fellowship-treffen-in-stuttgart/
+draft: true
 ---
 Am Freitag, den 22. August wird um 19:00 Uhr das erste [Fellowship Treffen in Stuttgart][1] stattfinden. Veranstaltungsort wird das Unithekle/Unitop an der Universität Stuttgart (Campus Vaihingen) sein. Einen genauen Lageplan findet ihr [hier][2].
 

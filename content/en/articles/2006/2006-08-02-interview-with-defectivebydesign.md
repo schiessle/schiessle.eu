@@ -8,7 +8,7 @@ categories:
   - english
 tags:
   - drm
-
+draft: true
 ---
 Thanks to Markus from [netzpolitik.org][1] i have found this interesting [interview][2] with the [DefectiveByDesign][3] campaign.
 

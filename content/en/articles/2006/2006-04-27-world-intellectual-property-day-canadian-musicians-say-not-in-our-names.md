@@ -9,7 +9,7 @@ categories:
 tags:
   - copyright
   - drm
-
+draft: true
 ---
 April 26th was the [&#8220;World Intellectual Property Day&#8221; (German)][1]. Brigitte Zypries, minister of justice of Germany, said &#8220;We need a better sense of right and wrong for &#8216;intellectual property'&#8221; and announced that the protection of &#8216;intellectual property&#8217; will be the main focus when Germany will held the Presidency of the Council of the European Union in 2007.
 

@@ -14,6 +14,7 @@ tags:
   - politik
   - swpat
 aliases: /articles/2009/09/10/bundestagswahl-fragt-eure-kandidaten-nach-freie-software-und-offene-standards/
+draft: true
 ---
 Es ist wieder mal so weit, nur noch wenige Tage bis zur Bundestagswahl. Am 27. September sind wir alle dazu aufgerufen, unser Kreuzchen zu setzen und damit den Bundestag für die nächsten 4 Jahre zu wählen. In kaum einer anderen Zeit sind die Politiker so gesprächsbereit und auskunftsfreudig, dies will auch die [Free Software Foundation Europe (FSFE)][1] nutzen und ruft dazu auf, [die Kandidatinnen/Kandidaten zur Bundestagswahl nach ihren Positionen zu Freier Software und Offenen Standards zu fragen][2]. 
 
