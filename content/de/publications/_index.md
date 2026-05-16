@@ -6,7 +6,7 @@ quote: "Before the publication, the author has an undeniable and unlimited right
 quoteauthor: "Victor Hugo (1870)"
 ---
 
-Die meisten meiner Veröffentlichungen sind auf Deutsch, einige wenige aber auch auf Englisch. Einige der Artikel wurden nur von mir geschrieben, andere zusammen mit Co-Autoren – bekannten Experten auf ihrem Gebiet. Die Artikel wurden in Online-Magazinen, Print-Magazinen, Büchern und als Lehrmaterialien veröffentlicht. Wenn Sie einen Autor für Ihr nächstes Projekt suchen, zögern Sie nicht, [mich zu kontaktieren]((/de/contact).
+Die meisten meiner Veröffentlichungen sind auf Deutsch, einige wenige aber auch auf Englisch. Einige der Artikel wurden nur von mir geschrieben, andere zusammen mit Co-Autoren – bekannten Experten auf ihrem Gebiet. Die Artikel wurden in Online-Magazinen, Print-Magazinen, Büchern und als Lehrmaterialien veröffentlicht. Wenn Sie einen Autor für Ihr nächstes Projekt suchen, zögern Sie nicht, [mich zu kontaktieren](/de/#contact).
 
 # Veröffentlichungen
 

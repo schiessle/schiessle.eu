@@ -6,7 +6,7 @@ quote: "Before the publication, the author has an undeniable and unlimited right
 quoteauthor: "Victor Hugo (1870)"
 ---
 
-Most of my publications are in German, but some are also in English. Some of the articles where written just by myself, others together with co-authors. Well know experts in their field of expertise. The articles have been published in online magazines, print magazines, books and as teaching resources. If you are looking for an author for your next project, don't hesitate to [contact me](/contact).
+Most of my publications are in German, but some are also in English. Some of the articles where written just by myself, others together with co-authors. Well know experts in their field of expertise. The articles have been published in online magazines, print magazines, books and as teaching resources. If you are looking for an author for your next project, don't hesitate to [contact me](/en/#contact).
 
 # Publications
 
