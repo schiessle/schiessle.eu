@@ -8,7 +8,7 @@ title = "New challenges for Free Software business models"
 summary = "Different Free Software business models evolved over the past and the most successful are threaten these days by the raise of IaaS providers. What does this mean for the future of economical success of Free Software?"
 location = "Bolzano, South Tyrol"
 slides = "true"
-headerImage = "fsfs.jpg"
+headerImage = "fsfs.webp"
 aliases = '/articles/2019/11/17/new-challenges-for-free-software-business-models/'
 +++
 
@@ -19,33 +19,6 @@ At this years conference I gave a talk about the "New challenges for Free Softwa
 ![Distinction between business-, license- and development-model](/img/articles/businessmodels.png "Distinction between business-, license- and development-model")
 
 I'm convinced that working business models around Free Software are a important building block for Free Software to compete successfully with the proprietary software world. The questions how to make money with Free Software and how to build sustainable and strong companies around Free Software are important topics almost right from the beginning of the Free Software movement. Over time we come up with various business models which worked quite well. But the change in technology over the last few years start to put some of the more successful business models at risk. The talk summarized the current challenges and invited the audience to think about possible solutions.
-
-<div id="sfscon-2019"  class="slides">
-<ul>
-<li><img src="/img/articles/slides/sfscon-2019/slide1.jpg" alt="slide0" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide2.jpg" alt="slide1" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide3.jpg" alt="slide2" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide4.jpg" alt="slide3" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide5.jpg" alt="slide4" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide6.jpg" alt="slide5" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide7.jpg" alt="slide6" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide8.jpg" alt="slide7" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide9.jpg" alt="slide8" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide10.jpg" alt="slide9" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide11.jpg" alt="slide10" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide12.jpg" alt="slide11" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide13.jpg" alt="slide12" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide14.jpg" alt="slide13" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide15.jpg" alt="slide14" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide16.jpg" alt="slide15" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide17.jpg" alt="slide16" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide18.jpg" alt="slide17" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide19.jpg" alt="slide18" /></li>
-<li><img src="/img/articles/slides/sfscon-2019/slide20.jpg" alt="slide19" /></li>
-</ul>
-<div class="fa fa-arrow-left prevButton button"></div>
-<div class="fa fa-arrow-right nextButton button"></div>
-</div>
 
 The recording can be found [here](https://peertube.social/videos/watch/309583e7-60fc-4aa8-903b-6fdc1cb51f50).
 

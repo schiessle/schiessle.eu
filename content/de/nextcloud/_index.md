@@ -26,7 +26,7 @@ Mein umfangreiches Open-Source-Erfahrung – das bis in die 1990er-Jahre zurück
 
 - **Softwareentwicklung bei Nextcloud** – Mitwirkung an der Entwicklung zentraler Plattformkomponenten wie Dateifreigabe, Versionierung sowie serverseitiger und Ende‑zu‑Ende‑Verschlüsselung. Design und Implementierung wichtiger Systemarchitekturen wie Federation und Global Scale, die es ermöglichen Nextcloud für Millionen von Nutzern zu betreiben.
 
-### Weiterführende Links
+## Weiterführende Links
 
 - Ein paar Artikel die ich über die Jahre zu Nextcloud geschrieben habe:
   - [Deutsch](/de/tags/nextcloud/)

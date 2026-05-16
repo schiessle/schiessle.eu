@@ -32,8 +32,6 @@ Bereits diesen Mittwoch soll die Entscheidung fallen: München will bis 2021 die
 
 ## Weiter Fragen die man sich zu dem Thema stellen sollte
 
-<img src="/img/articles/limux-infographic.png" width="212" style="float: right" />
-
   * Wieso glaubt der Stadtrat an, Fachentscheidungen besser treffen zu können als die mit dem Thema beauftragten Fachleute?
   * Haben die Stadträte des Antrags geschäftliche Verbindungen zu Microsoft oder Microsoft-nahen Firmen?
   * Auf welcher Basis wurde entschieden, dass Windows das geeignete System sei?
@@ -48,7 +46,6 @@ Bereits diesen Mittwoch soll die Entscheidung fallen: München will bis 2021 die
   * Wie sieht der Stadtrat die Gewährleistung des Datenschutzes, insbesondere angesichts der Executive Order von Präsident Trump welche den Datenschutz für nicht-US-Bürger abgeschafft hat.
   * Der Stadtrat zwingt mit dieser Entscheidung die Bürger der Landeshauptstadt München zum Einsatz von Microsoft Office für die Kommunikation mit der Verwaltung. Übernimmt der Stadtrat auch die Kostenfolgen dieser Entscheidung für die Bürger die aktuell nicht über Microsoft Office verfügen?
   * Der Stadtrat hat verlauten lassen, dass der Dokumentenaustausch wegen mangelnder Kompatibilität problematisch sei. Auf welche Art und Weise hat der Stadtrat vor, den Austausch von Dokumenten per E-Mail auszubauen? Angesichts von Viren, Erpressungs-Crypto-Trojanern und staatlichen Angreifern mit dem Ziel der Wirtschaftsspionage und
-    
     Manipulation scheint dieses Ziel in die falsche Richtung zu gehen. Stellt dies nicht eine Gefährdung der Sicherheit der städtischen IT durch die Entscheidung des Stadtrats dar?
   * Wie beeinflusst die Entscheidung des Stadtrats die Kosteneffizenz des Gutachtens?
 

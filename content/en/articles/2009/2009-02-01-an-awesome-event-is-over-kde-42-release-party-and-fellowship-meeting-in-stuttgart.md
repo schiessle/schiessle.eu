@@ -1,9 +1,9 @@
 ---
-title: 'An awesome event is over: KDE 4.2 Release Party and Fellowship Meeting at Stuttgart'
+title: 'A great event is over: KDE 4.2 Release Party and Fellowship Meeting at Stuttgart'
 author: Björn Schießle
 type: post
 date: 2009-02-01T16:30:33+00:00
-slug: an-awesome-event-is-over-kde-42-release-party-and-fellowship-meeting-in-stuttgart
+slug: a-great-event-is-over-kde-42-release-party-and-fellowship-meeting-in-stuttgart
 categories:
   - english
 tags:
@@ -12,7 +12,7 @@ tags:
   - stuttgart
 
 ---
-At Friday, 30.Jan.09 we had a joint event between [KDE][1] and the [Fellowship][2] of the [Free Software Foundation Europe (FSFE)][3] and it was simply awesome! Beside a lot of KDE and FSFE people we had a lot of visitors and at the end we were about 40 people! All interested in KDE 4.2 and [Free Software][4].
+At Friday, 30.Jan.09 we had a joint event between [KDE][1] and the [Fellowship][2] of the [Free Software Foundation Europe (FSFE)][3] and it was simply great! Beside a lot of KDE and FSFE people we had a lot of visitors and at the end we were about 40 people! All interested in KDE 4.2 and [Free Software][4].
 
 [<img src="/img/articles/fsfe-meeting-stuttgart-2009-1.jpg" class="article-image" style="float: left; width: 300px" />][5]
 

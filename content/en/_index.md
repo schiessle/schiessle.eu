@@ -2,10 +2,9 @@
 author = "Björn Schießle"
 heading = "Björn Schießle - I came for the code but stayed for the freedom"
 +++
+## About me
 
-# Welcome
-
-Björn Schießle has been active in the [Free Software](freesoftware/) (aka Open Source) movement since the mid-1990s. Initially excited by the technical possibilities, the political and social aspects soon became the main reason why he stayed involved until today — and why he joined the [Free Software Foundation Europe (FSFE)](https://fsfe.org), where he continues to serve as a board member.
+Björn Schießle has been active in the [Free Software](freesoftware/) (aka Open Source) movement since the mid-1990s. Initially excited by the technical possibilities, the political and social aspects soon became the main reason why he stayed involved until today — and why he joined the Free Software Foundation Europe (FSFE), where he continues to serve as a board member.
 
 
 He dedicated his whole career to working with Free Software. Starting during his PhD studies at the university, he later joined ownCloud as a software engineer and, in 2016, co-founded [Nextcloud](nextcloud).
