@@ -3,11 +3,11 @@ date = "2017-09-25T15:44:52+02:00"
 categories = ["english"]
 type = "post"
 tags = ["FreeSoftware", "licenses", "agplv3", "nextcloud"]
-image = "articles/ncconf2017-licenses/free-software-licenses.png"
+image = "articles/free-software-licenses.png"
 title = "Nextcloud Conference 2017: Free Software licenses in a Nutshell"
 summary = "Lightening talk about Free Software licensing and how it is handled at Nextcloud."
 location = "Nextcloud Conference 2017 in Berlin, Germany"
-headerImage = "articles/ncconf2017-licenses/free-software-licenses.png"
+headerImage = "articles/free-software-licenses.png"
 aliases = '/articles/2017/09/25/nextcloud-conference-2017-free-software-licenses-in-a-nutshell/'
 +++
 
