@@ -4,6 +4,7 @@ author: admin
 type: post
 date: 2007-11-08T21:30:24+00:00
 slug: quick-guide-to-gplv3
+headerImage: "articles/2007/gplv3.png"
 categories:
   - english
 tags:

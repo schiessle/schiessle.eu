@@ -4,6 +4,7 @@ author: Björn Schießle
 type: post
 date: 2009-07-08T16:29:19+00:00
 slug: a-successful-year-for-the-1-rfc-stuttgart
+headerImage: "articles/2009/robocup.png"
 categories:
   - english
 tags:

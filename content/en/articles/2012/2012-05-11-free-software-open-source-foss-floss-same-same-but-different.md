@@ -4,6 +4,7 @@ author: Björn Schießle
 type: post
 date: 2012-05-11T21:24:50+00:00
 slug: free-software-open-source-foss-floss-same-same-but-different
+headerImage: fsfs.webp
 categories:
   - english
 tags:
