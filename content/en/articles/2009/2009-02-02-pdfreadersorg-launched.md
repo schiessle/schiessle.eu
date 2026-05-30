@@ -4,6 +4,7 @@ author: Björn Schießle
 type: post
 date: 2009-02-02T22:18:10+00:00
 slug: pdfreadersorg-launched
+headerImage: "articles/2009/pdfreaders.jpg"
 categories:
   - english
 tags:
