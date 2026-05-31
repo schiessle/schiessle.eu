@@ -29,4 +29,4 @@ Of course I will continue to work on Free Software and with great communities, e
  [1]: https://owncloud.com/
  [2]: http://karlitschek.de
  [3]: https://owncloud.org/
- [4]: http://blog.schiessle.org/2016/03/14/federated-sharing-whats-new-in-owncloud-9-0/
+ [4]: /en/articles/2016/03/14/federated-sharing-whats-new-in-owncloud-9-0/
