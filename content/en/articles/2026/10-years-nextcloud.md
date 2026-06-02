@@ -6,6 +6,10 @@ title: "Building Digital Sovereignty: Ten Years of Nextcloud"
 headerImage: "articles/2026/10-years-nextcloud/Conference-2025-group-pic.jpg"
 quote: We didn’t just build a product—we helped build a movement for digital sovereignty.
 draft: false
+comments:
+  host: social.schiessle.eu
+  username: bjoern
+  id: 116680733867308817
 ---
 
 On June 2nd, 2016, Nextcloud was born. While the celebrations in our Berlin office are already in [full swing](https://mastodon.xyz/@nextcloud/116680419669943290), this is my personal retrospective.
