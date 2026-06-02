@@ -4,6 +4,7 @@ author: Björn Schießle
 type: post
 date: 2016-03-14T16:03:24+00:00
 slug: federated-sharing-whats-new-in-owncloud-9-0
+headerImage: articles/nextcloud-federated-cloud-sharing.jpg
 categories:
   - english
 tags:
