@@ -12,7 +12,7 @@ On June 2nd, 2016, Nextcloud was born. While the celebrations in our Berlin offi
 
 Shortly before that, I wrote a somewhat cryptic blog post about leaving ownCloud and that something new was coming, without revealing what it would be: ["The Road Ahead"](/en/articles/2016/05/26/road-ahead/). A few weeks later, I could finally share more details and introduce Nextcloud, including one of our core principles that still defines us today: building a successful company without any proprietary components, developing 100% Free Software: ["Freedom for whom?"](/en/articles/2016/06/15/freedom-for-whom/). Looking back, I’m especially proud that we stayed true to this promise and proved that this model works.
 
-Back then, we were just twelve people with a shared belief: that users and organizations should be in control of their data and that you can build a successful company around this idea by developing Free Software only. No hype, no venture capital — just a small, highly motivated team determined to build something better. I was lucky enough to be one of the co-founders, and at the time, I was deep in the code as a Software Engineer, helping shape what Nextcloud would become.
+Back then, we were just twelve people with a shared belief: users and organizations should be in control of their data — and that you can build a successful company by developing Free Software only. No hype, no venture capital — just a small, highly motivated team determined to build something better. I was lucky enough to be one of the co-founders, and at the time, I was deep in the code as a Software Engineer, helping shape what Nextcloud would become.
 
 ![One of the first Nextcloud meetups in 2016](/img/articles/2026/10-years-nextcloud/2016.jpg)
 
