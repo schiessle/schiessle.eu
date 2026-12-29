@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="map[avatar:profile.jpg bio:Active in the Free Software movement since 1995.&lt;br&gt; Board member at FSFE.&lt;br&gt;Co-founder and Director Sales Engineering at Nextcloud.&lt;br&gt; email:bjoern@schiessle.org fediverse:@bjoern@social.schiessle.eu fediverseaccounts:[https://mastodon.social/@bjoern https://gruene.social/@bjoern https://social.schiessle.eu/@bjoern] firstname:Björn frontimage:frontimage.jpg lastname:Schießle name:Björn Schießle]" >
+    <meta name="description" content="My random thoughts about politics, society and technology">
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-32/favicon.png" sizes="32x32" />
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-192/favicon.png" sizes="192x192" />
+    <title>Jabber Mail Notification</title>
+    <meta name="generator" content="Hugo 0.172.4">
+    <link rel="stylesheet" type="text/css" href="/css/fonts.css" >
+    <link rel="stylesheet" type="text/css" href="/css/main.css" >
+    <link rel="stylesheet" type="text/css" href="/css/pages.css" >
+    <link rel="stylesheet" type="text/css" href="/css/blog.css" >
+    <link rel="stylesheet" type="text/css" href="/css/cards.css" >
+    <link rel="stylesheet" type="text/css" href="/css/projects.css" >
+    <link rel="stylesheet" type="text/css" href="/css/comments.css" >
+    <link rel="alternate" type="application/rss+xml" href="/en/articles/index.xml" title="Björn Schießle's Weblog">
+    <link rel="stylesheet" type="text/css" href="/3rdparty/fork-awesome/1.1.7/css/fork-awesome.min.css" >
+    
+
+    
+    <meta property="og:title" content="Jabber Mail Notification">
+    <meta property="og:type" content="article" >
+    <meta property="og:url" content="https://schiessle.eu/en/articles/2009/02/20/jabber-mail-notification/">
+    <meta property="og:image" content=" https://schiessle.eu/img/profile.jpg">
+
+    <meta property="og:description" content="Jabber Mail Notification">
+    <meta property="og:locale" content="en-US">
+    <meta name="fediverse:creator" content="@bjoern@social.schiessle.eu">
+    
+    <link rel="me" href="https://mastodon.social/@bjoern">
+    
+    <link rel="me" href="https://gruene.social/@bjoern">
+    
+    <link rel="me" href="https://social.schiessle.eu/@bjoern">
+    
+    
+  </head>
+
+  <body id="subpage" class="blogpage">
+    <div id="wrap">
+      
+          <div class = "nav-background">
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="https://schiessle.eu/en" class="logo">Björn<span>Schießle</span></a>
+            <ul class="nav-links">
+              
+                
+                  <li><a href="/en/articles/" rel="me" class="nav-link"    >Blog</a></li>
+                
+                  <li><a href="/en/presentations" rel="me" class="nav-link"    >Speaking</a></li>
+                
+                  <li><a href="/en/projects/" rel="me" class="nav-link"    >Projects</a></li>
+                
+                  <li><a href="/en/publications/" rel="me" class="nav-link"    >Publications</a></li>
+                
+                 
+              
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    </div>
+
+      
+              
+                 <img class="header-image" src="/img/writing.jpg"  />
+              
+      <div class="container">
+        <div class="blog-title">
+          <h1>
+            <strong>Jabber Mail Notification</strong>
+          </h1>
+        </div>
+        <div class="blog-meta">
+          <h4>
+           February 20, 2009  &#150; 2 minutes reading time
+          </h4>
+          <h4>
+            
+            <a class="article-tag green" href="/en/tags/hacking">hacking</a>
+            
+            <a class="article-tag green" href="/en/tags/xmpp">xmpp</a>
+            
+          </h4>
+        </div>
+        <div class="blogpost">
+              <p>I always struggled to find the right mail notification applet for my desktop. Furthermore I always stumble over the question: Why do I have to ask the mail server in a defined time interval “Do I have a new e-mail?”. Wouldn’t it be better if the mail server notifies me if a new e-mail arrives?</p>
+<p>This is probably somehow a new form of the good old question “mailing list vs bulletin board” or in general: Do i have to fetch the information or does the information come to me? Personally i always preferred to get the information and not to hunt around for them.</p>
+<p>Thinking about this question i realized that notification through <a href="http://www.jabber.org">Jabber</a> would be perfect and the open <a href="http://xmpp.org">XMPP</a> protocol virtually invites one to do such things.</p>
+<p>The idea was born. Now the first step was to find a easy to use XMPP implementation for a scripting language like Python, Ruby or PHP. At the end I found a quite nice and easy to use <a href="http://code.google.com/p/xmpphp/">PHP library</a>. While searching such a library I also found this <a href="http://garv.in/serendipity/archives/947-Jabber-E-Mail-Notify.html">guidance (German only)</a>, borrowed some code from it and my solution was born:</p>
+<pre lang="PHP" line="1"><?php
+// The script gets the input either as an argument, from a REQUEST-variable or from stdin
+// If you use it within procmail you will get the input through stdin 
+if ($argv[1]) {
+    $msg = $argv[1];
+} elseif ($_REQUEST['msg']) {
+    $msg = urldecode($_REQUEST['msg']);
+} else {
+    // open stdin. Only read the first 4096 character, this should be enough to match
+    // the FROM- and  SUBJECT-header
+    $stdin = fopen('php://stdin', 'r');
+    $msg   = fread($stdin, 4096);
+
+    if (empty($msg)) {
+        $msg = "empty";
+    } else {
+        // Get FROM und SUBJECT
+        preg_match('@From:(.*)@i', $msg, $from);
+	preg_match('@Subject:(.*)@i', $msg, $subject);
+        $msg = "\n" . $from[0] . "\n" . $subject[0] . "\n";
+    }
+}
+
+// now init xmpp and get the notification out
+include 'XMPPHP/XMPP.php';
+
+$conn = new XMPPHP_XMPP('schiessle.org', 5222, 'user', 'password', 'xmpphp', 'schiessle.org', $printlog=false, $loglevel=XMPPHP_Log::LEVEL_INFO);
+
+try {
+    $conn->connect();
+    $conn->processUntil('session_start');
+    $conn->presence();
+    $conn->message('me@jabber.server.org', $msg);
+    $conn->disconnect();
+} catch(XMPPHP_Exception $e) {
+    die($e->getMessage());
+}
+?>
+</pre>
+<p>Now I just had to tell procmail to pipe the mails through the PHP script. If you want to get notified about all mails you can simply put this line at the top of your procmail rules (Or maybe at least behind the spam filter rules 😉 ):</p>
+<pre lang="bash" line="1">:0c
+|php /home/schiessle/bin/mailnotification.php
+</pre>
+<p>I want to get notified only about some specific mails so I extended my procmail rules in this way:</p>
+<pre lang="bash" line="1">:0
+* ^(To:|Cc:).*foo@bar-mailinglist.org
+{
+ 	:0c
+        |php /home/schiessle/bin/mailnotification.php
+
+        :0
+        .bar-list/
+}
+</pre>
+<p>That’s it! All in all it was quite easy to get e-mail notification through Jabber. Now I don’t have to search for the right applet, configure it etc.. All I have to do is to start my Jabber client and I will get notified about new mails whatever desktop or computer i’m using.</p>
+
+            
+
+
+        </div>
+      </div>
+      
+    </div>
+    
+    
+<div class="footer"></div>
+
+
+
+
+<script src="/js/menu.js"></script>
+
+
+
+
+    
+  </body>
+</html>

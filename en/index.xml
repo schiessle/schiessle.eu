@@ -1,0 +1,289 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/</link>
+    <description>Recent content on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 02 Jun 2026 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Articles</title>
+      <link>https://schiessle.eu/en/articles/</link>
+      <pubDate>Tue, 02 Jun 2026 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/</guid>
+      
+      <image>https://schiessle.eu/img//img/writing.jpg</image>
+      
+      
+      
+      <description></description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title></title>
+      <link>https://schiessle.eu/en/credits/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/credits/</guid>
+      
+      
+      
+      <description></description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title></title>
+      <link>https://schiessle.eu/en/presentations/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/presentations/</guid>
+      
+      <image>https://schiessle.eu/img//img/present.jpg</image>
+      
+      
+      
+      <description>&lt;p&gt;Most of my talks cover topics from my day-to-day work at Nextcloud or my volunteery work at FSFE. If you are interested in topics around Free Software, digital sovereignty or the social, political and technical implications of modern IT, feel free to &lt;a href=&#34;https://schiessle.eu/en/#contact&#34;&gt;reach out to me&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;a-selection-of-my-talks-and-presentations&#34;&gt;A selection of my talks and presentations&lt;/h1&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Contact</title>
+      <link>https://schiessle.eu/en/contact/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/contact/</guid>
+      
+      <image>https://schiessle.eu/img//img/contact.png</image>
+      
+      
+      
+      <description>&lt;h1 id=&#34;direct-contact&#34;&gt;Direct Contact&lt;/h1&gt;
+&lt;p&gt;&lt;i class=&#34;fa fa-envelope&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;&amp;#x6D;&amp;#x61;&amp;#x69;&amp;#x6C;&amp;#x74;&amp;#x6F;&amp;#x3A;&amp;#x62;&amp;#x6A;&amp;#x6F;&amp;#x65;&amp;#x72;&amp;#x6E;&amp;#x40;&amp;#x73;&amp;#x63;&amp;#x68;&amp;#x69;&amp;#x65;&amp;#x73;&amp;#x73;&amp;#x6C;&amp;#x65;&amp;#x2E;&amp;#x6F;&amp;#x72;&amp;#x67;&#34;&gt;bjoern@schiessle.org&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;i class=&#34;fa fa-matrix-org&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;&amp;#x68;&amp;#x74;&amp;#x74;&amp;#x70;&amp;#x73;&amp;#x3A;&amp;#x2F;&amp;#x2F;&amp;#x6D;&amp;#x61;&amp;#x74;&amp;#x72;&amp;#x69;&amp;#x78;&amp;#x2E;&amp;#x74;&amp;#x6F;&amp;#x2F;&amp;#x23;&amp;#x2F;&amp;#x40;&amp;#x62;&amp;#x6A;&amp;#x6F;&amp;#x65;&amp;#x72;&amp;#x6E;&amp;#x3A;&amp;#x73;&amp;#x63;&amp;#x68;&amp;#x69;&amp;#x65;&amp;#x73;&amp;#x73;&amp;#x6C;&amp;#x65;&amp;#x2E;&amp;#x6F;&amp;#x72;&amp;#x67;&#34;&gt;@bjoern:schiessle.org&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;i class=&#34;fa fa-gnupg&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;https://schiessle.eu/data/gpg-key.txt&#34;&gt;GnuPG key&lt;/a&gt;, Fingerprint: 244F CEB0 CB09 9524 B21F B896 2378 A753 E2BF 04F6&lt;/p&gt;
+&lt;h1 id=&#34;social-networks&#34;&gt;Social Networks&lt;/h1&gt;
+&lt;p&gt;&lt;i class=&#34;fa fa-mastodon&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;https://social.schiessle.eu/@bjoern&#34;&gt;Mastodon&lt;/a&gt; - the free and decentralized social network&lt;/p&gt;
+&lt;!--
+&lt;i class=&#34;fa fa-mastodon&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;https://mastodon.social/@bjoern&#34;&gt;Mastodon (mostly Englisch)&lt;/a&gt; - Free Software, Tech stuff, etc
+
+&lt;i class=&#34;fa fa-mastodon&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;https://gruene.social/@bjoern&#34;&gt;Mastodon (German)&lt;/a&gt; - talking about politics
+--&gt;
+&lt;p&gt;&lt;i class=&#34;fa fa-linkedin&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt; &lt;a href=&#34;http://linkedin.com/in/schiessle&#34;&gt;LinkedIn&lt;/a&gt; - professional network&lt;/p&gt;
+&lt;h1 id=&#34;member-or-supporter-of&#34;&gt;Member or supporter of&lt;/h1&gt;
+&lt;div class=&#34;membership&#34;&gt;
+&lt;a href=&#34;https://freiheitsrechte.org/&#34; title=&#34;Gesellschaft füre Freiheitsrechte&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/gff.png&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://edri.org&#34; title=&#34;EDRi - European network defending rights and freedoms online&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/edri.png&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://netzpolitik.org&#34; title=&#34;Netzpolitik.org - Ein Medium für digitale Freiheitsrechte&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/netzpolitik.png&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://fsfe.org&#34; title=&#34;Free Software Foundation Europe&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/fsfe-logo-cut.png&#34;&gt;&lt;/a&gt;
+&lt;/div&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Free Software</title>
+      <link>https://schiessle.eu/en/freesoftware/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/freesoftware/</guid>
+      
+      <image>https://schiessle.eu/img//img/pmpc.jpg</image>
+      
+      
+      
+      <description>&lt;h1 id=&#34;free-software&#34;&gt;Free Software&lt;/h1&gt;
+&lt;p&gt;I have never been satisfied with just knowing the facts. I’ve always wanted to understand why and how things work the way they do. For me, this is essential to truly understand the world we live in. That curiosity is probably what sparked my fascination with programming and Free Software when I got my first computer.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://fsfe.org/freesoftware&#34;&gt;Free Software&lt;/a&gt; (also known as Open Source) enables everyone to understand, share and improve the software they are using. Software is omnipresent today; it determines our access to education, culture, and work. There is hardly any activity in daily life that is not directly or indirectly connected to software. This makes software a cultural technique, and as such, it must be accessible to everyone and subject to democratic control. Democracy and freedom are only possible if we are able to understand and shape the rules that govern our live. Therefore I have been actively volunteering with the Free Software Foundation Europe (&lt;a href=&#34;https://fsfe.org&#34;&gt;FSFE&lt;/a&gt;) for many years, a charity that empowers users to control technology.&lt;/p&gt;
+&lt;h2 id=&#34;a-few-highlights-of-my-volunteer-work&#34;&gt;A few highlights of my volunteer work&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;I started as a translater for FSFE.&lt;/li&gt;
+&lt;li&gt;As a member of the German team, and later the European core team, I participated at various trade shows for FSFE and talked to politicians and entrepreneurs about Free Software.&lt;/li&gt;
+&lt;li&gt;Between 2015 and 2023 I was the deputy coordinator and later on the coordinator of the German team.&lt;/li&gt;
+&lt;li&gt;Until today I&amp;rsquo;m a member of the board of FSFE.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;additional-resources&#34;&gt;Additional resources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Articles about Free Software I wrote in my blog:
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/en/tags/freesoftware/&#34;&gt;English&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/de/tags/freesoftware/&#34;&gt;German&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/en/presentations&#34;&gt;Talks and presentations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/en/publications&#34;&gt;Publications&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Nextcloud</title>
+      <link>https://schiessle.eu/en/nextcloud/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/nextcloud/</guid>
+      
+      <image>https://schiessle.eu/img//img/nextcloud-header.jpg</image>
+      
+      
+      
+      <description>&lt;h1 id=&#34;nextcloud&#34;&gt;Nextcloud&lt;/h1&gt;
+&lt;p&gt;Nextcloud is the leading Open Source platform for digital sovereignty and collaboration. As an on-premises solution, it gives organizations full control at all times over where their data is stored and who has access to it.&lt;/p&gt;
+&lt;h2 id=&#34;my-role-at-nextcloud&#34;&gt;My role at Nextcloud&lt;/h2&gt;
+&lt;p&gt;I have been active in the Open Source software industry for more than two decades. My career began as a software engineer at ownCloud, after which I co-founded Nextcloud and have since taken on a range of strategic and operational responsibilities within the organization.&lt;/p&gt;
+&lt;p&gt;Currently, I serve as the &lt;strong&gt;Director Sales Engineering at Nextcloud&lt;/strong&gt;, where I manage a distributed team spanning across multiple time zones. I’m a strong advocate of diversity and remote, asynchronous, and self-organized work models — approaches I believe are essential to building high-performing teams in today’s global environment. Together with my team, I support organizations in integrating Nextcloud seamlessly into their business processes, enhancing efficiency, security, and long-term success.&lt;/p&gt;
+&lt;p&gt;Drawing on my extensive Open Source background — dating back to the 1990s — I also advise both internal teams and customers on best practices for adopting and leveraging Open Source software effectively.&lt;/p&gt;
+&lt;h2 id=&#34;previous-positions-and-roles&#34;&gt;Previous positions and roles&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;PreSales Lead&lt;/strong&gt; — Building on many years of hands-on experience in developing Nextcloud and successfully guiding customers through complex deployments, I now leverage this expertise to mentor and lead our growing team of Sales Engineers — ensuring technical excellence and customer success throughout the entire sales process.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Transition to Sales Engineering&lt;/strong&gt; — After several years in development, I shifted focus toward customer engagement, leveraging my technical expertise to provide comprehensive, solution-oriented support that bridges technology and business needs.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Software Engineering at Nextcloud&lt;/strong&gt; — Contributed to the development of core platform components, including file sharing, versioning and both server-side and end-to-end encryption. Designed and implemented major system architectures such as Federation and Global Scale, enabling seamless deployments serving millions of users.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;additional-resources&#34;&gt;Additional resources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Some &lt;a href=&#34;https://schiessle.eu/en/tags/nextcloud/&#34;&gt;blog posts&lt;/a&gt; I wrote about Nextcloud&lt;/li&gt;
+&lt;li&gt;Some older post about &lt;a href=&#34;https://schiessle.eu/en/tags/owncloud/&#34;&gt;ownCloud&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/en/presentations&#34;&gt;Presentations and talks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://schiessle.eu/en/publications&#34;&gt;Publications&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;http://linkedin.com/in/schiessle&#34;&gt;My LinkedIn Profile&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://cloud.nextcloud.com/u/bjoern&#34;&gt;My company profile&lt;/a&gt; — contact details, appointment booking and more.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://nextcloud.com&#34;&gt;Official Nextcloud website&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Projects</title>
+      <link>https://schiessle.eu/en/projects/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/projects/</guid>
+      
+      
+      
+      <description>&lt;p&gt;Alongside my work at Nextcloud, I still enjoy writing code and building things. Most of the time, I create little tools to solve problems I encounter in my own day-to-day work. And if I find them useful, chances are someone else might too.&lt;/p&gt;
+&lt;p&gt;I’ve put together a small page showcasing some of my larger projects. You can find the source code for all of them on &lt;a href=&#34;https://github.com/schiessle&#34;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Publications</title>
+      <link>https://schiessle.eu/en/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/publications/</guid>
+      
+      <image>https://schiessle.eu/img//img/bib.jpg</image>
+      
+      
+      
+      <description>&lt;p&gt;Most of my publications are in German, but some are also in English. Some of the articles where written just by myself, others together with co-authors. Well know experts in their field of expertise. The articles have been published in online magazines, print magazines, books and as teaching resources. If you are looking for an author for your next project, don&amp;rsquo;t hesitate to &lt;a href=&#34;https://schiessle.eu/en/#contact&#34;&gt;contact me&lt;/a&gt;.&lt;/p&gt;
+&lt;h1 id=&#34;publications&#34;&gt;Publications&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.linux-magazin.de/ausgaben/2019/10/fsfe-standpunkt/&#34;&gt;Herausforderungen für Open-Source-Geschäftsmodelle&lt;/a&gt; - Erschienen im Linux-Magazin 10/2019 - Freie Software gibt es seit über 30 Jahren. In dieser Zeit haben sich viele Geschäftsmodelle rund um freie Software herausgebildet und immer wieder verändert. Doch die vielleicht größte Herausforderung steht gerade jetzt an. Neben der Wissenschaft bezieht auch die FSFE dazu Stellung.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://netzpolitik.org/2017/kommentar-die-abkehr-von-freier-und-unabhaengiger-software-in-muenchen-waere-falsch/&#34;&gt;Die Abkehr von freier und unabhängiger Software in München wäre falsch&lt;/a&gt; - Kommentar auf Netzpolitik.org (2017)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;http://www.medien-in-die-schule.de/werkzeugkaesten/werkzeugkasten-freie-software/&#34;&gt;Werkzeugkasten Freie Software&lt;/a&gt; - Einführung in die Grundlagen Freier Software zusammen mit einer Sammlung von sinnvoller Software, mit der Unterricht in einem digitalen Zeitalter gestaltet werden kann. Autoren: Volker Grassmuck, Daniel Rohde-Kage, Björn Schießle, Stefan Schober, Sebastian Seitz, Wolf-Dieter Zimmermann (2016)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://netzpolitik.org/2016/software-heritage-erhalt-eines-kulturerbes/&#34;&gt;Software Heritage – Erhalt eines Kulturerbes&lt;/a&gt; - Gastbeitrag auf Netzpolitik.org (2016)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://netzpolitik.org/2015/10-jahre-sony-rootkit-ein-fragwuerdiges-jubilaeum/&#34;&gt;10 Jahre Sony Rootkit – ein fragwürdiges Jubiläum&lt;/a&gt; - Gastbeitrag auf Netzpolitik.org (2015)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://netzpolitik.org/2015/user-data-manifesto-2-0/&#34;&gt;User Data Manifesto 2.0&lt;/a&gt; - Gastbeitrag auf Netzpolitik.org (2015)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Defensive Publication: Cloud file syncing encryption system. Hugo Roy and Björn Schießle (2014)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Freie Software – Ein wachsender Faktor in Wirtschaft und Gesellschaft. Erschienen im Handbuch der Unternehmensberatung, 2013, Band 2, Kennzahl 3410, Erich Schmidt Verlag&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://fsfe.org/freesoftware/basics/comparison&#34;&gt;Free Software, Open Source, FOSS, FLOSS – Same same but different&lt;/a&gt; - Article about the differences and history of the various terms used in the Free Software movement.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Creating and using roboearth object models. CRA, pages 3549–3550, 2012. Daniel Di Marco, Andreas Koch, Oliver Zweigle, Kai Häussermann, Björn Schiessle, Paul Levi, Dorian Gálvez-López, Luis Riazuelo, Javier Civera, J. M. M. Montiel, Moritz Tenorth, Alexander Clifford Perzylo, Markus Waibel and René van de Molengraft&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Server-sided automatic map transformation in roboearth. AMS, pages 203–216, 2012. Alexander Clifford Perzylo, Björn Schießle, Kai Häussermann, Oliver Zweigle, Paul Levi, and Alois Knoll.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;RoboEarth - A World Wide Web for Robots. IEEE Robotics and Automation Magazine (Special Issue Towards a WWW for Robots), 2011. Accepted - Waibel, M., Beetz, M., D’Andrea, R., Janssen, R., Tenorth, M., Civera, J., Elfring, J., Galvez-Lopez, D., Häussermann, K., Montiel, J.M.M., Perzylo, A., Schießle, B., Zweigle, O., and van de Molengraft, R. (2011)&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Using Situation Analysis Techniques with Bayesian Networks for Recognizing Hardware Errors on Mobile Robots - Oliver Zweigle, Kai Häussermann, Björn Schiessle and Paul Levi (ICRA 2011)&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h1 id=&#34;quotes-and-mentions&#34;&gt;Quotes and Mentions&lt;/h1&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.heise.de/news/40-Jahre-GNU-Grundsatzfragen-zu-KI-Red-Hat-und-Co-9321783.html&#34;&gt;40 Jahre GNU: Grundsatzfragen zu KI, Red Hat und Co.&lt;/a&gt; - &amp;ldquo;Die Skepsis gegenüber Large-Language-Modellen (LLMs) teilt auch Björn Schießle, der erste externe Gratulant beim GNU Geburtstagstreffen. Der Mitbegründer von Next Cloud sieht aber zugleich eine Chance in der Entwicklung. Die Sorge vor dem Abfluss von Firmendaten durch Cloud-LLMs mache das Thema Souveränität auch für solche Unternehmen attraktiv, die bislang kein Problem mit dem Einsatz proprietärer Software gehabt hätten. &amp;ldquo;Wir können mit einer guten Antwort auf der Basis von freier Software aufwarten und können eine ganz neue Nutzergruppe gewinnen&amp;rdquo; erklärte Schießle.&amp;rdquo;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://fossforce.com/2023/10/richard-stallman-talks-red-hat-ai-and-ethical-software-licenses-at-gnu-birthday-event/&#34;&gt;Richard Stallman Talks Red Hat, AI, and Ethical Software Licenses at GNU Birthday Event&lt;/a&gt; - &amp;ldquo;The speakers’ roster included the likes of Nextcloud co-founder Björn Schießle who talked about &amp;lsquo;The Next 40 years of Free Software&amp;rsquo;&amp;rdquo;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,38 @@
+<table id="jslicense-labels1">
+    <tr>
+        <td><a href="/3rdparty/jquery/1.11.3/js/jquery.min.js">jquery.min.js</a></td>
+        <td><a href="http://www.jclark.com/xml/copying.txt">Expat</a></td>
+        <td><a href="https://code.jquery.com/jquery-1.11.3.js">jquery-1.11.3.js</a></td>
+    </tr>
+    <tr>
+        <td><a href="/3rdparty/bootstrap/3.3.7/js/bootstrap.min.js">bootstrap.min.js</a></td>
+        <td><a href="http://www.jclark.com/xml/copying.txt">Expat</a></td>
+        <td><a href="https://github.com/twbs/bootstrap/archive/v3.3.7.zip">v3.3.7.zip</a></td>
+    </tr>
+    <tr>
+        <td><a href="/js/ie10-viewport-bug-workaround.js">ie10-viewport-bug-workaround.js</a></td>
+        <td><a href="http://www.jclark.com/xml/copying.txt">Expat</a></td>
+        <td><a href="/js/ie10-viewport-bug-workaround.js">ie10-viewport-bug-workaround.js</a></td>
+    </tr>
+    <tr>
+        <td><a href="/js/docs.min.js">docs.min.js</a></td>
+        <td><a href="http://www.jclark.com/xml/copying.txt">Expat</a></td>
+        <td><a href="https://github.com/imsky/holder/archive/v2.2.0.tar.gz">v2.2.0.tar.gz</a></td>
+    </tr>
+    <tr>
+        <td><a href="/mastodon.comments/getcomments.js">getcomments.js</a></td>
+        <td><a href="http://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a></td>
+        <td><a href="/mastodon.comments/getcomments.js">getcomments.js</a></td>
+    </tr>
+    <tr>
+        <td><a href="/mastodon.feed/getmastodonfeed.js">getmastodonfeed.js</a></td>
+        <td><a href="http://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a></td>
+        <td><a href="/mastodon.feed/getmastodonfeed.js">getmastodonfeed.js</a></td>
+    </tr>
+    <tr>
+        <td><a href="/3rdparty/slides/js/slides.js">slides.js</a></td>
+        <td><a href="http://www.jclark.com/xml/copying.txt">Expat</a></td>
+        <td><a href="/3rdparty/slides/js/slides.js">slides.js</a></td>
+    </tr>
+</table>
+

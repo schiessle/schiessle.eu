@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="map[avatar:profile.jpg bio:Active in the Free Software movement since 1995.&lt;br&gt; Board member at FSFE.&lt;br&gt;Co-founder and Director Sales Engineering at Nextcloud.&lt;br&gt; email:bjoern@schiessle.org fediverse:@bjoern@social.schiessle.eu fediverseaccounts:[https://mastodon.social/@bjoern https://gruene.social/@bjoern https://social.schiessle.eu/@bjoern] firstname:Björn frontimage:frontimage.jpg lastname:Schießle name:Björn Schießle]" >
+    <meta name="description" content="My random thoughts about politics, society and technology">
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-32/favicon.png" sizes="32x32" />
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-192/favicon.png" sizes="192x192" />
+    <title>History and Future of Cloud Federation</title>
+    <meta name="generator" content="Hugo 0.172.4">
+    <link rel="stylesheet" type="text/css" href="/css/fonts.css" >
+    <link rel="stylesheet" type="text/css" href="/css/main.css" >
+    <link rel="stylesheet" type="text/css" href="/css/pages.css" >
+    <link rel="stylesheet" type="text/css" href="/css/blog.css" >
+    <link rel="stylesheet" type="text/css" href="/css/cards.css" >
+    <link rel="stylesheet" type="text/css" href="/css/projects.css" >
+    <link rel="stylesheet" type="text/css" href="/css/comments.css" >
+    <link rel="alternate" type="application/rss+xml" href="/en/articles/index.xml" title="Björn Schießle's Weblog">
+    <link rel="stylesheet" type="text/css" href="/3rdparty/fork-awesome/1.1.7/css/fork-awesome.min.css" >
+    
+
+    
+    <meta property="og:title" content="History and Future of Cloud Federation">
+    <meta property="og:type" content="article" >
+    <meta property="og:url" content="https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/">
+    <meta property="og:image" content="https://schiessle.eu/img/articles/nextcloud-federated-cloud-sharing.jpg">
+
+    <meta property="og:description" content="History and Future of Cloud Federation">
+    <meta property="og:locale" content="en-US">
+    <meta name="fediverse:creator" content="@bjoern@social.schiessle.eu">
+    
+    <link rel="me" href="https://mastodon.social/@bjoern">
+    
+    <link rel="me" href="https://gruene.social/@bjoern">
+    
+    <link rel="me" href="https://social.schiessle.eu/@bjoern">
+    
+    
+  </head>
+
+  <body id="subpage" class="blogpage">
+    <div id="wrap">
+      
+          <div class = "nav-background">
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="https://schiessle.eu/en" class="logo">Björn<span>Schießle</span></a>
+            <ul class="nav-links">
+              
+                
+                  <li><a href="/en/articles/" rel="me" class="nav-link"    >Blog</a></li>
+                
+                  <li><a href="/en/presentations" rel="me" class="nav-link"    >Speaking</a></li>
+                
+                  <li><a href="/en/projects/" rel="me" class="nav-link"    >Projects</a></li>
+                
+                  <li><a href="/en/publications/" rel="me" class="nav-link"    >Publications</a></li>
+                
+                 
+              
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    </div>
+
+      
+              
+                <img class="header-image" src="/img/articles/nextcloud-federated-cloud-sharing.jpg" title="Federated Cloud Sharing. Connecting self-hosted, decentralized clouds." />
+              
+      <div class="container">
+        <div class="blog-title">
+          <h1>
+            <strong>History and Future of Cloud Federation</strong>
+          </h1>
+        </div>
+        <div class="blog-meta">
+          <h4>
+           July 4, 2016  &#150; 6 minutes reading time
+          </h4>
+          <h4>
+            
+            <a class="article-tag green" href="/en/tags/federation">federation</a>
+            
+            <a class="article-tag green" href="/en/tags/nextcloud">nextcloud</a>
+            
+            <a class="article-tag green" href="/en/tags/owncloud">owncloud</a>
+            
+          </h4>
+        </div>
+        <div class="blogpost">
+              <p>I’m now working for about two years on something called Federated Cloud Sharing. It started on June, 23er 2014 with the release of ownCloud 7.0. Back then it was simply called “Server to Server sharing”. During all this years I never wrote about the broader ideas behind this technology, why we do it, what we achieved and where we are going.</p>
+<h2 id="motivation">Motivation</h2>
+<p>The Internet started as a decentralized network, meant to be resilient to disruptions, both due to accidents or malicious activity. This was one of the key factors which made the Internet successful. From the <a href="https://en.wikipedia.org/wiki/World_Wide_Web">World Wide Web</a>, over <a href="https://en.wikipedia.org/wiki/Internet_Relay_Chat">IRC</a>, <a href="https://en.wikipedia.org/wiki/Usenet_newsgroup">news groups</a>, <a href="https://en.wikipedia.org/wiki/Email">e-mail</a> to <a href="https://en.wikipedia.org/wiki/XMPP">XMPP</a>. Everything was designed as decentralized networks, which is why if you are on the Google servers you can email people at Yahoo. Everybody can set up his own web server, e-mail or chat server and communicate with everyone else. Individuals up to large organisations could easily join the network, participate and build business without barriers. People could experiment with new innovative ideas and nobody had the power to stop them or to slow them down. This was only possible because all underlying technology and protocols were build on both <a href="https://fsfe.org/activities/os/os">Open Standards</a> and <a href="https://fsfe.org/freesoftware/basics/summary">Free Software</a>.</p>
+<p>This changed dramatically over the last ten years. Open and inclusive networks were replaced by large centralized services operated by large companies. In order to present yourself or your business in the public it was no longer enough to have your own website, you had to have a page on one or two key platforms. For communication it was no longer enough to have a e-mail address, or be on one of the many IRC or XMPP servers. Instead people expected that you have a account on one of the major communication platforms. This created huge centralized networks, with many problems for privacy, security and self-determination. To talk to everybody, you have to have an account on Facebook, at Google, Skype, Whatsapp, Signal and so on. The centralization also made it quite easy to censor people or manipulate their view by determining the content presented to them. The algorithms behind the Facebook news feed or the “what you missed” in Twitter are very clever — or so we assume, as we don’t know how they work or determine what is important.</p>
+<p>The last few years many initiatives started to solve this problem in various ways, for example by developing <a href="https://en.wikipedia.org/wiki/Distributed_social_network">distributed social networks</a>. I work in the area of liberating people who share and sync all sort of data. We saw the rise of successfully projects such as <a href="https://owncloud.org">ownCloud</a>, <a href="https://pyd.io">Pydio</a> and now of course <a href="https://nextcloud.com">Nextcloud</a>. They all have in common that they built Free Software platforms based to a large extend on Open Standards to allow people to host, edit and share their data without giving up control and privacy. This was a huge step in creating more competition and restoring decentralized structures. But it also had one big drawback. It created many small islands. You could only collaborate with people on the same server, but not with others who run their own server. This leads us to the concept of federated cloud sharing.</p>
+<h2 id="server-to-server-sharing">Server to Server Sharing</h2>
+<p>The first version of this ideas was implemented in ownCloud 7.0 as “Server to Server Sharing”. ownCloud already knew the concept of sharing anonymous links with people outside of the server. And, as ownCloud offered both a WebDAV interface and could mount external WebDAV shares, it was possible to manually hook a ownCloud into another ownCloud server. Therefore the first obvious step was to add a “Add to your ownCloud” button to this link shares, allowing people to connect such public links with their cloud by mounting it as a external WebDAV resource.</p>
+<img class="article-image center" src="/img/articles/owncloud-mount-public-link-example.png" />
+<h2 id="federated-cloud-sharing">Federated Cloud Sharing</h2>
+<p>Server to server sharing already helped a lot to establish some bridges between many small islands created by the ability to self-host your cloud solution. But it was still not the kind of integration people where used to from the large centralized services and it only worked for ownCloud, not across various open source file sync and share solutions.</p>
+<img src="/img/articles/nextcloud-personal-settings-personal-cloud-id.png" alt="federated-cloud-id" width="713" />
+<p>The next iteration of this concept introduced what we called a “federated cloud ID”, which looks similar to a e-mail address and, like email, refers to a user on a specific server. This ID could then be used in the normal share dialog to share files with people on a different server!</p>
+<img src="/img/articles/nextcloud-share-dialog-federated-sharing.jpg" class="article-image center" />
+<p>The way servers communicate with each other in order to share a file with a user on a different server was <a href="http://karlitschek.de/2015/08/announcing-the-draft-federated-cloud-sharing-api/">publicly documented</a> with the goal to create a standardized protocol. To further the protocol and to invite others to implement it we started the Open Cloud Mesh project together with GÉANT, an European research collaboration initiative. Today the protocol is already implemented by ownCloud, Pydio and <a href="https://nextcloud.com/nextcloud-joins-open-cloud-mesh/">now Nextcloud</a>. This enables people to seamlessly share and collaborate, no matter if everyone is on the same server or if people run their own cloud server based on one of the three supporting servers.</p>
+<h2 id="trusted-servers">Trusted Servers</h2>
+<p>In order to make it easier to find people on other servers we introduced the concept of “trusted servers” as one of our last steps. This allows administrator to define other servers they trust. If two servers trust each other they will sync their user lists. This way the share dialogue can auto-complete not only local users but also users on other trusted servers. The administrator can decide to define the lists of trusted servers manually or allow the server to auto add every other server to which at least one federated share was successfully created. This way it is possible to let your cloud server learn about more and more other servers over time, connect with them and increase the network of trusted servers.</p>
+<img src="/img/articles/nextcloud-trusted-servers.png" class="article-image center" />
+<h2 id="open-challenges-where-we8217re-taking-federated-cloud-sharing">Open Challenges: where we’re taking Federated Cloud Sharing</h2>
+<p>Of course there are still many areas to improve. For example the way you can discover users on different server to share with them, for which we’re working on a global, shared address book solution. Another point is that at the moment this is limited to sharing files. A logical next step would be to extend this to many other areas like address books, calendars and to real-time text, voice and video communication and we are, of course, planning for that. I will write about this in greater detail in on of my next blogs but if you’re interested in getting involved, you are invited to <a href="https://github.com/nextcloud">check out what we’re up to on GitHub</a> and of course, you can contact me any time.</p>
+
+            
+
+
+        </div>
+      </div>
+      
+    </div>
+    
+    
+<div class="footer"></div>
+
+
+
+
+<script src="/js/menu.js"></script>
+
+
+
+
+    
+  </body>
+</html>

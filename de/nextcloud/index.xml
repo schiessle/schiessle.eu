@@ -1,0 +1,20 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nextcloud on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/nextcloud/</link>
+    <description>Recent content in Nextcloud on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <atom:link href="https://schiessle.eu/de/nextcloud/" rel="self" type="application/rss+xml" />
+    
+  </channel>
+</rss>

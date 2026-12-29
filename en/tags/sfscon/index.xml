@@ -1,0 +1,71 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sfscon on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/sfscon/</link>
+    <description>Recent content in Sfscon on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Sun, 17 Nov 2019 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/sfscon/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>New challenges for Free Software business models</title>
+      <link>https://schiessle.eu/en/articles/2019/11/17/new-challenges-for-free-software-business-models/</link>
+      <pubDate>Sun, 17 Nov 2019 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2019/11/17/new-challenges-for-free-software-business-models/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.webp</image>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>sfscon</category>
+      
+      <category>freesoftware</category>
+      
+      <category>business</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;This year the FSFE community meeting was combined with the &amp;ldquo;South Tyrol Free Software Conference&amp;rdquo; (SFScon) in Bolzano. For me this was a special event because the first international FSFE community meeting ever happened as well at the SFScon in 2006. Back then I met many people from FSFE in person for the first time. For me this was the starting point for getting more and more involved in the Free Software Foundation Europe.&lt;/p&gt;
+&lt;p&gt;At this years conference I gave a talk about the &amp;ldquo;New challenges for Free Software business models&amp;rdquo; at the FSFE track. A few weeks ago I published a article about this topic in the &lt;a href=&#34;https://www.linux-magazin.de/ausgaben/2019/10/fsfe-standpunkt/&#34;&gt;German Linux Magazine&lt;/a&gt;. As many of you may know, Free Software as such is not a business model but a license model which can be combined with many different business and development models.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/businessmodels.png&#34;
+       alt=&#34;Distinction between business-, license- and development-model&#34;
+        title=&#34;Distinction between business-, license- and development-model&#34;&gt;
+  
+    &lt;figcaption&gt;Distinction between business-, license- and development-model&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;I&amp;rsquo;m convinced that working business models around Free Software are a important building block for Free Software to compete successfully with the proprietary software world. The questions how to make money with Free Software and how to build sustainable and strong companies around Free Software are important topics almost right from the beginning of the Free Software movement. Over time we come up with various business models which worked quite well. But the change in technology over the last few years start to put some of the more successful business models at risk. The talk summarized the current challenges and invited the audience to think about possible solutions.&lt;/p&gt;
+&lt;p&gt;The recording can be found &lt;a href=&#34;https://peertube.social/videos/watch/309583e7-60fc-4aa8-903b-6fdc1cb51f50&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;After the talk I had many interesting discussions. Most people agreed that this is a problem. One suggestion was to have a look at Mozilla for a successful business model. Another idea was that the big IaaS providers might buy some of the companies behind the software in the future and continue the development, which wouldn&amp;rsquo;t be a problem as long as they would stick to Free Software. Yet another interesting thought was that if you look at the software market as a whole you will realize that Free Software is still a small piece of the cake. As long as the cake as a whole and the Free Software part in particular grows fast we don&amp;rsquo;t have to worry that much how the Free Software part is split up, there will be enough space for everyone. The e.foundation was also mentioned as a possible example for a successful business model and many more ideas floated around.&lt;/p&gt;
+&lt;p&gt;I don&amp;rsquo;t want to comment on the individual ideas here but it shows that we had a lively discussion with many interesting ideas and thoughts.&lt;/p&gt;
+&lt;p&gt;Do you also have some thoughts around this topic? Feel free to share them in the comments!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

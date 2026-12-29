@@ -1,0 +1,57 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gnu on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/tags/gnu/</link>
+    <description>Recent content in Gnu on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Fri, 05 Sep 2008 18:21:35 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/tags/gnu/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>25 Jahre GNU!</title>
+      <link>https://schiessle.eu/de/articles/2008/09/05/25-jahre-gnu/</link>
+      <pubDate>Fri, 05 Sep 2008 18:21:35 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2008/09/05/25-jahre-gnu/</guid>
+      
+      <image>https://schiessle.eu/img/gnus.jpg</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>gnu</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.gnu.org/fry/happy-birthday-to-gnu.html&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/articles/25-years-gnu.png&#34; class=&#34;article-image&#34; style=&#34;float: right; width: 320px; padding: 20px&#34; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Dieses Jahr gibt es was zu feiern, &lt;a href=&#34;http://www.gnu.org&#34; title=&#34;The GNU Operating System&#34;&gt;GNU&lt;/a&gt; wird 25 Jahre alt und niemand geringeres als Stephen Fry hat die &lt;a href=&#34;http://www.gnu.org/fry/happy-birthday-to-gnu.html&#34; title=&#34;Happy Birthday GNU&#34;&gt;Geburtstagsrede&lt;/a&gt; gehalten.&lt;/p&gt;
+&lt;p&gt;Vor 25 Jahren begann alles, als sich Richard Stallman mit der zunehmenden Proprietarisierung von Software nicht abfinden wollte und sich entschloss ein vollständig freies Betriebssystem zu schreiben: GNU. Schnell fand er viele Mitstreiter und Anfang der 90er war das Betriebssystem so gut wie fertig. Es fehlte nur noch ein Kernel, dass Programm das für die Steuerung der Hardware zuständig ist. Hier kommt Linus Torvalds ins Spiel, der einen Kernel namens Linux schrieb und diesen als &lt;a href=&#34;http://www.fsfeurope.org/documents/freesoftware.de.html&#34; title=&#34;Was ist Freie Software?&#34;&gt;Freie Software&lt;/a&gt; unter der GPL veröffentlichte. Von diesem Tag an war es möglich, indem man GNU und Linux kombiniert (daher auch der Name &lt;a href=&#34;http://www.gnu.org/gnu/linux-and-gnu.de.html&#34; title=&#34;Warum GNU/Linux&#34;&gt;GNU/Linux&lt;/a&gt;),  ein vollständig freies Betriebssystem zu verwenden. Seitdem ist die Freie Software Gemeinschaft immer größer geworden und es sind in den letzten 25 Jahren viele großartige Projekte entstanden, die heute in vielen Bereichen gar nicht mehr wegzudenken sind.&lt;/p&gt;
+&lt;p&gt;Da bleibt mir nur noch zu sagen…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Happy Birthday GNU!&lt;/strong&gt; Und auf die nächsten 25 Jahre!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

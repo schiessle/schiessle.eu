@@ -1,0 +1,39 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/projects/</link>
+    <description>Recent content in Projects on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <atom:link href="https://schiessle.eu/en/projects/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Book library</title>
+      <link>https://schiessle.eu/en/projects/book-library/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/projects/book-library/</guid>
+      
+      
+      
+      <description>&lt;p&gt;I read a lot, whether it&amp;rsquo;s ebooks on my e-reader, paper books from my shelf or the library, or the occasional audiobook. What I always missed was one place for all of them, with my notes, my highlights and what I want to read next. And since my files already live in my own Nextcloud, that&amp;rsquo;s where this place belongs.&lt;/p&gt;
+&lt;p&gt;Book library turns a folder in your Nextcloud into a book shelf. It shows your books with their covers, lets you sort them onto shelves, keep notes and track what you are reading.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,72 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DigitalSovereignty on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/digitalsovereignty/</link>
+    <description>Recent content in DigitalSovereignty on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 02 Jun 2026 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/digitalsovereignty/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Building Digital Sovereignty: Ten Years of Nextcloud</title>
+      <link>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</link>
+      <pubDate>Tue, 02 Jun 2026 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2026/10-years-nextcloud/Conference-2025-group-pic.jpg</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>DigitalSovereignty</category>
+      
+      <category>community</category>
+      
+      
+      
+      <description>&lt;p&gt;On June 2nd, 2016, Nextcloud was born. While the celebrations in our Berlin office are already in &lt;a href=&#34;https://mastodon.xyz/@nextcloud/116680419669943290&#34;&gt;full swing&lt;/a&gt;, this is my personal retrospective.&lt;/p&gt;
+&lt;p&gt;Shortly before that, I wrote a somewhat cryptic blog post about leaving ownCloud and that something new was coming, without revealing what it would be: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/05/26/road-ahead/&#34;&gt;&amp;ldquo;The Road Ahead&amp;rdquo;&lt;/a&gt;. A few weeks later, I could finally share more details and introduce Nextcloud, including one of our core principles that still defines us today: building a successful company without any proprietary components, developing 100% Free Software: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/06/15/freedom-for-whom/&#34;&gt;&amp;ldquo;Freedom for whom?&amp;rdquo;&lt;/a&gt;. Looking back, I’m especially proud that we stayed true to this promise and proved that this model works.&lt;/p&gt;
+&lt;p&gt;Back then, we were just twelve people with a shared belief: users and organizations should be in control of their data — and that you can build a successful company by developing Free Software only. No hype, no venture capital — just a small, highly motivated team determined to build something better. I was lucky enough to be one of the co-founders, and at the time, I was deep in the code as a Software Engineer, helping shape what Nextcloud would become.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/2026/10-years-nextcloud/2016.jpg&#34;
+       alt=&#34;One of the first Nextcloud meetups in 2016&#34;
+       &gt;
+  
+    &lt;figcaption&gt;One of the first Nextcloud meetups in 2016&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;In those early days, we weren’t just building features, we were defining principles. I worked on some of the core building blocks that still shape Nextcloud today: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/&#34;&gt;federated sharing&lt;/a&gt;, which later evolved into the &lt;a href=&#34;https://cs3org.github.io/OCM-API/&#34;&gt;OCM standard&lt;/a&gt; adopted by many other organizations, and the &lt;a href=&#34;https://nextcloud.com/blog/nextcloud-global-scale-how-it-works/&#34;&gt;global-scale architecture&lt;/a&gt; enabling deployments for millions of users. Beyond that, I contributed to many of the core file capabilities, including server-side and end-to-end encryption, a complete rewrite of the sharing system, versioning, and many more. It was intense, fast-paced, and incredibly collaborative. Decisions happened quickly, and everyone had a voice.&lt;/p&gt;
+&lt;p&gt;It really did feel like a family. You knew everyone. Not just their role, but their thinking, their quirks, their strengths. Every meeting felt personal.&lt;/p&gt;
+&lt;p&gt;As Nextcloud grew, so did the scope of what we were building and my own role evolved with it. What started primarily as a file sync and share solution has grown into a full content collaboration platform, with powerful capabilities like Nextcloud Talk, workflows, and fully privacy-respecting, on-premise AI, of course always opt-in, along with many other integrated services that go far beyond files. Our latest addition will be released in just a few days: our very own, deeply integrated &lt;a href=&#34;https://nextcloud.com/blog/euro-office-general-availability-set-for-june-9/&#34;&gt;office solution&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;All of this, and much more, would not be possible without a fast-growing ecosystem of contributors, ranging from traditional Open Source community contributors to a large network of partners building their own solutions on top of Nextcloud.&lt;/p&gt;
+&lt;p&gt;In 2019, I made the shift from Engineering into Sales Engineering. Instead of writing the code myself, I started working directly with customers to bring Nextcloud into their environments, helping them integrate it into complex workflows and, more importantly, helping them take back control over their data and digital infrastructure.&lt;/p&gt;
+&lt;p&gt;That transition gave me a completely new perspective. I could see how the things we built translated into real-world impact. One of the standout moments during that time was the &lt;a href=&#34;https://nextcloud.com/blog/magentacloud-t-systems-building-a-2m-user-nextcloud/&#34;&gt;MagentaCLOUD project&lt;/a&gt; with T-Systems, where we migrated more than 2 million active users to Nextcloud. What makes this especially remarkable to me is that it is fundamentally the same software, scaling from millions of users in large enterprise environments down to a small instance running in my own basement for my family.&lt;/p&gt;
+&lt;p&gt;In 2020, I took on the role of Team Lead for our PreSales team. What started as a small group quickly grew into a truly international team. Earlier this year, I stepped into the role of Director of Sales Engineering, now leading multiple teams of Sales Engineers distributed across many continents and time zones. It’s a diverse, highly skilled group and a reflection of how global Nextcloud has become. It’s a pleasure to work with all these great people every day.&lt;/p&gt;
+&lt;p&gt;And the company itself? We’ve grown from those original 12 people to nearly 170 today. That growth is visible everywhere, especially in our gatherings. What used to feel like a close-knit family meetup has transformed into large-scale events with hundreds of participants, from community conferences to enterprise days and company-wide meetings.&lt;/p&gt;
+&lt;p&gt;And yet, despite all that growth, something essential hasn’t changed.&lt;/p&gt;
+&lt;p&gt;The company spirit and our mission are still the same: enabling digital sovereignty — giving individuals, companies, and public institutions the tools to control their own data, on their own terms. That idea has only become more relevant over the past ten years.&lt;/p&gt;
+&lt;p&gt;Looking back, it’s incredible to see how far we’ve come, from a small founding team to a global company backed by a growing ecosystem of hobbyists and professionals. And personally, my own journey reflects that same evolution: from building core features as an engineer, to helping customers succeed with Nextcloud, to growing into a leadership role over the past years, first as Team Lead and now as Director of Sales Engineering. Today, my focus is on sharing my experience and enabling a growing team of Sales Engineers to succeed, scale our impact, and bring digital sovereignty to even more organizations around the world. Seeing the team grow and helping others succeed has become just as rewarding as writing the code in those early days.&lt;/p&gt;
+&lt;p&gt;And while the past ten years have been an amazing journey, what excites me even more is what lies ahead. The need for digital sovereignty is only increasing, and Nextcloud is in a unique position to shape how organizations collaborate, communicate, and stay in control of their data in the years to come. I’m proud to be part of this journey and even more excited about what we will build next.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

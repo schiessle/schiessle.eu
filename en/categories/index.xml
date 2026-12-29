@@ -1,0 +1,38 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Categories on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/categories/</link>
+    <description>Recent content in Categories on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 04 Jul 2023 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/categories/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>English</title>
+      <link>https://schiessle.eu/en/categories/english/</link>
+      <pubDate>Tue, 04 Jul 2023 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/categories/english/</guid>
+      
+      
+      
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,189 @@
+/*
+ * Cards of the blog, the tag pages, the talks and the projects, see
+ * layouts/partials/card.html and card-list.html.
+ *
+ * A few cards are shown as wide cards below each other (.card-list--wide),
+ * as wide as the text of the page. More cards are shown as a grid, which
+ * uses 80% of the window.
+ */
+
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+  padding-bottom: 65px;
+  /* Cards may use more width than text: 80% of the window */
+  margin-left: calc(50% - 40vw);
+  margin-right: calc(50% - 40vw);
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.card--link {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card--link:hover,
+.card--link:focus-within {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.card--link:focus-within {
+  outline: 3px solid var(--green-light);
+  outline-offset: 2px;
+}
+
+.card__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  margin: 0;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.5rem;
+}
+
+.card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.card__meta i {
+  margin-right: 0.25rem;
+}
+
+/* The tags stay clickable above the link of the card */
+.card__tags {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 0.25rem;
+}
+
+.card__head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.25rem;
+}
+
+.card__icon {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.6rem;
+  border-radius: 0.75rem;
+  background: var(--green-gradient);
+}
+
+.card__icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#subpage h2.card__title,
+h2.card__title {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The link of the title covers the whole card */
+.card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.card__kicker {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}
+
+.card__text {
+  flex-grow: 1;
+  margin: 0.75rem 0 1.25rem;
+  color: var(--gray-600);
+  line-height: 1.6;
+  text-align: left;
+}
+
+.card__more {
+  font-weight: 600;
+  color: var(--green-primary);
+}
+
+.card--link:hover .card__more i {
+  transform: translateX(3px);
+}
+
+.card__more i {
+  transition: transform 0.2s ease;
+}
+
+/* Wide cards: picture at the side */
+@media (min-width: 900px) {
+  /* Wide cards have long lines of text, so they keep the width of the text */
+  .card-list--wide {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .card-list--wide .card {
+    flex-direction: row;
+  }
+
+  .card-list--wide .card__image {
+    width: 50%;
+    flex: none;
+    aspect-ratio: 16 / 10;
+  }
+
+  .card-list--wide .card__content {
+    justify-content: center;
+    padding: 2rem;
+  }
+
+  .card-list--wide .card__text {
+    flex-grow: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-list {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .card-list {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}

@@ -1,0 +1,59 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Clt on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/tags/clt/</link>
+    <description>Recent content in Clt on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Sun, 11 Mar 2018 21:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/tags/clt/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Software Freiheit in der Cloud - Ein Vortrag auf den Chemnitzer Linux-Tagen 2018</title>
+      <link>https://schiessle.eu/de/articles/2018/03/11/software-freiheit-in-der-cloud-ein-vortrag-auf-den-chemnitzer-linux-tagen-2018/</link>
+      <pubDate>Sun, 11 Mar 2018 21:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2018/03/11/software-freiheit-in-der-cloud-ein-vortrag-auf-den-chemnitzer-linux-tagen-2018/</guid>
+      
+      <image>https://schiessle.eu/img/articles/cloud-in-your-hand.jpg</image>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>cloud</category>
+      
+      <category>saas</category>
+      
+      <category>clt</category>
+      
+      
+      
+      <description>&lt;p&gt;Auf den diesjährigen Chemnitzer Linux-Tagen habe ich einen Vortrag mit dem Title &amp;ldquo;Freie Software im Zeitalter der Cloud&amp;rdquo; gehalten. Dabei ging es um den Einfluss von SaaS (Software as a Service) und der Cloud auf Freie Software und wie wir Software Freiheit unter diesen neuen Gegebenheiten erhalten können. Ausgangspunkt für mein Vortrag war der Artikel &lt;a href=&#34;https://www.schiessle.org/articles/2017/11/14/software-freedom-in-the-cloud/&#34;&gt;&amp;ldquo;Software Freedom im the Cloud&amp;rdquo; (en)&lt;/a&gt; welchen ich vor ein paar Monaten verfasst habe. Die Grundthese war, dass wir ähnlich wie Richard Stallman vor 35 Jahren eine positive Vision für die Zukunft erarbeiten müssen, anstatt den Fortschritt zu ignorieren. Der Vortrag wurde aufgezeichnet und wird in den nächsten Tagen Online abrufbar sein. Ich werde dann einen entsprechenden Link hier einfügen.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,136 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bash on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/bash/</link>
+    <description>Recent content in Bash on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Mon, 30 Dec 2013 09:28:03 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/bash/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>The ownCloud Public Link Creator</title>
+      <link>https://schiessle.eu/en/articles/2013/12/30/the-owncloud-public-link-creator/</link>
+      <pubDate>Mon, 30 Dec 2013 09:28:03 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2013/12/30/the-owncloud-public-link-creator/</guid>
+      
+      
+      
+      <category>bash</category>
+      
+      <category>hacking</category>
+      
+      <category>owncloud</category>
+      
+      <category>thunar</category>
+      
+      
+      
+      <description>&lt;div class=&#34;article-image&#34; style=&#34;float: right; width: 300px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/owncloud-public-link-creator-context-menu.png&#34; width=300px/&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+    ownCloud Share Link Creator &amp;#8211; Context Menu
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Holiday season is the perfect time to work on some stuff on your personal ToDo list. ownCloud 6 introduced a public REST-style &lt;a href=&#34;http://doc.owncloud.org/server/5.0/developer_manual/core/ocs-share-api.html&#34;&gt;Share-API&lt;/a&gt; which allows you to call various share operations from external applications. Since I started working on the Share-API I thought about having a simple shell script on my file manager to automatically upload a file and generate a public link for it… &lt;a href=&#34;https://github.com/schiesbn/shareLinkCreator&#34;&gt;Here it is!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I wrote a script which can be integrated in the Thunar file manager as a “custom action”. It is possible that the program also works with other file managers which provide similar possibilities, e.g Nautilus. But until now I tested and used it with Thunar only. If you try the script with a different file manager I would be happy to hear about your experience.&lt;/p&gt;
+&lt;div class=&#34;article-image&#34; style=&#34;float: left; width: 300px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/owncloud-public-link-creator-upload.png&#34; width=300px/&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+    ownCloud Share Link Creator &amp;#8211; File Upload
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;If you configure the “custom action” in Thunar, make sure to pass the paths of all selected files to the program using the “%F” parameter. The program expects the absolute path to the files. In the “Appearance and Conditions” tab you can activate all file types and directories. Once the custom action is configured you can execute the program from the right-click context menu. The program works for all file types and also for directories. Once the script gets executed it will first upload the files/directories to your ownCloud and afterwards it will generate a public link to access them. The link will be copied directly to your clipboard, additionally a dialog will inform you about the URL. If you uploaded a single file or directory than the file/directory will be created directly below your default target folder as defined in the shell script. If you selected multiple files, than the program will group them together in a directory named with the current timestamp.&lt;/p&gt;
+&lt;p&gt;This program does already almost everything I want. As already said, it can upload multiple files and even directories. One think I want to add in the future is the possibility to detect a ownCloud sync folder on the desktop. If the user selects a file in the sync folder than the script should skip the upload and create the share link directly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edit:&lt;/strong&gt; In the meantime I got feedback that the script also works nicely with Dolphin, Nautilus and Nemo&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Fedora and gpg-agent</title>
+      <link>https://schiessle.eu/en/articles/2009/05/12/fedora-and-gpg-agent/</link>
+      <pubDate>Tue, 12 May 2009 16:28:37 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2009/05/12/fedora-and-gpg-agent/</guid>
+      
+      
+      
+      <category>bash</category>
+      
+      <category>fedora</category>
+      
+      <category>gnupg</category>
+      
+      <category>smartcard</category>
+      
+      <category>ssh</category>
+      
+      
+      
+      <description>&lt;p&gt;While it was quite easy to set up my &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellowship&lt;/a&gt; smartcard for SSH logins on Debian GNU/Linux following this &lt;a href=&#34;http://blogs.fsfe.org/greve/?p=64&#34;&gt;instructions&lt;/a&gt; I never managed to get it working on Fedora GNU/Linux. At some point of time I just gave up. Today finally I found a solution in an on-line forum.&lt;/p&gt;
+&lt;p&gt;The problem was that gpg-agent always stopped with the error message:&lt;/p&gt;
+&lt;pre&gt;$ gpg-agent 
+gpg-agent[2857]: can&#39;t connect to `/home/schiesbn/.gnupg/S.gpg-agent&#39;: No such file or directory
+gpg-agent: no gpg-agent running in this session
+&lt;/pre&gt;
+&lt;p&gt;By default the gpg-agent on Fedora creates the socket in /tmp instead of in /home/schiesbn/.gnupg. So you have to move it manually over to your home directory once gpg-agent has started.&lt;/p&gt;
+&lt;p&gt;To do this I use this script:&lt;/p&gt;
+&lt;pre lang=&#34;bash&#34; line=&#34;0&#34;&gt;#!/bin/bash
+
+# Decide whether to start gpg-agent daemon.
+# Create necessary symbolic link in $HOME/.gnupg/S.gpg-agent
+
+SOCKET=S.gpg-agent
+PIDOF=`pidof gpg-agent`
+RETVAL=$?
+
+if [ &#34;$RETVAL&#34; -eq 1 ]; then
+	echo &#34;Starting gpg-agent daemon.&#34;
+	eval `gpg-agent --daemon `
+else
+	echo &#34;Daemon gpg-agent already running.&#34;
+fi
+
+# Nasty way to find gpg-agent&#39;s socket file...
+GPG_SOCKET_FILE=`find /tmp/gpg-* -name $SOCKET`
+echo &#34;Updating socket file link.&#34;
+cp -fs $GPG_SOCKET_FILE $HOME/.gnupg/S.gpg-agent
+&lt;/pre&gt;
+&lt;p&gt;To execute this script during log-in I have added this to my ~/.bashrc:&lt;/p&gt;
+&lt;pre lang=&#34;bash&#34; line=&#34;0&#34;&gt;# GPG-AGENT stuff
+GET_TTY=`tty`
+export $GET_TTY
+$HOME/bin/gpg-agent-start.sh
+&lt;/pre&gt;
+&lt;p&gt;I still wonder why it works that easy on Debian and on Fedora i need all this scripting. But for the moment I’m just happy that I have found a solution to use my smartcard for SSH login on my Fedora systems.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

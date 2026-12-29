@@ -1,0 +1,61 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ocm on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/ocm/</link>
+    <description>Recent content in Ocm on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Thu, 01 Feb 2018 19:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/ocm/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing</title>
+      <link>https://schiessle.eu/en/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/</link>
+      <pubDate>Thu, 01 Feb 2018 19:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/</guid>
+      
+      <image>https://schiessle.eu/img/globalscale.jpg</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>cs3</category>
+      
+      <category>ocm</category>
+      
+      <category>cloud</category>
+      
+      <category>federation</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;At this years &lt;a href=&#34;http://cs3.cyfronet.pl/&#34;&gt;CS3 Workshop in Krakow&lt;/a&gt; I presented the current state of Nextcloud&amp;rsquo;s Global Scale architecture. Probably the most interesting part of the talk was the current development in the area of Federated Cloud Sharing, a central component of Global Scale. Originally, Federated Cloud Sharing was developed &lt;a href=&#34;https://www.schiessle.org/articles/2016/07/04/history-and-future-of-cloud-federation/&#34;&gt;by Frank Karlitschek and me in 2014&lt;/a&gt; at ownCloud. These day it enables cloud solutions from ownCloud, Pydio and Nextcloud to exchange files.&lt;/p&gt;
+&lt;p&gt;As part of Global Scale we will add federated group sharing in the coming months. Further we want to enable apps to provide additional &amp;ldquo;federated share providers&amp;rdquo; in order to implement federated calendar sharing, federated contact sharing and more.&lt;/p&gt;
+&lt;p&gt;The next iteration of Federated Cloud Sharing will be based on the &lt;a href=&#34;https://github.com/GEANT/OCM-API&#34;&gt;Open Cloud Mesh (OCM) specification&lt;/a&gt;. The &lt;a href=&#34;https://wiki.geant.org/display/OCM/Open&amp;#43;Cloud&amp;#43;Mesh&#34;&gt;Open Cloud Mesh initiative&lt;/a&gt; by GÉANT aims to turn our original idea of Federated Cloud Sharing into a vendor neutral standard. Something I explicitly support. In the process of implementing OCM we will propose some minor changes and additions to the existing specification to meet all our requirements. Directly after my talk I received a lot of positive feedback from different members of the Open Cloud Mesh initiative. I was especially happy to hear that PowerFolder already started to implement OCM as well and that our friends at Seafile also want to join us. I&amp;rsquo;m looking forward to work together with the OCM-Community in the following weeks and months in order to make our changes part of the official specification.&lt;/p&gt;
+&lt;p&gt;I will write a more detailed article once we have a first prototype of our implementation. For now I want to share my presentation &lt;a href=&#34;https://schiessle.eu/data/slides/CS3-2018.pdf&#34;&gt;slides with you&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="map[avatar:profile.jpg bio:Active in the Free Software movement since 1995.&lt;br&gt; Board member at FSFE.&lt;br&gt;Co-founder and Director Sales Engineering at Nextcloud.&lt;br&gt; email:bjoern@schiessle.org fediverse:@bjoern@social.schiessle.eu fediverseaccounts:[https://mastodon.social/@bjoern https://gruene.social/@bjoern https://social.schiessle.eu/@bjoern] firstname:Björn frontimage:frontimage.jpg lastname:Schießle name:Björn Schießle]" >
+    <meta name="description" content="My random thoughts about politics, society and technology">
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-32/favicon.png" sizes="32x32" />
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-192/favicon.png" sizes="192x192" />
+    <title>CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing</title>
+    <meta name="generator" content="Hugo 0.172.4">
+    <link rel="stylesheet" type="text/css" href="/css/fonts.css" >
+    <link rel="stylesheet" type="text/css" href="/css/main.css" >
+    <link rel="stylesheet" type="text/css" href="/css/pages.css" >
+    <link rel="stylesheet" type="text/css" href="/css/blog.css" >
+    <link rel="stylesheet" type="text/css" href="/css/cards.css" >
+    <link rel="stylesheet" type="text/css" href="/css/projects.css" >
+    <link rel="stylesheet" type="text/css" href="/css/comments.css" >
+    <link rel="alternate" type="application/rss+xml" href="/en/articles/index.xml" title="Björn Schießle's Weblog">
+    <link rel="stylesheet" type="text/css" href="/3rdparty/fork-awesome/1.1.7/css/fork-awesome.min.css" >
+    
+
+    
+    <meta property="og:title" content="CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing">
+    <meta property="og:type" content="article" >
+    <meta property="og:url" content="https://schiessle.eu/en/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/">
+    <meta property="og:image" content="https://schiessle.eu/img/globalscale.jpg">
+
+    <meta property="og:description" content="CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing">
+    <meta property="og:locale" content="en-US">
+    <meta name="fediverse:creator" content="@bjoern@social.schiessle.eu">
+    
+    <link rel="me" href="https://mastodon.social/@bjoern">
+    
+    <link rel="me" href="https://gruene.social/@bjoern">
+    
+    <link rel="me" href="https://social.schiessle.eu/@bjoern">
+    
+    
+  </head>
+
+  <body id="subpage" class="blogpage">
+    <div id="wrap">
+      
+          <div class = "nav-background">
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="https://schiessle.eu/en" class="logo">Björn<span>Schießle</span></a>
+            <ul class="nav-links">
+              
+                
+                  <li><a href="/en/articles/" rel="me" class="nav-link"    >Blog</a></li>
+                
+                  <li><a href="/en/presentations" rel="me" class="nav-link"    >Speaking</a></li>
+                
+                  <li><a href="/en/projects/" rel="me" class="nav-link"    >Projects</a></li>
+                
+                  <li><a href="/en/publications/" rel="me" class="nav-link"    >Publications</a></li>
+                
+                 
+              
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    </div>
+
+      
+              
+                <img class="header-image" src="/img/globalscale.jpg" title="" />
+              
+      <div class="container">
+        <div class="blog-title">
+          <h1>
+            <strong>CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing</strong>
+          </h1>
+        </div>
+        <div class="blog-meta">
+          <h4>
+           February 1, 2018  &#150; 2 minutes reading time
+          </h4>
+          <h4>
+            
+            <a class="article-tag green" href="/en/tags/nextcloud">Nextcloud</a>
+            
+            <a class="article-tag green" href="/en/tags/cs3">cs3</a>
+            
+            <a class="article-tag green" href="/en/tags/ocm">ocm</a>
+            
+            <a class="article-tag green" href="/en/tags/cloud">cloud</a>
+            
+            <a class="article-tag green" href="/en/tags/federation">federation</a>
+            
+            <a class="article-tag green" href="/en/tags/slides">slides</a>
+            
+          </h4>
+        </div>
+        <div class="blogpost">
+              <p>At this years <a href="http://cs3.cyfronet.pl/">CS3 Workshop in Krakow</a> I presented the current state of Nextcloud&rsquo;s Global Scale architecture. Probably the most interesting part of the talk was the current development in the area of Federated Cloud Sharing, a central component of Global Scale. Originally, Federated Cloud Sharing was developed <a href="https://www.schiessle.org/articles/2016/07/04/history-and-future-of-cloud-federation/">by Frank Karlitschek and me in 2014</a> at ownCloud. These day it enables cloud solutions from ownCloud, Pydio and Nextcloud to exchange files.</p>
+<p>As part of Global Scale we will add federated group sharing in the coming months. Further we want to enable apps to provide additional &ldquo;federated share providers&rdquo; in order to implement federated calendar sharing, federated contact sharing and more.</p>
+<p>The next iteration of Federated Cloud Sharing will be based on the <a href="https://github.com/GEANT/OCM-API">Open Cloud Mesh (OCM) specification</a>. The <a href="https://wiki.geant.org/display/OCM/Open&#43;Cloud&#43;Mesh">Open Cloud Mesh initiative</a> by GÉANT aims to turn our original idea of Federated Cloud Sharing into a vendor neutral standard. Something I explicitly support. In the process of implementing OCM we will propose some minor changes and additions to the existing specification to meet all our requirements. Directly after my talk I received a lot of positive feedback from different members of the Open Cloud Mesh initiative. I was especially happy to hear that PowerFolder already started to implement OCM as well and that our friends at Seafile also want to join us. I&rsquo;m looking forward to work together with the OCM-Community in the following weeks and months in order to make our changes part of the official specification.</p>
+<p>I will write a more detailed article once we have a first prototype of our implementation. For now I want to share my presentation <a href="/data/slides/CS3-2018.pdf">slides with you</a>.</p>
+
+            
+
+
+        </div>
+      </div>
+      
+    </div>
+    
+    
+<div class="footer"></div>
+
+
+
+
+<script src="/js/menu.js"></script>
+
+
+
+
+    
+  </body>
+</html>

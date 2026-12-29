@@ -1,0 +1,55 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Categories on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/categories/</link>
+    <description>Recent content in Categories on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Wed, 17 Oct 2018 21:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/categories/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Deutsch</title>
+      <link>https://schiessle.eu/de/categories/deutsch/</link>
+      <pubDate>Wed, 17 Oct 2018 21:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/categories/deutsch/</guid>
+      
+      
+      
+      <description></description>
+    </item>
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>English</title>
+      <link>https://schiessle.eu/de/categories/english/</link>
+      <pubDate>Wed, 25 Mar 2009 10:19:58 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/categories/english/</guid>
+      
+      
+      
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,135 @@
+.blog-preview-image {
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 50px;
+    width: 90%;
+}
+
+.blogpost {
+    text-align: justify;
+}
+
+.blogpost .header-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    max-height: 1000px;
+    object-fit: cover;
+}
+
+.blogpost .header-image img {
+    width: 100%;
+    height: auto;
+    padding-bottom: 2px;
+}
+
+.blogpost .header-image p {
+    opacity: 0.7;
+}
+
+
+/* blog post images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+img.center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* blog posts */
+
+pre {
+    padding: 16px;
+    border-radius: 8px;
+    padding: 16px 0;
+    background: var(--code-bg);
+    color: var(--code-text);
+    font-size: 16px;
+    padding: 10px;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+code {
+    white-space: pre;
+    overflow-y: scroll;
+}
+
+.post-subtitle {
+    color: gray;
+    font-size: 16px;
+}
+
+.panel-body #portrait {
+    float: left;
+    max-height: 120px;
+    margin-right: 20px;
+}
+
+.panel-body .headline {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.image-box {
+    display: block;
+    border: 2px solid var(--gray-100);
+    max-width: 80%;
+    margin: 12px auto;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.image-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.image-box figcaption {
+    font-size: 0.9em;
+    text-align: center;
+}
+
+.show {
+    display: block;
+}
+
+/* Article Grid */
+.section-subtitle {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--gray-700);
+}
+
+.article-tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background-color: var(--gray-100);
+    color: var(--gray-700);
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.article-tag.green {
+    background-color: rgba(33, 156, 94, 0.1);
+    color: var(--green-primary);
+}
+
+.article-tag.red {
+    background-color: rgba(230, 57, 70, 0.1);
+    color: var(--red-primary);
+}
+
+.article-tag.blue {
+    background-color: rgba(29, 53, 87, 0.1);
+    color: var(--blue-primary);
+}

@@ -1,0 +1,39 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projekte on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/projects/</link>
+    <description>Recent content in Projekte on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <atom:link href="https://schiessle.eu/de/projects/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Bücherei</title>
+      <link>https://schiessle.eu/de/projects/book-library/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/projects/book-library/</guid>
+      
+      
+      
+      <description>&lt;p&gt;Ich lese viel, sei es auf meinem E-Reader, klassische Bücher, oder hin und wieder ein Hörbuch. Was mir immer gefehlt hat, war ein Ort für alle zusammen, mit meinen Notizen, meinen Markierungen und dem, was ich als Nächstes lesen will. Und weil meine Dateien sowieso in meiner eigenen Nextcloud liegen, gehört dieser Ort genau dorthin.&lt;/p&gt;
+&lt;p&gt;Die App macht aus einem Ordner in deiner Nextcloud ein Bücherregal. Sie zeigt deine Bücher mit ihren Covern, du kannst sie in Regale ordnen, Notizen schreiben und festhalten, was du gerade liest.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

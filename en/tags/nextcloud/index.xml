@@ -1,0 +1,640 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nextcloud on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/nextcloud/</link>
+    <description>Recent content in Nextcloud on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 02 Jun 2026 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/nextcloud/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Building Digital Sovereignty: Ten Years of Nextcloud</title>
+      <link>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</link>
+      <pubDate>Tue, 02 Jun 2026 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2026/10-years-nextcloud/Conference-2025-group-pic.jpg</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>DigitalSovereignty</category>
+      
+      <category>community</category>
+      
+      
+      
+      <description>&lt;p&gt;On June 2nd, 2016, Nextcloud was born. While the celebrations in our Berlin office are already in &lt;a href=&#34;https://mastodon.xyz/@nextcloud/116680419669943290&#34;&gt;full swing&lt;/a&gt;, this is my personal retrospective.&lt;/p&gt;
+&lt;p&gt;Shortly before that, I wrote a somewhat cryptic blog post about leaving ownCloud and that something new was coming, without revealing what it would be: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/05/26/road-ahead/&#34;&gt;&amp;ldquo;The Road Ahead&amp;rdquo;&lt;/a&gt;. A few weeks later, I could finally share more details and introduce Nextcloud, including one of our core principles that still defines us today: building a successful company without any proprietary components, developing 100% Free Software: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/06/15/freedom-for-whom/&#34;&gt;&amp;ldquo;Freedom for whom?&amp;rdquo;&lt;/a&gt;. Looking back, I’m especially proud that we stayed true to this promise and proved that this model works.&lt;/p&gt;
+&lt;p&gt;Back then, we were just twelve people with a shared belief: users and organizations should be in control of their data — and that you can build a successful company by developing Free Software only. No hype, no venture capital — just a small, highly motivated team determined to build something better. I was lucky enough to be one of the co-founders, and at the time, I was deep in the code as a Software Engineer, helping shape what Nextcloud would become.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/2026/10-years-nextcloud/2016.jpg&#34;
+       alt=&#34;One of the first Nextcloud meetups in 2016&#34;
+       &gt;
+  
+    &lt;figcaption&gt;One of the first Nextcloud meetups in 2016&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;In those early days, we weren’t just building features, we were defining principles. I worked on some of the core building blocks that still shape Nextcloud today: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/&#34;&gt;federated sharing&lt;/a&gt;, which later evolved into the &lt;a href=&#34;https://cs3org.github.io/OCM-API/&#34;&gt;OCM standard&lt;/a&gt; adopted by many other organizations, and the &lt;a href=&#34;https://nextcloud.com/blog/nextcloud-global-scale-how-it-works/&#34;&gt;global-scale architecture&lt;/a&gt; enabling deployments for millions of users. Beyond that, I contributed to many of the core file capabilities, including server-side and end-to-end encryption, a complete rewrite of the sharing system, versioning, and many more. It was intense, fast-paced, and incredibly collaborative. Decisions happened quickly, and everyone had a voice.&lt;/p&gt;
+&lt;p&gt;It really did feel like a family. You knew everyone. Not just their role, but their thinking, their quirks, their strengths. Every meeting felt personal.&lt;/p&gt;
+&lt;p&gt;As Nextcloud grew, so did the scope of what we were building and my own role evolved with it. What started primarily as a file sync and share solution has grown into a full content collaboration platform, with powerful capabilities like Nextcloud Talk, workflows, and fully privacy-respecting, on-premise AI, of course always opt-in, along with many other integrated services that go far beyond files. Our latest addition will be released in just a few days: our very own, deeply integrated &lt;a href=&#34;https://nextcloud.com/blog/euro-office-general-availability-set-for-june-9/&#34;&gt;office solution&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;All of this, and much more, would not be possible without a fast-growing ecosystem of contributors, ranging from traditional Open Source community contributors to a large network of partners building their own solutions on top of Nextcloud.&lt;/p&gt;
+&lt;p&gt;In 2019, I made the shift from Engineering into Sales Engineering. Instead of writing the code myself, I started working directly with customers to bring Nextcloud into their environments, helping them integrate it into complex workflows and, more importantly, helping them take back control over their data and digital infrastructure.&lt;/p&gt;
+&lt;p&gt;That transition gave me a completely new perspective. I could see how the things we built translated into real-world impact. One of the standout moments during that time was the &lt;a href=&#34;https://nextcloud.com/blog/magentacloud-t-systems-building-a-2m-user-nextcloud/&#34;&gt;MagentaCLOUD project&lt;/a&gt; with T-Systems, where we migrated more than 2 million active users to Nextcloud. What makes this especially remarkable to me is that it is fundamentally the same software, scaling from millions of users in large enterprise environments down to a small instance running in my own basement for my family.&lt;/p&gt;
+&lt;p&gt;In 2020, I took on the role of Team Lead for our PreSales team. What started as a small group quickly grew into a truly international team. Earlier this year, I stepped into the role of Director of Sales Engineering, now leading multiple teams of Sales Engineers distributed across many continents and time zones. It’s a diverse, highly skilled group and a reflection of how global Nextcloud has become. It’s a pleasure to work with all these great people every day.&lt;/p&gt;
+&lt;p&gt;And the company itself? We’ve grown from those original 12 people to nearly 170 today. That growth is visible everywhere, especially in our gatherings. What used to feel like a close-knit family meetup has transformed into large-scale events with hundreds of participants, from community conferences to enterprise days and company-wide meetings.&lt;/p&gt;
+&lt;p&gt;And yet, despite all that growth, something essential hasn’t changed.&lt;/p&gt;
+&lt;p&gt;The company spirit and our mission are still the same: enabling digital sovereignty — giving individuals, companies, and public institutions the tools to control their own data, on their own terms. That idea has only become more relevant over the past ten years.&lt;/p&gt;
+&lt;p&gt;Looking back, it’s incredible to see how far we’ve come, from a small founding team to a global company backed by a growing ecosystem of hobbyists and professionals. And personally, my own journey reflects that same evolution: from building core features as an engineer, to helping customers succeed with Nextcloud, to growing into a leadership role over the past years, first as Team Lead and now as Director of Sales Engineering. Today, my focus is on sharing my experience and enabling a growing team of Sales Engineers to succeed, scale our impact, and bring digital sovereignty to even more organizations around the world. Seeing the team grow and helping others succeed has become just as rewarding as writing the code in those early days.&lt;/p&gt;
+&lt;p&gt;And while the past ten years have been an amazing journey, what excites me even more is what lies ahead. The need for digital sovereignty is only increasing, and Nextcloud is in a unique position to shape how organizations collaborate, communicate, and stay in control of their data in the years to come. I’m proud to be part of this journey and even more excited about what we will build next.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Nextcloud and OpenID-Connect</title>
+      <link>https://schiessle.eu/en/articles/2023/07/04/nextcloud-and-openid-connect/</link>
+      <pubDate>Tue, 04 Jul 2023 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2023/07/04/nextcloud-and-openid-connect/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2023/nextcloud-oidc.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>openid</category>
+      
+      
+      
+      <description>&lt;p&gt;This is a updated version of a &lt;a href=&#34;https://schiessle.eu/articles/2020/07/26/nextcloud-and-openid-connect/&#34;&gt; old blog post from 2020&lt;/a&gt;. The guide here was tested with Nextcloud Hub 5 and Keycloak 21.1.2.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Please keep in mind&lt;/strong&gt;, the main goal of this article is to get Keycloak up  and running quickly to test the Nextcloud OIDC connector. It is not a detailed guide how to setup Keycloak for production! It is quite likely that I missed some important security setting which you would like to enable for a live system.&lt;/p&gt;
+&lt;h2 id=&#34;get-a-openid-connect-provider&#34;&gt;Get a OpenID Connect provider&lt;/h2&gt;
+&lt;p&gt;First step was to get an OpenID-Connect provider, sure I could have chosen one of the public services. But why not have a small nice provider running directly on my machine? &lt;a href=&#34;https://www.keycloak.org&#34;&gt;Keycloak&lt;/a&gt; makes this really simple. By following their &lt;a href=&#34;https://www.keycloak.org/guides#getting-started&#34;&gt;Getting Started Guide&lt;/a&gt; I could setup a OpenID-Connect provider in just a few minutes and run it directly on my local demo machine. I will show you how I configured Keycloak as an OpenID-Connect provider for Nextcloud.&lt;/p&gt;
+&lt;p&gt;After installing Keycloak we go to &lt;code&gt;http://localhost:8080/admin&lt;/code&gt; which is the default URL in &amp;ldquo;standalone&amp;rdquo; mode and login as admin. The first thing we do is to configure a new Realm in the &amp;ldquo;Realm Settings&amp;rdquo;. We only set a Realm name, no &amp;ldquo;resource file&amp;rdquo; needed:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/realm-settings.png&#34;
+       alt=&#34;Realm configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Realm configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Next we move on to the &amp;ldquo;Clients&amp;rdquo; tab, and created a new client. In the dialog we first set a random &amp;ldquo;Client ID&amp;rdquo;, I have chosen &amp;ldquo;nextcloud&amp;rdquo; in this example.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client.png&#34;
+       alt=&#34;Client configuration - ClientID&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - ClientID&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;On the second page we enable &amp;ldquo;Client authentication&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client-1.png&#34;
+       alt=&#34;Client configuration - authentication&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - authentication&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;and on the last page we set the &amp;ldquo;Root URL&amp;rdquo; to the Nextcloud, in this case &amp;ldquo;&lt;a href=&#34;http://nextcloud.local&#34;&gt;http://nextcloud.local&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client-2.png&#34;
+       alt=&#34;Client configuration - root url&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - root url&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;All other settings are already set correctly, this is now the final client setting looks like:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/client.png&#34;
+       alt=&#34;Final client setting&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Final client setting&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Finally we create a user who should be able to login to Nextcloud later.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/user.png&#34;
+       alt=&#34;Create user&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Create user&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;While technically the &amp;ldquo;Username&amp;rdquo; is enough I directly set email address, first- and second name. Nextcloud will reuse this information later to pre-fill the users profile nicely. Don&amp;rsquo;t forget to go to the &amp;ldquo;Credentials&amp;rdquo; tab and set a password for your new user.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s it, now we just need to get the client secret fot the final Nextcloud configuration. We can find this in the credential tab of the &amp;ldquo;nextcloud&amp;rdquo; client settings:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/client-secret.png&#34;
+       alt=&#34;Client secret for the Nextcloud configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client secret for the Nextcloud configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;nextcloud-setup&#34;&gt;Nextcloud setup&lt;/h2&gt;
+&lt;p&gt;Before we continue, make sure to have the following two lines in your config.php:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&amp;#39;allow_local_remote_servers&amp;#39; =&amp;gt; true,
+&amp;#39;debug&amp;#39; =&amp;gt; true,
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Otherwise Nextcloud will refuse to connect to Keycloak on localhost through a unsecure connection (http).&lt;/p&gt;
+&lt;p&gt;Now we can move on and configure Nextcloud. If you go to the Nextcloud apps management and search for &amp;ldquo;openid&amp;rdquo; you will not only find the official app but also the community apps. Make sure to chose the app called &amp;ldquo;OpenID Connect user backend&amp;rdquo;. Just to avoid misunderstandings at this point, the Nextcloud community does an awesome job! I&amp;rsquo;m sure the community apps work great too, they may have even more features compared to the official app. But the goal of this article was to try out the officially supported OpenID-Connect app.&lt;/p&gt;
+&lt;p&gt;After installing the app we go to the admin settings where we will find a new menu entry called &amp;ldquo;OpenID Connect&amp;rdquo; on the left sidebar and register a new provider:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud-oidc.png&#34;
+       alt=&#34;Nextcloud configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Nextcloud configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;The app supports multiple OpenID Connect providers in parallel, so the first thing we do is to chose a &amp;ldquo;Identifier&amp;rdquo; which will be shown on the login page to let the user chose the right provider. For the other fields we enter the &amp;ldquo;Client ID&amp;rdquo;, &amp;ldquo;Client secret&amp;rdquo; and &amp;ldquo;Discovery endpoint&amp;rdquo; from Keycloak. The discovery endpoint looks like the following: &lt;code&gt;http://&amp;lt;your-keycloak-base-url&amp;gt;/realms/&amp;lt;REALM-NAME&amp;gt;/.well-known/openid-configuration&lt;/code&gt;. As you can see there are many more configuration parameters, for example a custom attribute mapping. But for the base installation we are complete.&lt;/p&gt;
+&lt;p&gt;Now let&amp;rsquo;s try to login with OpenID Connect:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud-login.png&#34;
+       alt=&#34;First try&#34;
+       &gt;
+  
+    &lt;figcaption&gt;First try&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;As you can see, we have now an additional button called &amp;ldquo;Login with Keycloak&amp;rdquo;. Once clicked we get redirected to Keycloak:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/keycloak-login.png&#34;
+       alt=&#34;Authenticate against Keycloak&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Authenticate against Keycloak&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;After we successfully logged-in to Keycloak we get directly redirected back to Nextcloud and are logged-in. A look into our personal settings shows us that all our account detail like the full name and the email address where added correctly to our Nextcloud account:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud.png&#34;
+       alt=&#34;Successful logged-in&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Successful logged-in&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Nextcloud and OpenID-Connect</title>
+      <link>https://schiessle.eu/en/articles/2020/07/26/nextcloud-and-openid-connect/</link>
+      <pubDate>Sun, 26 Jul 2020 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2020/07/26/nextcloud-and-openid-connect/</guid>
+      
+      <image>https://schiessle.eu/img/nextcloud.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>openid</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;strong&gt;NOTE:&lt;/strong&gt; There is a updated version of the article which works with the latest Nextcloud and Keycloak. &lt;a href=&#34;https://schiessle.eu/articles/2023/07/04/nextcloud-and-openid-connect/&#34;&gt;Please continue here!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you looked at the &lt;a href=&#34;https://apps.nextcloud.com&#34;&gt;Nextcloud app store&lt;/a&gt; you could already find OpenID-Connect connectors before but since Nextcloud 19 it is an officially supported user back-end. So it was time for me to have a closer look at it and to try it out.&lt;/p&gt;
+&lt;h2 id=&#34;get-a-openid-connect-provider&#34;&gt;Get a OpenID Connect provider&lt;/h2&gt;
+&lt;p&gt;First step was to get an OpenID-Connect provider, sure I could have chosen one of the public services. But why not have a small nice provider running directly on my machine? &lt;a href=&#34;https://www.keycloak.org&#34;&gt;Keycloak&lt;/a&gt; makes this really simple. By following their &lt;a href=&#34;https://www.keycloak.org/guides#getting-started&#34;&gt;Getting Started Guide&lt;/a&gt; I could setup a OpenID-Connect provider in just a few minutes and run it directly on my local demo machine. I will show you how I configured Keycloak as an OpenID-Connect provider for Nextcloud but &lt;strong&gt;please keep in mind&lt;/strong&gt;, this is the first time I configured Keycloak and my main goal was to get it running quickly to test the Nextcloud connector. It is quite likely that I missed some important security setting which you would like to enable for a productive system.&lt;/p&gt;
+&lt;p&gt;After installing Keycloak we go to &lt;code&gt;http://localhost:8080/admin&lt;/code&gt; which is the default URL in &amp;ldquo;standalone&amp;rdquo; mode and login as admin. The first thing we do is to configure a new Realm in the &amp;ldquo;Realm Settings&amp;rdquo;. Only &amp;ldquo;Name&amp;rdquo; and &amp;ldquo;Display name&amp;rdquo; need to be set, the rest can be kept as it is:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/realm-settings.png&#34; /&gt;
+&lt;p&gt;Next we move on to the &amp;ldquo;Clients&amp;rdquo; tab, and created a new client:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/add-client.png&#34; /&gt;
+&lt;p&gt;Set a random &amp;ldquo;Client ID&amp;rdquo;, I chose &amp;ldquo;nextcloud&amp;rdquo; in this example, and the root URL of your Nextcloud which is &lt;code&gt;http://localhost/stable&lt;/code&gt; in this case. After that we get redirected to the client configuration page. Most settings are already set correctly. We only need to adjusted two more settings.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/client.png&#34; /&gt;
+&lt;p&gt;First we set the &amp;ldquo;Access Type&amp;rdquo; to &amp;ldquo;confidential&amp;rdquo;, this is needed in order to get a client secret which we need for the Nextcloud setup later on. While the &amp;ldquo;Valid Redirection URIs&amp;rdquo; work as it is with the wildcard, I used the one proposed by the Nextcloud OIDC app &lt;code&gt;http://localhost/stable/index.php/apps/user_oidc/code&lt;/code&gt;. This is the Nextcloud end-point to which Keycloak will redirect the user back after a successful login.&lt;/p&gt;
+&lt;p&gt;Finally we create a user who should be able to login to Nextcloud later.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/user.png&#34; /&gt;
+&lt;p&gt;While technically the &amp;ldquo;Username&amp;rdquo; is enough I directly set E-Mail address, first- and second name. Nextcloud will reuse this information later to pre-fill the users profile nicely. Don&amp;rsquo;t forget to go to the &amp;ldquo;Credentials&amp;rdquo; tab and set a password for your new user.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s it, now we just need to grab a few information to complete the Nextcloud configuration later on.&lt;/p&gt;
+&lt;p&gt;First we go back to the &amp;ldquo;Realm Settings&amp;rdquo; of the &amp;ldquo;OIDCDemo&amp;rdquo;, under &amp;ldquo;OpenID Endpoint Configuration&amp;rdquo; we get a JSON document with all the parameter of our OpenID-Connect end-point. For Nextcloud we only need the &amp;ldquo;authorization_endpoint&amp;rdquo; which we find in the second line of the JSON file.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/authorization_endpoint.png&#34; /&gt;
+&lt;p&gt;The second value is the client secret. We can find this in the credential tab of the &amp;ldquo;nextcloud&amp;rdquo; client settings:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/client-secret.png&#34; /&gt;
+&lt;h2 id=&#34;nextcloud-setup&#34;&gt;Nextcloud setup&lt;/h2&gt;
+&lt;p&gt;Before we continue, make sure to have this line in your config.php &lt;code&gt;&#39;allow_local_remote_servers&#39; =&amp;gt; true,&lt;/code&gt;, otherwise Nextcloud will refuse to connect to Keycloak on localhost.&lt;/p&gt;
+&lt;p&gt;Now we can move on and configure Nextcloud. As mentioned before, the official OpenID-Connect app was released together with Nextcloud 19, so you need Nextcloud 19 or later. If you go to the Nextcloud apps management and search for &amp;ldquo;openid&amp;rdquo; you will not only find the official app but also the community apps. Make sure to chose the app called &amp;ldquo;OpenID Connect user backend&amp;rdquo;. Just to avoid misunderstandings at this point, the Nextcloud community does an awesome job! I&amp;rsquo;m sure the community apps work great too, they may even have more features compared to the new official app. But the goal of this article was to try out the officially supported OpenID-Connect app.&lt;/p&gt;
+&lt;p&gt;After installing the app we go to the admin settings where we will find a new menu entry called &amp;ldquo;OpenID Connect&amp;rdquo; on the left sidebar. The setup is quite simple but contains everything needed:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud-oidc.png&#34; /&gt;
+&lt;p&gt;The app supports multiple OpenID Connect providers in parallel, so the first thing we do is to chose a &amp;ldquo;Identifier&amp;rdquo; which will be shown on the login page to let the user chose the right provider. For the other fields we enter the &amp;ldquo;Client ID&amp;rdquo;, &amp;ldquo;Client secret&amp;rdquo; and &amp;ldquo;Discovery endpoint&amp;rdquo; from Keycloak. After accepting the setting by clicking on &amp;ldquo;Register&amp;rdquo; we are done. Now let&amp;rsquo;s try to login with OpenID Connect:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud-login.png&#34; /&gt;
+&lt;p&gt;As you can see, we have now an additional button called &amp;ldquo;Login with Keycloak&amp;rdquo;. Once clicked we get re-directed to Keycloak:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/keycloak-login.png&#34; /&gt;
+&lt;p&gt;After we successfully logged-in to Keycloak we get directly re-directed back to Nextcloud and are logged-in. A look into our personal settings shows us that all our account detail like the full name and the email address where added correctly to our Nextcloud account:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud.png&#34; /&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Real-time communication and collaboration in a file sync &amp; share environment - A introduction to Nextcloud Talk</title>
+      <link>https://schiessle.eu/en/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/</link>
+      <pubDate>Sat, 07 Mar 2020 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/</guid>
+      
+      <image>https://schiessle.eu/img/nextcloud-talk.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>fosdem</category>
+      
+      <category>cs3</category>
+      
+      
+      
+      <description>&lt;p&gt;At the beginning of this year I gave two times a presentation about Nextcloud Talk. First at the annual CS3 conference in Copenhagen and just one week later at FOSDEM in Brussels. Nextcloud Talk provides a full featured real-time communication platform. Completely Free Software, self-hosted and nicely integrated with all the other aspects of Nextcloud. You can download the slides &lt;a href=&#34;https://schiessle.eu/data/slides/cs3-fosdem-2020-talk.pdf&#34;&gt;here&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>CS3 Workshop 2018 - Global Scale and the future of Federated Cloud Sharing</title>
+      <link>https://schiessle.eu/en/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/</link>
+      <pubDate>Thu, 01 Feb 2018 19:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2018/02/01/cs3-workshop-2018-global-scale-and-the-future-of-federated-cloud-sharing/</guid>
+      
+      <image>https://schiessle.eu/img/globalscale.jpg</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>cs3</category>
+      
+      <category>ocm</category>
+      
+      <category>cloud</category>
+      
+      <category>federation</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;At this years &lt;a href=&#34;http://cs3.cyfronet.pl/&#34;&gt;CS3 Workshop in Krakow&lt;/a&gt; I presented the current state of Nextcloud&amp;rsquo;s Global Scale architecture. Probably the most interesting part of the talk was the current development in the area of Federated Cloud Sharing, a central component of Global Scale. Originally, Federated Cloud Sharing was developed &lt;a href=&#34;https://www.schiessle.org/articles/2016/07/04/history-and-future-of-cloud-federation/&#34;&gt;by Frank Karlitschek and me in 2014&lt;/a&gt; at ownCloud. These day it enables cloud solutions from ownCloud, Pydio and Nextcloud to exchange files.&lt;/p&gt;
+&lt;p&gt;As part of Global Scale we will add federated group sharing in the coming months. Further we want to enable apps to provide additional &amp;ldquo;federated share providers&amp;rdquo; in order to implement federated calendar sharing, federated contact sharing and more.&lt;/p&gt;
+&lt;p&gt;The next iteration of Federated Cloud Sharing will be based on the &lt;a href=&#34;https://github.com/GEANT/OCM-API&#34;&gt;Open Cloud Mesh (OCM) specification&lt;/a&gt;. The &lt;a href=&#34;https://wiki.geant.org/display/OCM/Open&amp;#43;Cloud&amp;#43;Mesh&#34;&gt;Open Cloud Mesh initiative&lt;/a&gt; by GÉANT aims to turn our original idea of Federated Cloud Sharing into a vendor neutral standard. Something I explicitly support. In the process of implementing OCM we will propose some minor changes and additions to the existing specification to meet all our requirements. Directly after my talk I received a lot of positive feedback from different members of the Open Cloud Mesh initiative. I was especially happy to hear that PowerFolder already started to implement OCM as well and that our friends at Seafile also want to join us. I&amp;rsquo;m looking forward to work together with the OCM-Community in the following weeks and months in order to make our changes part of the official specification.&lt;/p&gt;
+&lt;p&gt;I will write a more detailed article once we have a first prototype of our implementation. For now I want to share my presentation &lt;a href=&#34;https://schiessle.eu/data/slides/CS3-2018.pdf&#34;&gt;slides with you&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Nextcloud Conference 2017: Free Software licenses in a Nutshell</title>
+      <link>https://schiessle.eu/en/articles/2017/09/25/nextcloud-conference-2017-free-software-licenses-in-a-nutshell/</link>
+      <pubDate>Mon, 25 Sep 2017 15:44:52 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2017/09/25/nextcloud-conference-2017-free-software-licenses-in-a-nutshell/</guid>
+      
+      <image>https://schiessle.eu/img/articles/free-software-licenses.png</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>licenses</category>
+      
+      <category>agplv3</category>
+      
+      <category>nextcloud</category>
+      
+      
+      
+      <description>&lt;p&gt;At this years Nextcloud conference I gave a lightening talk about Free Software licenses. Free Software developers often like to ignore the legal aspects of their project, still I think it is important to know at least some basics. The license you chose and other legal decisions you make are a important cornerstone to define the basic rules of the community around your code. Making good choices can enable a level playing field for a large, diverse and growing community.&lt;/p&gt;
+&lt;p&gt;Explaining this huge topic in just five minutes was a tough challenge. The goal was to explain why we are doing things the way we are doing it. For example why we introduced the &lt;a href=&#34;https://github.com/nextcloud/server/blob/master/contribute/developer-certificate-of-origin&#34;&gt;Developer Certificate of Origin&lt;/a&gt;, a tool to create legal certainty, used by many large Free Software initiatives such as Linux, Docker or Eclipse these days. Further the goal was to transfer some knowledge about license compatibility and give some useful pointers for app developers how to decide whether a third party license is compatible or not. If the five minute lightening talk was to fast (and yes, I talked quite fast to match the time limit) or if you couldn&amp;rsquo;t attend, here are the &lt;a href=&#34;https://schiessle.eu/data/slides/free-software-licenses-2017.pdf&#34;&gt;slides&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>The most sincere form of flattery</title>
+      <link>https://schiessle.eu/en/articles/2017/02/14/the-most-sincere-form-of-flattery/</link>
+      <pubDate>Tue, 14 Feb 2017 10:51:31 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2017/02/14/the-most-sincere-form-of-flattery/</guid>
+      
+      <image>https://schiessle.eu/img/articles/looking-for-freedom.jpg</image>
+      
+      
+      
+      <category>agpl</category>
+      
+      <category>licenses</category>
+      
+      <category>nextcloud</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;a href=&#34;https://nextcloud.com&#34;&gt;Nextcloud&lt;/a&gt; now exists for almost exactly 8 months. During this time we put a lot of efforts in polishing existing features and developing new functionality which is crucial to the success of our users and customers.&lt;/p&gt;
+&lt;p&gt;As promised, everything we do is &lt;a href=&#34;https://fsfe.org/about/basics/freesoftware.en.html&#34;&gt;Free Software&lt;/a&gt; (also called Open Source), licensed under the terms of the &lt;a href=&#34;https://www.gnu.org/licenses/agpl-3.0&#34;&gt;GNU APGLv3&lt;/a&gt;. This gives our users and customers the most possible flexibility and independence. The ability to use, study, share and improve the software also allows to integrate our software in other cloud solutions as long as you respect the license and we are happy to see that people make use of this rights actively.&lt;/p&gt;
+&lt;h2 id=&#34;code-appearing-in-other-app-stores&#34;&gt;Code appearing in other app stores&lt;/h2&gt;
+&lt;p&gt;We are proud to see that the quality of our software is not only acknowledged by our own users but also by users of other cloud solutions. Recently more and more of our applications show up at the ownCloud App Store. For example the community driven &lt;a href=&#34;https://apps.owncloud.com/content/show.php/News?content=174796&#34;&gt;News app&lt;/a&gt; or the &lt;a href=&#34;https://apps.owncloud.com/content/show.php/Server&amp;#43;info?content=174795&#34;&gt;Server Info app&lt;/a&gt;, developed by the Nextcloud GmbH. Additionally we have heard that our &lt;a href=&#34;https://github.com/nextcloud/user_saml&#34;&gt;SAML authentication application&lt;/a&gt; is widely considered far better quality than other, even proprietary alternatives, and used by customers of our competitors in especially the educational market. All this is completely fine as long as the combination of both, our application and the rest of the server, is licensed under the terms of the GNU AGPLv3.&lt;/p&gt;
+&lt;h2 id=&#34;not-suitable-for-mixing-with-enterprise-versions&#34;&gt;Not suitable for mixing with enterprise versions&lt;/h2&gt;
+&lt;p&gt;While we can’t actively work on keeping our applications compatible with other cloud solutions, we welcome every 3rd party efforts on it. The only draw-back, most of the other cloud solutions out there make a distinction between home users and enterprises on a license level. While home users get the software under a Free Software license, compatible with the license of our applications, Enterprise customers don’t get the same freedom and independence and are therefore not compatible with the license we have chosen. This means that all the users who uses propriety cloud solutions (often hidden by the term “Enterprise version”) are not able to legally use our applications. We feel sorry for them, but of course a solution exists – get support from the people who wrote your software rather than a different company. In general, we would recommend buying support for real Free Software and not just Open Source marketing.&lt;/p&gt;
+&lt;p&gt;Of course we don’t want to sue people for copyright violation. But Frank choose the AGPL license 7 years ago on purpose and we want to make sure that the users of our software understand the license and it’s implications. In a nutshell, the GNU AGPLv3 gives you the right to do with the software whatever your want and most important all the entrepreneurial freedom and independence your business needs, as long as the combined work is again licensed under the GNU AGPLv3. By combining GNU AGPLv3 applications with a proprietary server, you violate this rule and thus the terms of the license. I hope that other cloud solutions are aware of this problem, created by their open-core business model, and take some extra steps to protect their customers from violating the license of other companies and individual contributors. For example by performing a license check before a application gets enabled.&lt;/p&gt;
+&lt;h2 id=&#34;open-core-is-a-bad-model-for-software-development&#34;&gt;Open Core is a bad model for software development&lt;/h2&gt;
+&lt;p&gt;This is one of many problems arising from the usage of open core business models. It puts users on risk if they combine the proprietary part with Free Software, more about it can be read &lt;a href=&#34;https://nextcloud.com/blog/8-ways-businesses-benefit-from-purchasing-open-source/&#34;&gt;here&lt;/a&gt;. That’s why we recommend all enterprise and home users to avoid a situation where proprietary and free licensed software is combined. This is a legal minefield. We at Nextcloud decided to take a clear stance on it. Everything is Free Software and there is only one version of the software for both home users and enterprises. Thus allows every home user, customer or partner to use all applications available as long as they respect the license.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Cloud Federation – Getting Social</title>
+      <link>https://schiessle.eu/en/articles/2016/12/13/cloud-federation-getting-social/</link>
+      <pubDate>Tue, 13 Dec 2016 10:45:48 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/12/13/cloud-federation-getting-social/</guid>
+      
+      <image>https://schiessle.eu/img/articles/nextcloud-user-profile.png</image>
+      
+      
+      
+      <category>federation</category>
+      
+      <category>nextcloud</category>
+      
+      <category>social</category>
+      
+      
+      
+      <description>&lt;p&gt;With &lt;a href=&#34;https://nextcloud.com/blog/nextloud-11-sets-new-standard-for-security-and-scalability/&#34;&gt;Nextcloud 11&lt;/a&gt; we continue to work on one of our hot topics: Cloud Federation. This time we focus on the social aspects. We want to make it as easy as possible for people to share their contact information. This enabled users to find each other and to start sharing. Therefore we extended the user profile in the personal settings. As the screenshot at the top shows, users can now add a wide range of information to their personal settings and define the visibility for each of them by clicking on the small icon next to it.&lt;/p&gt;
+&lt;h2 id=&#34;privacy-first&#34;&gt;Privacy first&lt;/h2&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-user-profile-visibility.png&#34; alt=&#34;Change visibility of personal settings&#34; style=&#34;float: right&#34; /&gt;
+&lt;p&gt;We take your privacy serious. That’s why we provide fine grained options to define the visibility of each personal setting. By default all new settings will be private and all settings which already exists before will have the same visibility as on Nextcloud 10 and earlier. This means that the users full name and avatar will only be visible to users on the same Nextcloud server, e.g. through the share dialog. If enabled by the administrator, this values, together with the users email address, will be synced with trusted servers to allow users from trusted servers to share with each other seamlessly.&lt;/p&gt;
+&lt;p&gt;As shown at the screenshot at the right we provide three levels of visibility: “Private”, “Contacts” and “Public”. Private settings will be only visible to you, even users on the same server will not have access to it. The only exceptions are the avatar and the full name because this are central data used at Nextcloud for activities, internal shares, etc. Settings which are set to “Contacts” will be shared with users on the same server and trusted servers, defined by the administrator of the Nextcloud server. Public data will be synced to a global and public address book.&lt;/p&gt;
+&lt;h2 id=&#34;introducing-the-global-address-book&#34;&gt;Introducing the global address book&lt;/h2&gt;
+&lt;p&gt;The best real world equivalent to the global address book is a telephone directory. For a new phone number people can chose to publish their phone number together with their name and address to a public telephone directory to enable other people to find them. The global address book follows the same pattern. By default nothing gets published to the global address book. Only if the user sets at least one value in their personal settings to “Public”. In this case all the public data will be synced to the global address book together with the users Federated Cloud ID. Users can remove their data at any time again by simply setting their personal data back to “Contacts” or “Private”.&lt;/p&gt;
+&lt;p&gt;In order to use the global address book as a source to find new people, this lookup needs to be enabled explicitly in the “Federated Cloud Sharing” settings by the administrator. For privacy reasons this is disabled by default. If enabled the share dialog of Nextcloud will query the global address book every time a user wants to share a file or folder, and suggest people found in the global address book. In the future there might be a dedicated button to access the global address book, both for performance reasons and to make the feature more discoverable.&lt;/p&gt;
+&lt;h3 id=&#34;future-work&#34;&gt;Future work&lt;/h3&gt;
+&lt;p&gt;The global address book can return many results for a given name. How do we know that we share with the right person? Therefore we want to add the possibility to verify the users email address, website and Twitter handle in Nextcloud 12. As soon as this feature is implemented the global address book will only return users where at least one personal setting is verified and also visualize the verified data so that the user can use this information to pick the right person.&lt;/p&gt;
+&lt;p&gt;Further, I want to extend the meaning of “Contacts” in one of the next versions. The idea is that “Contacts” should not be limited to trusted servers but include the users personal contacts. For example the data set to “Contacts” could be shared with every person to which the user already established at least one federated share successfully, or to all contacts with a Federated Cloud ID in the users personal address book. This way we will move slowly in the direction of some kind of decentralized and federated social network based on the users address book. This will also enable users to easily push their new phone number or other personal data to all their friends and colleagues, things for which most people use centralized and proprietary services like so called “business networks” these days.&lt;/p&gt;
+&lt;p&gt;Another interesting possibility, made possible by the global address book is to move complete user accounts from one server to another. Given that the user published at least some basic information on the global address book, they could use it to announce their move to another server. Other Nextcloud servers could find this information and make sure that existing federated shares continue to work.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Keynote at Open16 - Restore the Internet</title>
+      <link>https://schiessle.eu/en/articles/2016/09/29/keynote-at-open16-restore-the-internet/</link>
+      <pubDate>Thu, 29 Sep 2016 08:02:32 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/09/29/keynote-at-open16-restore-the-internet/</guid>
+      
+      <image>https://schiessle.eu/img/nextcloud.png</image>
+      
+      
+      
+      <category>nextcloud</category>
+      
+      <category>federation</category>
+      
+      
+      
+      <description>&lt;p&gt;This year I was invented to the Open16 in Mechelen (Belgium) to give a keynote.
+It was a really nice event with many interesting presentation and talks.&lt;/p&gt;
+&lt;p&gt;I was asked by the organizer to started the keynote with the history of Nextcloud.
+Why did we started Nextcloud and what do we want to do different. Then I moved on
+with the main topic: &amp;ldquo;Restore the Internet - free, decentralized, open&amp;rdquo;. Why it is
+important and what we are doing at Nextcloud to make it happen. This are the &lt;a href=&#34;https://schiessle.eu/data/slides/open16.pdf&#34;&gt;slides
+to my talk&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Transfer Public Links to Federated Shares</title>
+      <link>https://schiessle.eu/en/articles/2016/07/21/transfer-public-links-to-federated-shares/</link>
+      <pubDate>Thu, 21 Jul 2016 09:56:48 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/07/21/transfer-public-links-to-federated-shares/</guid>
+      
+      <image>https://schiessle.eu/img/articles/nextcloud-transform-public-link.svg</image>
+      
+      
+      
+      <category>federation</category>
+      
+      <category>nextcloud</category>
+      
+      
+      
+      <description>&lt;p&gt;Creating public links and sending them to your friends is a widely used feature of &lt;a href=&#34;https://nextcloud.com/&#34;&gt;Nextcloud&lt;/a&gt;. If the recipient of a public link also has a Nextcloud or ownCloud account he can use the “Add to your Nextcloud” button to mount the content over WebDAV to his server. On a technical level all mounted public links use the same token, the one of the public link, to reference the shared file. This means that as soon as the owner removes the public link all mounts will disappear as well. Additionally, the permissions for public links are limited compared to normal shares, public links can only be shared read-only or read-write. This was the first generation of federated sharing which we introduced back in 2014.&lt;/p&gt;
+&lt;p&gt;A year later we introduced the possibility to create federated shares directly from the share dialog. This way the owner can control all federated shares individually and use the same permission set as for internal shares. Both from a user perspective and from a technical point of view this lead to two different ways to create and to handle federated shares. With Nextcloud 10 we finally bring them together.&lt;/p&gt;
+&lt;h2 id=&#34;improvements-for-the-owner&#34;&gt;Improvements for the owner&lt;/h2&gt;
+&lt;div class=&#34;article-image&#34; style=&#34;float: right; width: 200px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-convert-public-link-to-federated-share.png&#34;
+alt=&#34;Public Link Converted to a Federated Share&#34; width=200px/&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+    Public link converted to a federated share for bjoern@myNextcloud.net
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;From Nextcloud 10 on every mounted link share will be converted to a federated share, as long as the recipient also runs Nextcloud 10 or newer. This means that the owner of the file will see all the users who mounted his public link. He can remove the share for individual users or adjust the permissions. For each share the whole set of permissions can be used like “edit”, “re-share” and in case of folder additionally “create” and “delete”. If the owner removes the original public link or if it expires all federated shares, created by the public link will still continue to work. For older installations of Nextcloud and for all ownCloud versions the server will fall-back to the old behavior.&lt;/p&gt;
+&lt;h2 id=&#34;improvements-for-the-user-who-mounts-a-public-link&#34;&gt;Improvements for the user who mounts a public link&lt;/h2&gt;
+&lt;div class=&#34;article-image&#34; style=&#34;float: left; width: 310px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-mount-public-link.png&#34;
+alt=&#34;After opening a public link the user can convert a public link to a federated share by adding his Federated Cloud ID or his Nextcloud URL&#34; width=310px/&gt;&lt;/a&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+   After opening a public link the user can convert it to a federated share by
+   adding his Federated Cloud ID or his Nextcloud URL
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Users who receive a public link and want to mount it to their own Nextcloud have two options. They can use this feature as before and enter the URL to their Nextcloud to the “Add to your Nextcloud” field. In this case they will be re-directed to their Nextcloud, have to login and confirm the mount request. The owners Nextcloud will then send the user a federated share which he has to accept. It can happen that the user needs to refresh his browser window to see the notification.&lt;/p&gt;
+&lt;p&gt;Additionally there is a new and faster way to add a public link to your Nextcloud. Instead of entering the URL to the “Add to your Nextcloud” field you can directly enter your federated cloud ID. This way the owners Nextcloud will send the federated share directly to you and redirect you to your server. You will see a notification about the new incoming share and can accept it. Now the user also benefit from the new possibilities of the owner. The owner can give him more fine grained permissions and from the users point of view even more important, he will not lose his mount if the public link gets removed or expires.&lt;/p&gt;
+&lt;p&gt;Nextcloud 10 introduces another improvement in the federation area: If you re-share a federated share to a third server, a direct connection between the first and the third server will be created now so that the owner of the files can see and control the share. This also improves performance and the potential error rate significantly, avoiding having to go through multiple servers in between.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>History and Future of Cloud Federation</title>
+      <link>https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/</link>
+      <pubDate>Mon, 04 Jul 2016 11:22:33 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/</guid>
+      
+      <image>https://schiessle.eu/img/articles/nextcloud-federated-cloud-sharing.jpg</image>
+      
+      
+      
+      <category>federation</category>
+      
+      <category>nextcloud</category>
+      
+      <category>owncloud</category>
+      
+      
+      
+      <description>&lt;p&gt;I’m now working for about two years on something called Federated Cloud Sharing. It started on June, 23er 2014 with the release of ownCloud 7.0. Back then it was simply called “Server to Server sharing”. During all this years I never wrote about the broader ideas behind this technology, why we do it, what we achieved and where we are going.&lt;/p&gt;
+&lt;h2 id=&#34;motivation&#34;&gt;Motivation&lt;/h2&gt;
+&lt;p&gt;The Internet started as a decentralized network, meant to be resilient to disruptions, both due to accidents or malicious activity. This was one of the key factors which made the Internet successful. From the &lt;a href=&#34;https://en.wikipedia.org/wiki/World_Wide_Web&#34;&gt;World Wide Web&lt;/a&gt;, over &lt;a href=&#34;https://en.wikipedia.org/wiki/Internet_Relay_Chat&#34;&gt;IRC&lt;/a&gt;, &lt;a href=&#34;https://en.wikipedia.org/wiki/Usenet_newsgroup&#34;&gt;news groups&lt;/a&gt;, &lt;a href=&#34;https://en.wikipedia.org/wiki/Email&#34;&gt;e-mail&lt;/a&gt; to &lt;a href=&#34;https://en.wikipedia.org/wiki/XMPP&#34;&gt;XMPP&lt;/a&gt;. Everything was designed as decentralized networks, which is why if you are on the Google servers you can email people at Yahoo. Everybody can set up his own web server, e-mail or chat server and communicate with everyone else. Individuals up to large organisations could easily join the network, participate and build business without barriers. People could experiment with new innovative ideas and nobody had the power to stop them or to slow them down. This was only possible because all underlying technology and protocols were build on both &lt;a href=&#34;https://fsfe.org/activities/os/os&#34;&gt;Open Standards&lt;/a&gt; and &lt;a href=&#34;https://fsfe.org/freesoftware/basics/summary&#34;&gt;Free Software&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This changed dramatically over the last ten years. Open and inclusive networks were replaced by large centralized services operated by large companies. In order to present yourself or your business in the public it was no longer enough to have your own website, you had to have a page on one or two key platforms. For communication it was no longer enough to have a e-mail address, or be on one of the many IRC or XMPP servers. Instead people expected that you have a account on one of the major communication platforms. This created huge centralized networks, with many problems for privacy, security and self-determination. To talk to everybody, you have to have an account on Facebook, at Google, Skype, Whatsapp, Signal and so on. The centralization also made it quite easy to censor people or manipulate their view by determining the content presented to them. The algorithms behind the Facebook news feed or the “what you missed” in Twitter are very clever — or so we assume, as we don’t know how they work or determine what is important.&lt;/p&gt;
+&lt;p&gt;The last few years many initiatives started to solve this problem in various ways, for example by developing &lt;a href=&#34;https://en.wikipedia.org/wiki/Distributed_social_network&#34;&gt;distributed social networks&lt;/a&gt;. I work in the area of liberating people who share and sync all sort of data. We saw the rise of successfully projects such as &lt;a href=&#34;https://owncloud.org&#34;&gt;ownCloud&lt;/a&gt;, &lt;a href=&#34;https://pyd.io&#34;&gt;Pydio&lt;/a&gt; and now of course &lt;a href=&#34;https://nextcloud.com&#34;&gt;Nextcloud&lt;/a&gt;. They all have in common that they built Free Software platforms based to a large extend on Open Standards to allow people to host, edit and share their data without giving up control and privacy. This was a huge step in creating more competition and restoring decentralized structures. But it also had one big drawback. It created many small islands. You could only collaborate with people on the same server, but not with others who run their own server. This leads us to the concept of federated cloud sharing.&lt;/p&gt;
+&lt;h2 id=&#34;server-to-server-sharing&#34;&gt;Server to Server Sharing&lt;/h2&gt;
+&lt;p&gt;The first version of this ideas was implemented in ownCloud 7.0 as “Server to Server Sharing”. ownCloud already knew the concept of sharing anonymous links with people outside of the server. And, as ownCloud offered both a WebDAV interface and could mount external WebDAV shares, it was possible to manually hook a ownCloud into another ownCloud server. Therefore the first obvious step was to add a “Add to your ownCloud” button to this link shares, allowing people to connect such public links with their cloud by mounting it as a external WebDAV resource.&lt;/p&gt;
+&lt;img class=&#34;article-image center&#34; src=&#34;https://schiessle.eu/img/articles/owncloud-mount-public-link-example.png&#34; /&gt;
+&lt;h2 id=&#34;federated-cloud-sharing&#34;&gt;Federated Cloud Sharing&lt;/h2&gt;
+&lt;p&gt;Server to server sharing already helped a lot to establish some bridges between many small islands created by the ability to self-host your cloud solution. But it was still not the kind of integration people where used to from the large centralized services and it only worked for ownCloud, not across various open source file sync and share solutions.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-personal-settings-personal-cloud-id.png&#34; alt=&#34;federated-cloud-id&#34; width=&#34;713&#34; /&gt;
+&lt;p&gt;The next iteration of this concept introduced what we called a “federated cloud ID”, which looks similar to a e-mail address and, like email, refers to a user on a specific server. This ID could then be used in the normal share dialog to share files with people on a different server!&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-share-dialog-federated-sharing.jpg&#34; class=&#34;article-image center&#34; /&gt;
+&lt;p&gt;The way servers communicate with each other in order to share a file with a user on a different server was &lt;a href=&#34;http://karlitschek.de/2015/08/announcing-the-draft-federated-cloud-sharing-api/&#34;&gt;publicly documented&lt;/a&gt; with the goal to create a standardized protocol. To further the protocol and to invite others to implement it we started the Open Cloud Mesh project together with GÉANT, an European research collaboration initiative. Today the protocol is already implemented by ownCloud, Pydio and &lt;a href=&#34;https://nextcloud.com/nextcloud-joins-open-cloud-mesh/&#34;&gt;now Nextcloud&lt;/a&gt;. This enables people to seamlessly share and collaborate, no matter if everyone is on the same server or if people run their own cloud server based on one of the three supporting servers.&lt;/p&gt;
+&lt;h2 id=&#34;trusted-servers&#34;&gt;Trusted Servers&lt;/h2&gt;
+&lt;p&gt;In order to make it easier to find people on other servers we introduced the concept of “trusted servers” as one of our last steps. This allows administrator to define other servers they trust. If two servers trust each other they will sync their user lists. This way the share dialogue can auto-complete not only local users but also users on other trusted servers. The administrator can decide to define the lists of trusted servers manually or allow the server to auto add every other server to which at least one federated share was successfully created. This way it is possible to let your cloud server learn about more and more other servers over time, connect with them and increase the network of trusted servers.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-trusted-servers.png&#34; class=&#34;article-image center&#34; /&gt;
+&lt;h2 id=&#34;open-challenges-where-we8217re-taking-federated-cloud-sharing&#34;&gt;Open Challenges: where we’re taking Federated Cloud Sharing&lt;/h2&gt;
+&lt;p&gt;Of course there are still many areas to improve. For example the way you can discover users on different server to share with them, for which we’re working on a global, shared address book solution. Another point is that at the moment this is limited to sharing files. A logical next step would be to extend this to many other areas like address books, calendars and to real-time text, voice and video communication and we are, of course, planning for that. I will write about this in greater detail in on of my next blogs but if you’re interested in getting involved, you are invited to &lt;a href=&#34;https://github.com/nextcloud&#34;&gt;check out what we’re up to on GitHub&lt;/a&gt; and of course, you can contact me any time.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Freedom for whom?</title>
+      <link>https://schiessle.eu/en/articles/2016/06/15/freedom-for-whom/</link>
+      <pubDate>Wed, 15 Jun 2016 20:34:22 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/06/15/freedom-for-whom/</guid>
+      
+      <image>https://schiessle.eu/img/articles/we-want-freedom.jpg</image>
+      
+      
+      
+      <category>business</category>
+      
+      <category>cla</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>nextcloud</category>
+      
+      
+      
+      <description>&lt;p&gt;This discussion is really old. Since the first days of the Free Software movement people like to debate to whom the freedom in Free Software is directed? The users? The code? The developers? Often this goes along with a discussion about &lt;a href=&#34;https://www.gnu.org/copyleft/&#34;&gt;copyleft&lt;/a&gt; vs non-protecting Free Software licenses like the BSD- and the MIT-License. I don’t want to repeat this discussion but look at the question from a complete different angle. I want to look at it from the position of a software company and its business model.&lt;/p&gt;
+&lt;p&gt;If you talk to Free Software companies you realize, that very few have a business model completely based on Free Software. Most companies add proprietary extensions on top and use this as the main incentive for customers to buy their software. In 2008 Andrew Lampitt coined the term &lt;a href=&#34;https://en.wikipedia.org/wiki/Open_core&#34;&gt;open core&lt;/a&gt; to describe this kind of business models. There are many ways to argue in favor of open core. One argument I hear quite often is that the proprietary parts are only useful for large enterprises, so nothing is taken away from the community. This way the community gets reduced to the typical home user, which is a interesting way of looking at it. Why should we make such a distinction? And why does home users deserve software freedom more then large organizations?&lt;/p&gt;
+&lt;p&gt;I understand that freedom in the context of software is a concept which can sound scary to some companies at the beginning. After all, that was the main reason why Open Source was invented, a &lt;a href=&#34;https://web.archive.org/web/20021217003716/http://www.opensource.org/advocacy/faq.html&#34;&gt;marketing campaign for Free Software&lt;/a&gt; to make business people feel more comfortable. Interestingly this changes quickly if you go into more details about what software freedom really means. More entrepreneurial freedom, control over the tools they use, software freedom as a precondition for privacy and security, independence, freedom to chose the supplier with the best offering and in case of software development the freedom to build on existing, well established technology instead of building everything from scratch. These are freedoms well understood and appreciated by entrepreneurs and they demand it in many other areas of their daily business. This lead me to the conclusion that software freedom is not only something for home users but it also important for large organizations.&lt;/p&gt;
+&lt;p&gt;Open core often comes with a important side-effects. Most companies pick a strong copyleft license like the GNU GPL or the GNU AGPL, and then demand that every contributor signs a Contributor License Agreement (CLA). This CLA puts the company in a strong position. They are the only one who can distribute the software under a proprietary license and add proprietary extensions. This effectively removes one of the biggest strengths of copyleft licenses. If you set CLAs aside, copyleft licenses are a great tool to create an ecosystem of equal participants. Equality is really important to make individuals and organizations feel confident that joining the initiative is worthwhile in the long term. Everybody having the same rights and the same duties is the only way to develop a strong ecosystem with many participants. Therefore it is no wonder that projects using CLAs often get slowed down and have a less diverse community.&lt;/p&gt;
+&lt;p&gt;RedHat was one of the first company which understood that all this, CLA’s and proprietary extensions, do more harm than good. It slows down the development. It keeps your community smaller as necessary and it adds the burden to develop all the proprietary extensions by your own instead of leveraging the power of a large community which can consists of employees, hobbyists, partners and customers. This goes so far that &lt;a href=&#34;http://readwrite.com/2013/08/13/red-hat-ceo-centos-open-source/&#34;&gt;RedHat even embrace competitors like CentOS&lt;/a&gt;, which basically gives RedHat Enterprise Linux away for free to people who don’t need the support. For a truly open organization this is not a problem but a great opportunity to spread the software and to become more popular. That’s a key factor to make sure, that RedHat is the de facto standard if it comes to enterprise GNU/Linux distributions.&lt;/p&gt;
+&lt;p&gt;If a initiative is driven by a strong company it can be useful to move some parts out to a neutral entity. RedHat did this by founding the &lt;a href=&#34;https://getfedora.org/&#34;&gt;Fedora project&lt;/a&gt;. Another way to do this is by creating a foundation which makes sure that everyone has the same rights. Such a foundation should hold all rights necessary to make sure the project can continue no matter what happens to individual participants, including companies. For the governance of such a foundation it is important that it is not controlled by a single entity.&lt;/p&gt;
+&lt;p&gt;This is exactly what makes me feel so excited about what we are doing at Nextcloud. We are building a complete free cloud solutions, not only for home users but for everyone. This solution will be much more than just file sync and share, from a company point of view stuff like calendar, contacts and video conferencing will become a first class citizen. All this will be Free Software, developed together with a great community. Home users, customers and partners are invited to be part of it, not just as a consumer but as part of a large and diverse community. Everybody should be empowered to change things to the better. In order to make all this independent from a single company we will set up a foundation. As described above the foundation will make sure that we have a intact and growing ecosystem with no single point of failure. This guarantees that Nextcloud can survive us and any other participant if needed.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,54 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OpenStandards on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/openstandards/</link>
+    <description>Recent content in OpenStandards on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Mon, 02 Feb 2009 22:18:10 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/openstandards/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>PDFreaders.org launched</title>
+      <link>https://schiessle.eu/en/articles/2009/02/02/pdfreadersorg-launched/</link>
+      <pubDate>Mon, 02 Feb 2009 22:18:10 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2009/02/02/pdfreadersorg-launched/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2009/pdfreaders.jpg</image>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>OpenStandards</category>
+      
+      
+      
+      <description>&lt;p&gt;Today the Free Software Foundation Europe (FSFE) &lt;a href=&#34;http://www.fsfeurope.org/news/2009/news-20090202-01.en.html&#34;&gt;announced&lt;/a&gt; their latest initiative: &lt;a href=&#34;http://www.pdfreaders.org&#34;&gt;PDFreaders.org&lt;/a&gt;. The initiative started in the Fellowship and is coordinated by the Fellows Hannes Hauswedell and Jan-Hendrik Peters. The Fellowship increases FSFE’s financial independence, FSFE’s political weight, FSFE’s workforce and is the source of many great projects, activites and campaigns. Read more about the &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellowship&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Many websites with PDF documents have a link to a proprietary PDF reader from one specific company. This initiative tries to change this and offers buttons to link to pdfreaders.org which leads people to a list of &lt;a href=&#34;http://www.fsfeurope.org/documents/freesoftware.en.html&#34;&gt;free as in freedom&lt;/a&gt; and vendor neutral PDF readers.&lt;/p&gt;
+&lt;p&gt;FSFE president Georg Greve explains: “Interoperability, competition and choice are primary benefits of &lt;a href=&#34;http://www.fsfeurope.org/projects/os/&#34;&gt;Open Standards&lt;/a&gt; that translate into vendor-independence and better value for money for customers. Although many versions of PDF offer all these benefits for formatted text and documents, files in PDF formats typically come with information that users need to use a specific product. pdfreaders.org provides an alternative to highlight the strengths of PDF as an Open Standard.”&lt;/p&gt;
+&lt;p&gt;Jan-Hendrik Peters, one of the coordinators of this initiative says: “Free Software gives us control over the software we use, and Open Standards give us control over our data and allow implementations by many different groups. We wanted to show that with the Portable Document Format people can have both.”&lt;/p&gt;
+&lt;p&gt;Support Free Software and Open Standards! Put one of the &lt;a href=&#34;http://www.pdfreaders.org/graphics.html&#34;&gt;PDFreaders.org-Buttons&lt;/a&gt; next to PDF files on your websites!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

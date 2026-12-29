@@ -1,0 +1,263 @@
+section#comments {
+	margin-top: 5em;
+	background: var(--gray-100);
+	/* make background span full viewport width */
+	width: 100vw;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+	padding-bottom: 25px;
+}
+
+#comments-inner {
+	width: 90%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 10px 20px;
+}
+
+small,
+section#comments .comment time,
+section#comments .comment footer,
+aside p {
+	font-size: smaller;
+	opacity: 0.9;
+}
+
+#comments .button,
+button {
+	font-size: 18px;
+}
+
+/*
+ #comments .button, button {
+	 padding: 0.7em;
+	 border-radius: 4px;
+	 border-width: 0;
+	 color: var(--dark-font-color);
+	 background-color: var(--accent-color-secondary);
+}
+ .button:hover, button:hover {
+	 opacity: 0.8;
+}
+	 */
+.avatar {
+	background-position: center;
+	background-size: cover;
+	border-radius: 50%;
+	box-shadow: 0 0 2px var(--neutral);
+	margin: 0;
+	overflow: hidden;
+}
+
+#mastodon-comments-list {
+	margin: 0;
+}
+
+section#comments #comments-wrapper {
+	padding: 0 var(--card-padding);
+}
+
+section#comments .comment {
+	display: grid;
+	column-gap: 1rem;
+	grid-template-areas: "avatar name" "avatar time" "avatar post" "...... interactions";
+	grid-template-columns: min-content;
+	justify-items: start;
+	margin: 0em auto 0em -1em;
+	padding: 2.5em 0.5em;
+}
+
+section#comments .comment.comment-reply {
+	margin: 0em auto 0em 1em;
+}
+
+section#comments .comment .avatar-link {
+	grid-area: avatar;
+	height: 4rem;
+	position: relative;
+	width: 4rem;
+}
+
+section#comments .comment .avatar-link .avatar {
+	height: 100%;
+	width: 100%;
+}
+
+/*
+section#comments .comment .avatar-link.op::after {
+	background-color: var(--accent-color);
+	border-radius: 50%;
+	bottom: -0.25rem;
+	color: var(--accent-color-text);
+	content: "✓";
+	display: block;
+	font-size: 1.25rem;
+	font-weight: bold;
+	height: 1.5rem;
+	line-height: 1.5rem;
+	position: absolute;
+	right: -0.25rem;
+	text-align: center;
+	width: 1.5rem;
+}
+*/
+
+section#comments .comment .author {
+	align-items: center;
+	display: flex;
+	font-weight: bold;
+	gap: 0.5em;
+	grid-area: name;
+}
+
+section#comments .comment .author .instance {
+	background-color: var(--accent-color-secondary);
+	border-radius: 9999px;
+	color: var(--dark-font-color);
+	font-size: smaller;
+	font-weight: normal;
+	padding: 0.25em 0.75em;
+}
+
+section#comments .comment .author .instance:hover {
+	opacity: 0.8;
+	text-decoration: none;
+}
+
+section#comments .comment .author .instance.op {
+	background-color: var(--accent-color);
+	color: var(--accent-color-text);
+}
+
+section#comments .comment .author .instance.op::before {
+	content: "✓";
+	font-weight: bold;
+	margin-inline-end: 0.25em;
+	margin-inline-start: -0.25em;
+}
+
+section#comments .comment time {
+	grid-area: time;
+	line-height: 1.5rem;
+}
+
+section#comments .comment main {
+	grid-area: post;
+}
+
+section#comments .comment main p:first-child {
+	margin-top: 0.25em;
+}
+
+section#comments .comment main p:last-child {
+	margin-bottom: 0;
+}
+
+section#comments .comment footer {
+	grid-area: interactions;
+}
+
+section#comments .comment .emoji {
+	display: inline;
+	height: 1.25em;
+	vertical-align: middle;
+	width: 1.25em;
+}
+
+section#comments .comment .invisible {
+	display: none;
+}
+
+section#comments .comment .ellipsis::after {
+	content: "…";
+}
+
+.social-stats {
+	text-align: right;
+}
+
+#faves-wrapper,
+.comment-faves,
+#boosts-wrapper {
+	display: inline-flex;
+	align-items: center;
+	gap: .5rem;
+	padding: .5rem .9rem;
+	border-radius: 999px;
+	background: #f6f7f8;
+	border: 1px solid #e5e7eb;
+}
+
+#faves-wrapper i,
+.comment-faves i,
+#boosts-wrapper i {
+	margin-right: 0.3rem;
+}
+
+#faves-wrapper i,
+.comment-faves i {
+	color: #f5b301;
+}
+
+#boosts-wrapper i {
+	color: #2c8f5a;
+}
+
+
+/* Media Queries */
+@media (max-width: 768px) {
+
+	section#comments .comment {
+		display: grid;
+
+		grid-template-areas:
+			"avatar name"
+			"avatar time"
+			"post   post"
+			"interactions interactions";
+
+		grid-template-columns: 4rem 1fr;
+
+		column-gap: 1rem;
+
+		justify-items: start;
+	}
+
+	section#comments .comment main {
+		margin-top: 0.75rem;
+	}
+
+	section#comments .comment .author {
+		flex-wrap: wrap;
+	}
+}
+
+@media (max-width: 576px) {
+	section#comments .comment {
+		display: grid;
+
+		grid-template-areas:
+			"avatar name"
+			"time time"
+			"post   post"
+			"interactions interactions";
+
+		grid-template-columns: 4rem 1fr;
+
+		column-gap: 1rem;
+
+		justify-items: start;
+	}
+
+	section#comments .comment .author .instance {
+		padding-top: 0em;
+	}
+
+	section#comments .comment .author {
+		row-gap: 0em;
+	}
+
+	section#comments .comment time {
+		padding-top: 0.75em;
+	}
+}

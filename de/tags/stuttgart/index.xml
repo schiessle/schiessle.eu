@@ -1,0 +1,211 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Stuttgart on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/tags/stuttgart/</link>
+    <description>Recent content in Stuttgart on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Sun, 31 Jan 2010 12:47:01 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/tags/stuttgart/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Fellowship Treffen Stuttgart – Freie Software in der Bildung</title>
+      <link>https://schiessle.eu/de/articles/2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/</link>
+      <pubDate>Sun, 31 Jan 2010 12:47:01 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/</guid>
+      
+      
+      
+      <category>education</category>
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;In den letzten Monaten gab es leider keine Treffen der &lt;a href=&#34;http://wiki.fsfe.org/groups/Stuttgart&#34;&gt;Fellowship-Gruppe Stuttgart&lt;/a&gt;. Das wollen wir im Jahr 2010 wieder ändern! Daher möchte wir euch am Donnerstag, den 11. Februar zum Fellowship-Treffen in Stuttgart einladen. Wir werden uns in &lt;a href=&#34;http://www.sophies-brauhaus.de&#34;&gt;Sophies Brauhaus&lt;/a&gt; ab 20 Uhr treffen.&lt;/p&gt;
+&lt;p&gt;An diesem Tag wird auch Thomas Jensch, Koordinator des &lt;a href=&#34;http://fsfe.org/projects/education&#34;&gt;Edu-Teams&lt;/a&gt; der &lt;a href=&#34;http://fsfe.org&#34;&gt;FSFE&lt;/a&gt;, anwesend sein. Thomas wird über den aktuellen Stand des Edu-Teams, geplante Aktivitäten und allgemein über &lt;a href=&#34;http://fsfe.org/about/basics/freesoftware&#34;&gt;Freie Software&lt;/a&gt; in der Bildung berichten. Wenn Ihr euch für das Thema interessiert oder schon selber Erfahrung mit Freier Software in der Bildung gesammelt habt, dann ist dieses Treffen genau das richtige für euch. Gerne dürft Ihr auch Freunde und Bekannte mitbringen die sich allgemein für Freie Software oder gezielt für Freie Software in der Bildung interessieren.&lt;/p&gt;
+&lt;p&gt;Wenn darüber hinaus noch etwas Zeit bleibt, dann würde ich die Gelegenheit gerne nutzen um mit euch über den Neustart eines regelmäßigen &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellowship&lt;/a&gt;-Treffen in Stuttgart zu sprechen. Was sind eure Interessen? Was erwartet bzw. erhofft Ihr euch von einem regelmäßigen Fellowship-Treffen in Stuttgart? usw.&lt;/p&gt;
+&lt;p&gt;Thomas und ich freuen uns schon darauf euch am Donnerstag, den 11. Februar in Stuttgart zu treffen.&lt;/p&gt;
+&lt;p&gt;Um einen ausreichend großen Tisch reservieren zu können, würde ich mich über eine kurze Rückmeldung freuen!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Freie Software – Mehr als nur ein Entwicklungsmodell</title>
+      <link>https://schiessle.eu/de/articles/2010/01/30/freie-software-mehr-als-nur-ein-entwicklungsmodell/</link>
+      <pubDate>Sat, 30 Jan 2010 21:41:55 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/30/freie-software-mehr-als-nur-ein-entwicklungsmodell/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;strong&gt;Freie Software – Mehr als nur ein Entwicklungsmodell&lt;/strong&gt;, dass war der Titel meines Vortrags auf der diesjährigen &lt;a href=&#34;http://www.stuttgart-open-fair.de/&#34;&gt;Stuttgart Open Fair&lt;/a&gt; (eine Parallelveranstaltung zum Weltsozialforum) im Rahmen des Workshops “Gemeingüter zwischen traditionellem Wissen und neuartigen Produktionsweisen”.&lt;/p&gt;
+&lt;p&gt;Der Workshop war gut besucht und es ergaben sich während und nach dem Vortrag noch interessante Diskussionen.
+Ich habe zum ersten mal einen anderen Ansatz versucht und meine Folien hauptsächlich mit Bildern gestaltet, welche das aktuelle Thema optisch unterstreichen sollten. Nach ersten Rückmeldungen kam dies Art der Präsentation und der Vortrag im allgemeinen gut an.&lt;/p&gt;
+&lt;p&gt;Da die Folien, durch weniger Text und mehr Bildern, diesmal nicht ganz so aussagekräftig sind, möchte ich an dieser Stelle eine kurze Zusammenfassung des Vortrags geben:&lt;/p&gt;
+&lt;p&gt;Angefangen habe ich mit der Freie-Software-Definition, um dem sehr gemischten Publikum eine kleine Einführung in Freie Software zu geben. Anschließend habe ich versucht zu veranschaulichen, wie sehr unser Leben heute von Software durchdrungen ist. Eine Interessante Zahl die ich in dem Zusammenhang aus einem Vortrag von &lt;a href=&#34;http://fsfe.org/about/greve/greve&#34;&gt;Georg Greve&lt;/a&gt; habe: Der Mensch interagiert im Durschnitt pro Tag 300 mal mit Software. Eine erstaunliche Zahl, wie ich finde.
+Ausgehend von der Erkenntnis, wie sehr unser Leben heute von Software durchdrungen ist und wie viele unserer täglichen Handlungen von Software abhängig sind habe ich gesellschaftlichen Implikationen von Software, wie Chancengleichheit und Demokratie, angeschnitten. Den Bereich Chancengleichheit habe ich auf zwei Arten veranschaulicht. Als erstes Beispiel diente Freie Software in der Bildung, durch dessen Einsatz alle Schüler die gleichen Chancen im Unterricht haben. Das zweite Beispiel bezog sich auf Entwicklungsländer, denen Freie Software die Möglichkeit bietet am Wissen der Industriestaaten zu lernen um eigenes Wissen und eine eigene Industrie aufzubauen. Zum Bereich Demokratie habe ich ausgeführt, wie Freie Software es ermöglicht die Regeln (“Gesetze”) der Informationsgesellschaft zu verstehen und diese als Gesellschaft zu kontrollieren und zu beeinflussen.&lt;/p&gt;
+&lt;p&gt;Abschließend wurden mögliche Entwicklungsmodelle, Geschäftsmodelle auf der Basis von Freier Software beschrieben.&lt;/p&gt;
+&lt;p&gt;Der Vortrag ging gut 30 Minuten und wurde von anregenden Diskussionen begleitet. Abschließend lässt sich sagen, dass es eine interessante Veranstaltung war, der Workshop hat sehr viel Spaß gemacht und das gemischte Publikum wirkte sehr interessiert.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>FSFE mit Theodor-Heuss-Medaille ausgezeichnet</title>
+      <link>https://schiessle.eu/de/articles/2010/01/26/fsfe-mit-theodor-heuss-medaille-ausgezeichnet/</link>
+      <pubDate>Tue, 26 Jan 2010 16:59:07 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/26/fsfe-mit-theodor-heuss-medaille-ausgezeichnet/</guid>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;Die überparteiliche &lt;a href=&#34;http://www.theodor-heuss-stiftung.de&#34;&gt;Theodor Heuss Stiftung&lt;/a&gt; wurde 1964 gegründet und trägt den Namen des ersten Bundespräsidenten der Bundesrepublik Deutschland. Die Stiftung vergibt seit ihrer Gründung alljährlich den Theodor Heuss Preis und die dem Preis ebenbürtigen Theodor Heuss Medaillen, um bürgerschaftliche Initiative und Zivilcourage zu fördern. Die Stiftung will damit “auf etwas hinweisen, was in unserer Demokratie getan und gestaltet werden muss, ohne dass es bereits vollendet ist” (Carl Friedrich v. Weizsäcker, 1965).&lt;/p&gt;
+&lt;p&gt;Dieses Jahr wurde die &lt;a href=&#34;http://www.fsfe.org&#34;&gt;Free Software Foundation Europe (FSFE)&lt;/a&gt; zusammen mit &lt;a href=&#34;http://www.oxfam.de&#34;&gt;Oxfam Deutschland&lt;/a&gt; mit der Theodor-Heuss-Medaille ausgezeichnet. Die Verleihung wird am 8. Mai in Stuttgart stattfinden.&lt;/p&gt;
+&lt;p&gt;Die Theodor Heuss Stiftung schreibt hierzu:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Theodor Heuss Medaillen 2010 gehen an die Free Software Foundation Europe e. V. (Düsseldorf) und an Oxfam Deutschland e.V. (Berlin), die sich durch neue Strategien der kooperativen Wertschöpfung und durch verantwortungsvolles Handeln für eine gerechtere Welt einsetzen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In der &lt;a href=&#34;http://fsfe.org/news/2010/news-20100126-01.de.html&#34;&gt;Pressemitteilung der FSFE&lt;/a&gt; sagt Karsten Gerloff: “Freie Software ist die unverzichtbare Komponente einer freiheitlichen Gesellschaft im digitalen Zeitalter. Sie sichert den gleichberechtigten Zugang aller Menschen zur Informationsgesellschaft” und zeigt sich hoch erfreut über die Auszeichnung. “Die Free Software Foundation Europe wurde im November 2000 von einer kleinen Gruppe von Menschen ins Leben gerufen, die ihrer Zeit voraus waren und unermüdlich und unter großem persönlichen Einsatz für ihren Erfolg gearbeitet haben. Insbesondere zu nennen sind hier der Initiator der FSFE, Georg Greve, der die FSFE unter erheblichem persönlichen Risiko gegründet und bis zum Juni 2009 aufgebaut und geleitet hat, sowie Mitgründer Bernhard Reiter, der das deutsche Team über lange Jahre zu einer der stärksten Gruppen für Freie Software in Europa gemacht hat.”, so der Präsident der FSFE.&lt;/p&gt;
+&lt;p&gt;Ich selbst bin mittlerweile seit 2005 ehrenamtlich für die FSFE aktiv. Angefangen als &lt;a href=&#34;http://wiki.fsfe.org/Fellows/schiessle&#34;&gt;Fellow&lt;/a&gt; und Übersetzer bis hin zur Mitgliedschaft im deutschen Team und seit einem guten Jahr im europäischen Kernteam. An Tagen wie diesen freue ich mich besonders über die Anerkennung, welche die FSFE mittlerweile aus vielen verschiedenen Richtungen erfährt. Dies alles wäre ohne den vielen &lt;a href=&#34;http://fsfe.org/about/team.de.html&#34;&gt;Menschen&lt;/a&gt;, &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellows&lt;/a&gt;, &lt;a href=&#34;http://fsfe.org/contribute/contribute.de.html&#34;&gt;Unterstützer&lt;/a&gt; und &lt;a href=&#34;http://fsfe.org/donate/thankgnus.de.html&#34;&gt;Spender&lt;/a&gt;, welche hinter der FSFE stehen nicht möglich.&lt;/p&gt;
+&lt;p&gt;Auch das Web- und Übersetzer-Team soll an dieser Stelle nicht unerwähnt bleiben, welches in den letzten Tagen hart gearbeitet hat um die Webseiten zu aktualisieren und die Pressemitteilung rechtzeitig zur Bekanntgabe der Auzeichnung in viele Sprachen übersetzt hat.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>“Frühjahrsfestival zum Datenschutz” at Stuttgart</title>
+      <link>https://schiessle.eu/de/articles/2009/03/25/fruhjahrsfestival-zum-datenschutz-at-stuttgart/</link>
+      <pubDate>Wed, 25 Mar 2009 10:19:58 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2009/03/25/fruhjahrsfestival-zum-datenschutz-at-stuttgart/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>cccs</category>
+      
+      <category>fsfe</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>privacy</category>
+      
+      <category>stuttgart</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;Today the &lt;a href=&#34;http://www5.stuttgart.de/stadtbuecherei/MeineDaten/&#34;&gt;“Frühjahrsfestival zum Datenschutz”&lt;/a&gt; (engl. “spring festival of privacy”) starts at the public library of Stuttgart. This will be a 4 day event from 25. to 28. March 2009.&lt;/p&gt;
+&lt;p&gt;Today the event will start at 19:30 with a speech by Padeluun, he is a member of the &lt;a href=&#34;http://www.bigbrotherawards.org/&#34;&gt;Big Brother Award&lt;/a&gt; panel in Germany and a chairman of the &lt;a href=&#34;http://www.foebud.org/&#34;&gt;FoeBuD e.V.&lt;/a&gt;, an association which works for civil rights and privacy. The title of his talk will be “Datenkraken. Die Kommunikationsgesellschaft und ihre Feinde” (engl: The communication-society and their enemies). Don’t miss it!&lt;/p&gt;
+&lt;p&gt;The next days there will be a lot of workshops for pupils, parents and teenagers and other interesting talks.&lt;/p&gt;
+&lt;p&gt;The last day (Saturday, 28. March) will be organised by the &lt;a href=&#34;http://www.cccs.de&#34;&gt;Chaos Computer Club Stuttgart (CCCS)&lt;/a&gt; with a lot of interesting &lt;a href=&#34;http://www.cccs.de/wiki/bin/view/Main/StadtBuecherei200903&#34;&gt;speeches&lt;/a&gt; and practical examples how to improve privacy. At 14:00 I will give a speech about “Freie Software und Datenschutz” (engl: Privacy and Free Software). This are the slides to my talk:&lt;/p&gt;
+&lt;p&gt;Don’t miss the event! I’m sure it will be great!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Vortrag an der Universität Stuttgart</title>
+      <link>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</link>
+      <pubDate>Thu, 31 Jan 2008 22:28:23 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</guid>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      <category>uni</category>
+      
+      
+      
+      <description>&lt;p&gt;Gestern (am 30. Januar 2008) habe ich an der Universität Stuttgart im Rahmen der &lt;a href=&#34;http://fachschaft.informatik.uni-stuttgart.de/studium/infmisc/index.php&#34;&gt;inf.misc&lt;/a&gt; Reihe einen Vortrag über Freie Software gehalten. Inf.misc ist ein Veranstaltung der Fachschaft Informatik und Softwaretechnik, die von Studenten für Studenten gehalten wird. Dabei geht es um Themen, die von offiziellen Veranstaltungen der Fakultät nicht gelehrt werden.&lt;/p&gt;
+&lt;p&gt;Thema des Vortrags war die Bedeutung von Software in der Informationsgesellschaft. Neben Freier Software im allgemeinen habe ich einen Überblick über die verschiedenen Lizenzmodelle in der Freien Software Welt gegeben und die 3. Version der GNU General Public License (GPL) sowie die &lt;a href=&#34;http://www.fsfeurope.org&#34;&gt;FSFE&lt;/a&gt; vorgestellt.&lt;/p&gt;
+&lt;p&gt;Die Folien des Vortrags können &lt;a href=&#34;http://www.schiessle.org/data/freie_software.pdf&#34;&gt;hier&lt;/a&gt; heruntergeladen werden.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

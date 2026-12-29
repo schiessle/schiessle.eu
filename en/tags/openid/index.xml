@@ -1,0 +1,229 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Openid on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/openid/</link>
+    <description>Recent content in Openid on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 04 Jul 2023 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/openid/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Nextcloud and OpenID-Connect</title>
+      <link>https://schiessle.eu/en/articles/2023/07/04/nextcloud-and-openid-connect/</link>
+      <pubDate>Tue, 04 Jul 2023 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2023/07/04/nextcloud-and-openid-connect/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2023/nextcloud-oidc.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>openid</category>
+      
+      
+      
+      <description>&lt;p&gt;This is a updated version of a &lt;a href=&#34;https://schiessle.eu/articles/2020/07/26/nextcloud-and-openid-connect/&#34;&gt; old blog post from 2020&lt;/a&gt;. The guide here was tested with Nextcloud Hub 5 and Keycloak 21.1.2.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Please keep in mind&lt;/strong&gt;, the main goal of this article is to get Keycloak up  and running quickly to test the Nextcloud OIDC connector. It is not a detailed guide how to setup Keycloak for production! It is quite likely that I missed some important security setting which you would like to enable for a live system.&lt;/p&gt;
+&lt;h2 id=&#34;get-a-openid-connect-provider&#34;&gt;Get a OpenID Connect provider&lt;/h2&gt;
+&lt;p&gt;First step was to get an OpenID-Connect provider, sure I could have chosen one of the public services. But why not have a small nice provider running directly on my machine? &lt;a href=&#34;https://www.keycloak.org&#34;&gt;Keycloak&lt;/a&gt; makes this really simple. By following their &lt;a href=&#34;https://www.keycloak.org/guides#getting-started&#34;&gt;Getting Started Guide&lt;/a&gt; I could setup a OpenID-Connect provider in just a few minutes and run it directly on my local demo machine. I will show you how I configured Keycloak as an OpenID-Connect provider for Nextcloud.&lt;/p&gt;
+&lt;p&gt;After installing Keycloak we go to &lt;code&gt;http://localhost:8080/admin&lt;/code&gt; which is the default URL in &amp;ldquo;standalone&amp;rdquo; mode and login as admin. The first thing we do is to configure a new Realm in the &amp;ldquo;Realm Settings&amp;rdquo;. We only set a Realm name, no &amp;ldquo;resource file&amp;rdquo; needed:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/realm-settings.png&#34;
+       alt=&#34;Realm configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Realm configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Next we move on to the &amp;ldquo;Clients&amp;rdquo; tab, and created a new client. In the dialog we first set a random &amp;ldquo;Client ID&amp;rdquo;, I have chosen &amp;ldquo;nextcloud&amp;rdquo; in this example.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client.png&#34;
+       alt=&#34;Client configuration - ClientID&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - ClientID&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;On the second page we enable &amp;ldquo;Client authentication&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client-1.png&#34;
+       alt=&#34;Client configuration - authentication&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - authentication&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;and on the last page we set the &amp;ldquo;Root URL&amp;rdquo; to the Nextcloud, in this case &amp;ldquo;&lt;a href=&#34;http://nextcloud.local&#34;&gt;http://nextcloud.local&lt;/a&gt;&amp;rdquo;.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/add-client-2.png&#34;
+       alt=&#34;Client configuration - root url&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client configuration - root url&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;All other settings are already set correctly, this is now the final client setting looks like:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/client.png&#34;
+       alt=&#34;Final client setting&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Final client setting&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Finally we create a user who should be able to login to Nextcloud later.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/user.png&#34;
+       alt=&#34;Create user&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Create user&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;While technically the &amp;ldquo;Username&amp;rdquo; is enough I directly set email address, first- and second name. Nextcloud will reuse this information later to pre-fill the users profile nicely. Don&amp;rsquo;t forget to go to the &amp;ldquo;Credentials&amp;rdquo; tab and set a password for your new user.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s it, now we just need to get the client secret fot the final Nextcloud configuration. We can find this in the credential tab of the &amp;ldquo;nextcloud&amp;rdquo; client settings:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/client-secret.png&#34;
+       alt=&#34;Client secret for the Nextcloud configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Client secret for the Nextcloud configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;h2 id=&#34;nextcloud-setup&#34;&gt;Nextcloud setup&lt;/h2&gt;
+&lt;p&gt;Before we continue, make sure to have the following two lines in your config.php:&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&amp;#39;allow_local_remote_servers&amp;#39; =&amp;gt; true,
+&amp;#39;debug&amp;#39; =&amp;gt; true,
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Otherwise Nextcloud will refuse to connect to Keycloak on localhost through a unsecure connection (http).&lt;/p&gt;
+&lt;p&gt;Now we can move on and configure Nextcloud. If you go to the Nextcloud apps management and search for &amp;ldquo;openid&amp;rdquo; you will not only find the official app but also the community apps. Make sure to chose the app called &amp;ldquo;OpenID Connect user backend&amp;rdquo;. Just to avoid misunderstandings at this point, the Nextcloud community does an awesome job! I&amp;rsquo;m sure the community apps work great too, they may have even more features compared to the official app. But the goal of this article was to try out the officially supported OpenID-Connect app.&lt;/p&gt;
+&lt;p&gt;After installing the app we go to the admin settings where we will find a new menu entry called &amp;ldquo;OpenID Connect&amp;rdquo; on the left sidebar and register a new provider:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud-oidc.png&#34;
+       alt=&#34;Nextcloud configuration&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Nextcloud configuration&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;The app supports multiple OpenID Connect providers in parallel, so the first thing we do is to chose a &amp;ldquo;Identifier&amp;rdquo; which will be shown on the login page to let the user chose the right provider. For the other fields we enter the &amp;ldquo;Client ID&amp;rdquo;, &amp;ldquo;Client secret&amp;rdquo; and &amp;ldquo;Discovery endpoint&amp;rdquo; from Keycloak. The discovery endpoint looks like the following: &lt;code&gt;http://&amp;lt;your-keycloak-base-url&amp;gt;/realms/&amp;lt;REALM-NAME&amp;gt;/.well-known/openid-configuration&lt;/code&gt;. As you can see there are many more configuration parameters, for example a custom attribute mapping. But for the base installation we are complete.&lt;/p&gt;
+&lt;p&gt;Now let&amp;rsquo;s try to login with OpenID Connect:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud-login.png&#34;
+       alt=&#34;First try&#34;
+       &gt;
+  
+    &lt;figcaption&gt;First try&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;As you can see, we have now an additional button called &amp;ldquo;Login with Keycloak&amp;rdquo;. Once clicked we get redirected to Keycloak:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/keycloak-login.png&#34;
+       alt=&#34;Authenticate against Keycloak&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Authenticate against Keycloak&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;After we successfully logged-in to Keycloak we get directly redirected back to Nextcloud and are logged-in. A look into our personal settings shows us that all our account detail like the full name and the email address where added correctly to our Nextcloud account:&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc-2023/nextcloud.png&#34;
+       alt=&#34;Successful logged-in&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Successful logged-in&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Nextcloud and OpenID-Connect</title>
+      <link>https://schiessle.eu/en/articles/2020/07/26/nextcloud-and-openid-connect/</link>
+      <pubDate>Sun, 26 Jul 2020 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2020/07/26/nextcloud-and-openid-connect/</guid>
+      
+      <image>https://schiessle.eu/img/nextcloud.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>openid</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;strong&gt;NOTE:&lt;/strong&gt; There is a updated version of the article which works with the latest Nextcloud and Keycloak. &lt;a href=&#34;https://schiessle.eu/articles/2023/07/04/nextcloud-and-openid-connect/&#34;&gt;Please continue here!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you looked at the &lt;a href=&#34;https://apps.nextcloud.com&#34;&gt;Nextcloud app store&lt;/a&gt; you could already find OpenID-Connect connectors before but since Nextcloud 19 it is an officially supported user back-end. So it was time for me to have a closer look at it and to try it out.&lt;/p&gt;
+&lt;h2 id=&#34;get-a-openid-connect-provider&#34;&gt;Get a OpenID Connect provider&lt;/h2&gt;
+&lt;p&gt;First step was to get an OpenID-Connect provider, sure I could have chosen one of the public services. But why not have a small nice provider running directly on my machine? &lt;a href=&#34;https://www.keycloak.org&#34;&gt;Keycloak&lt;/a&gt; makes this really simple. By following their &lt;a href=&#34;https://www.keycloak.org/guides#getting-started&#34;&gt;Getting Started Guide&lt;/a&gt; I could setup a OpenID-Connect provider in just a few minutes and run it directly on my local demo machine. I will show you how I configured Keycloak as an OpenID-Connect provider for Nextcloud but &lt;strong&gt;please keep in mind&lt;/strong&gt;, this is the first time I configured Keycloak and my main goal was to get it running quickly to test the Nextcloud connector. It is quite likely that I missed some important security setting which you would like to enable for a productive system.&lt;/p&gt;
+&lt;p&gt;After installing Keycloak we go to &lt;code&gt;http://localhost:8080/admin&lt;/code&gt; which is the default URL in &amp;ldquo;standalone&amp;rdquo; mode and login as admin. The first thing we do is to configure a new Realm in the &amp;ldquo;Realm Settings&amp;rdquo;. Only &amp;ldquo;Name&amp;rdquo; and &amp;ldquo;Display name&amp;rdquo; need to be set, the rest can be kept as it is:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/realm-settings.png&#34; /&gt;
+&lt;p&gt;Next we move on to the &amp;ldquo;Clients&amp;rdquo; tab, and created a new client:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/add-client.png&#34; /&gt;
+&lt;p&gt;Set a random &amp;ldquo;Client ID&amp;rdquo;, I chose &amp;ldquo;nextcloud&amp;rdquo; in this example, and the root URL of your Nextcloud which is &lt;code&gt;http://localhost/stable&lt;/code&gt; in this case. After that we get redirected to the client configuration page. Most settings are already set correctly. We only need to adjusted two more settings.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/client.png&#34; /&gt;
+&lt;p&gt;First we set the &amp;ldquo;Access Type&amp;rdquo; to &amp;ldquo;confidential&amp;rdquo;, this is needed in order to get a client secret which we need for the Nextcloud setup later on. While the &amp;ldquo;Valid Redirection URIs&amp;rdquo; work as it is with the wildcard, I used the one proposed by the Nextcloud OIDC app &lt;code&gt;http://localhost/stable/index.php/apps/user_oidc/code&lt;/code&gt;. This is the Nextcloud end-point to which Keycloak will redirect the user back after a successful login.&lt;/p&gt;
+&lt;p&gt;Finally we create a user who should be able to login to Nextcloud later.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/user.png&#34; /&gt;
+&lt;p&gt;While technically the &amp;ldquo;Username&amp;rdquo; is enough I directly set E-Mail address, first- and second name. Nextcloud will reuse this information later to pre-fill the users profile nicely. Don&amp;rsquo;t forget to go to the &amp;ldquo;Credentials&amp;rdquo; tab and set a password for your new user.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s it, now we just need to grab a few information to complete the Nextcloud configuration later on.&lt;/p&gt;
+&lt;p&gt;First we go back to the &amp;ldquo;Realm Settings&amp;rdquo; of the &amp;ldquo;OIDCDemo&amp;rdquo;, under &amp;ldquo;OpenID Endpoint Configuration&amp;rdquo; we get a JSON document with all the parameter of our OpenID-Connect end-point. For Nextcloud we only need the &amp;ldquo;authorization_endpoint&amp;rdquo; which we find in the second line of the JSON file.&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/authorization_endpoint.png&#34; /&gt;
+&lt;p&gt;The second value is the client secret. We can find this in the credential tab of the &amp;ldquo;nextcloud&amp;rdquo; client settings:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/client-secret.png&#34; /&gt;
+&lt;h2 id=&#34;nextcloud-setup&#34;&gt;Nextcloud setup&lt;/h2&gt;
+&lt;p&gt;Before we continue, make sure to have this line in your config.php &lt;code&gt;&#39;allow_local_remote_servers&#39; =&amp;gt; true,&lt;/code&gt;, otherwise Nextcloud will refuse to connect to Keycloak on localhost.&lt;/p&gt;
+&lt;p&gt;Now we can move on and configure Nextcloud. As mentioned before, the official OpenID-Connect app was released together with Nextcloud 19, so you need Nextcloud 19 or later. If you go to the Nextcloud apps management and search for &amp;ldquo;openid&amp;rdquo; you will not only find the official app but also the community apps. Make sure to chose the app called &amp;ldquo;OpenID Connect user backend&amp;rdquo;. Just to avoid misunderstandings at this point, the Nextcloud community does an awesome job! I&amp;rsquo;m sure the community apps work great too, they may even have more features compared to the new official app. But the goal of this article was to try out the officially supported OpenID-Connect app.&lt;/p&gt;
+&lt;p&gt;After installing the app we go to the admin settings where we will find a new menu entry called &amp;ldquo;OpenID Connect&amp;rdquo; on the left sidebar. The setup is quite simple but contains everything needed:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud-oidc.png&#34; /&gt;
+&lt;p&gt;The app supports multiple OpenID Connect providers in parallel, so the first thing we do is to chose a &amp;ldquo;Identifier&amp;rdquo; which will be shown on the login page to let the user chose the right provider. For the other fields we enter the &amp;ldquo;Client ID&amp;rdquo;, &amp;ldquo;Client secret&amp;rdquo; and &amp;ldquo;Discovery endpoint&amp;rdquo; from Keycloak. After accepting the setting by clicking on &amp;ldquo;Register&amp;rdquo; we are done. Now let&amp;rsquo;s try to login with OpenID Connect:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud-login.png&#34; /&gt;
+&lt;p&gt;As you can see, we have now an additional button called &amp;ldquo;Login with Keycloak&amp;rdquo;. Once clicked we get re-directed to Keycloak:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/keycloak-login.png&#34; /&gt;
+&lt;p&gt;After we successfully logged-in to Keycloak we get directly re-directed back to Nextcloud and are logged-in. A look into our personal settings shows us that all our account detail like the full name and the email address where added correctly to our Nextcloud account:&lt;/p&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/nextcloud-oidc/nextcloud.png&#34; /&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

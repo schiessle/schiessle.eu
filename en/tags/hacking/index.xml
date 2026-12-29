@@ -1,0 +1,206 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Hacking on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/hacking/</link>
+    <description>Recent content in Hacking on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Fri, 12 Feb 2016 19:30:55 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/hacking/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>The next Generation of Code Hosting Platforms</title>
+      <link>https://schiessle.eu/en/articles/2016/02/12/the-next-generation-of-code-hosting-platforms/</link>
+      <pubDate>Fri, 12 Feb 2016 19:30:55 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/02/12/the-next-generation-of-code-hosting-platforms/</guid>
+      
+      <image>https://schiessle.eu/img/articles/coding.jpg</image>
+      
+      
+      
+      <category>code</category>
+      
+      <category>federation</category>
+      
+      <category>git</category>
+      
+      <category>github</category>
+      
+      <category>hacking</category>
+      
+      <category>selfhosting</category>
+      
+      
+      
+      <description>&lt;p&gt;The last few weeks there has been a lot of rumors about GitHub. GitHub is a code hosting platform which tries to make it as easy as possible to develop software and collaborate with people. The main achievement from GitHub is probably to moved the social part of software development to a complete new level. As more and more Free Software initiatives started using GitHub it became really easy to contribute a bug fix or a new feature to the 3rd party library or application you use. With a few clicks you can create a fork, add your changes and send them back to the original project as a pull request. You don’t need to create a new account, don’t need to learn the tools used by the project, etc. Everybody is on the same platform and you can contribute immediately. In many cases this improves the collaboration between projects a lot. Also the ability to mention the developer of other projects easily in your pull request or issue improved the social interactions between developers and makes collaboration across different projects the default.&lt;/p&gt;
+&lt;p&gt;That’s the good parts of GitHub, but there are also bad parts. GitHub is completely proprietary which makes it impossible to fix or improve stuff by yourself or run it by your own. Benjamin Mako Hill already argued 2010 why this is a problem and why &lt;a href=&#34;https://mako.cc/writing/hill-free_tools.html&#34;&gt;Free Software needs free tools&lt;/a&gt;. More and more people seems to realize that this can create serious problems and a large group of active and influential GitHub users sent a &lt;a href=&#34;https://github.com/dear-github/dear-github&#34;&gt;letter to GitHub&lt;/a&gt; which ends with:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“Hopefully none of these are a surprise to you as we’ve told you them before. We’ve waited years now for progress on any of them. If GitHub were open source itself, we would be implementing these things ourselves as a community — we’re very good at that!”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I can’t stress this argument enough. The Free Software community is a community of people who are used to do stuff and don’t just consume it. If we use a third party library and find a bug or need a feature we don’t just complain, instead we look at the code, try to fix it and provide a patch to upstream. We could do the same for the tools we use. But we need to be able to do it. It has to be Free Software.&lt;/p&gt;
+&lt;p&gt;Now a lot of rumors and discussion evolved around the news that &lt;a href=&#34;http://www.businessinsider.de/github-the-full-inside-story-2016-2?r=US&amp;amp;IR=T&#34;&gt;GitHub is undergoing a full-blown overhaul as execs and employees depart&lt;/a&gt;. Some people even predict that this will be the end of GitHub.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wait for it. Three months from now, GitHub introduces &amp;ldquo;features&amp;rdquo; no-one wants or needs. 12 months from now, the exodus.&lt;/p&gt;
+&lt;p&gt;— Pieter Hintjens (@hintjens) &lt;a href=&#34;https://twitter.com/hintjens/status/696269446386683904&#34;&gt;February 7, 2016&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It seems that many people underestimated the lock-in effect of the new hosting platforms such as GitHub for a long time. Now they start to realize that it might be easy to export the git repository but what about the issue tracker, the wiki, CI integration, all the social interaction and collaboration between the projects, all the useful scripts written for the GitHub-API? You can’t clone all this stuff easily and move on.&lt;/p&gt;
+&lt;p&gt;I don’t want to go deeper into the discussion about what’s going on at GitHub and what will happen next. There are plenty of &lt;a href=&#34;http://hintjens.com/blog:111&#34;&gt;articles&lt;/a&gt; and discussions about it, you can read some of them if you follow the links in this blog. &lt;/p&gt;&lt;/p&gt;
+&lt;p&gt;At the moment the ESLint initiative discusses the option to &lt;a href=&#34;https://github.com/eslint/eslint/issues/5205&#34;&gt;move away from GitHub&lt;/a&gt; and by reading the comments you can get a idea about the lock-in effect I’m talking about. With the growing dissatisfaction and with people realizing that they are sitting in a “golden cage” I have the feeling that we might have a opportunity to think about the next generation of code hosting platforms and how they should look like.&lt;/p&gt;
+&lt;p&gt;Some of you may remember &lt;a href=&#34;https://en.wikipedia.org/wiki/Git_%28software%29#History&#34;&gt;how Git come into existence&lt;/a&gt;, the tool which is used as the underlying technology of GitHub. Ironically, Git was born because of quite similar reasons for which the next generation source code hosting platforms might arise. Before Git, the Linux-Kernel developer community used BitKeeper. BitKeeper is a proprietary source control management system. The developer decided to use it because from a technical point of view BitKeeper was so much better than what we had until then, mainly SVN and CVS. The developer enjoyed the tool and didn’t thought about the problems such a dependency could create. At some point the copyright holder of BitKeeper had withdrawn gratis use of the product after claiming that Andrew Tridgell had reverse-engineered the BitKeeper protocols. The Linux-Kernel community had to move on and Linus Torvalds wrote Git.&lt;/p&gt;
+&lt;p&gt;Back to the next generation of source code hosting and collaboration platforms. It is easy to find Free Software to run your own git repository, a issue tracker and a wiki. But in 2016 I think that this is no longer enough. As described before, the crucial part is to connect software initiatives and developer to make the interaction between them as easy as possible. That’s why traditional code hosting platforms like for example &lt;a href=&#34;https://savannah.gnu.org/&#34;&gt;Savannah&lt;/a&gt; are no longer a real option for many projects. I think the next generation code hosting platform needs to work in a decentralized way. Every project should be able to either host its own platform or chose a provider freely without loosing the connection to other software initiatives and developers. This development, from proprietary and centralized solutions to centralized Free Software solutions to federated Free Software solutions is something we already saw in the area of &lt;a href=&#34;https://www.w3.org/Social/&#34;&gt;social networks&lt;/a&gt; and &lt;a href=&#34;http://karlitschek.de/2015/08/announcing-the-draft-federated-cloud-sharing-api/&#34;&gt;cloud services&lt;/a&gt;. Maybe it is worth looking at what they already achieved and how they did it.&lt;/p&gt;
+&lt;p&gt;To make the same transition happen for code hosting platforms we need implementations based on Free Software, Open Standards and protocols which enabled this kind of federation. The good news is that we already have most of them. Git by itself is already a distributed revision control system and doesn’t need a central server for collaboration. What’s missing is a nice web interfaces to glue all this parts together: a issue tracker, a wiki, good integration in Free Software CI tools, good APIs and of course Git. This will enable us to fork projects across servers, send pull requests, interact with the other developers and comment on issues no matter if they are on the same server or not. Chances are high that we will already find a suitable protocol by looking at the large amount of &lt;a href=&#34;https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking&#34;&gt;federated social networks&lt;/a&gt;. By choosing a exiting protocol of a established federated social network we could even provide a tight integration in traditional social networks which could provide additional benefits beyond what we already have. The hard part will be to pull all this together. Will it happen? I don’t know. But I hope that after we have seen the raise and fall of SourceForge, Google Code and maybe at some point GitHub we will move on to create something more sustainable instead of building the next data silo and wait until it fails again.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>The ownCloud Public Link Creator</title>
+      <link>https://schiessle.eu/en/articles/2013/12/30/the-owncloud-public-link-creator/</link>
+      <pubDate>Mon, 30 Dec 2013 09:28:03 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2013/12/30/the-owncloud-public-link-creator/</guid>
+      
+      
+      
+      <category>bash</category>
+      
+      <category>hacking</category>
+      
+      <category>owncloud</category>
+      
+      <category>thunar</category>
+      
+      
+      
+      <description>&lt;div class=&#34;article-image&#34; style=&#34;float: right; width: 300px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/owncloud-public-link-creator-context-menu.png&#34; width=300px/&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+    ownCloud Share Link Creator &amp;#8211; Context Menu
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Holiday season is the perfect time to work on some stuff on your personal ToDo list. ownCloud 6 introduced a public REST-style &lt;a href=&#34;http://doc.owncloud.org/server/5.0/developer_manual/core/ocs-share-api.html&#34;&gt;Share-API&lt;/a&gt; which allows you to call various share operations from external applications. Since I started working on the Share-API I thought about having a simple shell script on my file manager to automatically upload a file and generate a public link for it… &lt;a href=&#34;https://github.com/schiesbn/shareLinkCreator&#34;&gt;Here it is!&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;I wrote a script which can be integrated in the Thunar file manager as a “custom action”. It is possible that the program also works with other file managers which provide similar possibilities, e.g Nautilus. But until now I tested and used it with Thunar only. If you try the script with a different file manager I would be happy to hear about your experience.&lt;/p&gt;
+&lt;div class=&#34;article-image&#34; style=&#34;float: left; width: 300px&#34;&gt;
+&lt;img src=&#34;https://schiessle.eu/img/articles/owncloud-public-link-creator-upload.png&#34; width=300px/&gt;
+&lt;p class=&#34;image-description&#34;&gt;
+    ownCloud Share Link Creator &amp;#8211; File Upload
+  &lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;If you configure the “custom action” in Thunar, make sure to pass the paths of all selected files to the program using the “%F” parameter. The program expects the absolute path to the files. In the “Appearance and Conditions” tab you can activate all file types and directories. Once the custom action is configured you can execute the program from the right-click context menu. The program works for all file types and also for directories. Once the script gets executed it will first upload the files/directories to your ownCloud and afterwards it will generate a public link to access them. The link will be copied directly to your clipboard, additionally a dialog will inform you about the URL. If you uploaded a single file or directory than the file/directory will be created directly below your default target folder as defined in the shell script. If you selected multiple files, than the program will group them together in a directory named with the current timestamp.&lt;/p&gt;
+&lt;p&gt;This program does already almost everything I want. As already said, it can upload multiple files and even directories. One think I want to add in the future is the possibility to detect a ownCloud sync folder on the desktop. If the user selects a file in the sync folder than the script should skip the upload and create the share link directly.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edit:&lt;/strong&gt; In the meantime I got feedback that the script also works nicely with Dolphin, Nautilus and Nemo&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Jabber Mail Notification</title>
+      <link>https://schiessle.eu/en/articles/2009/02/20/jabber-mail-notification/</link>
+      <pubDate>Fri, 20 Feb 2009 16:55:29 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2009/02/20/jabber-mail-notification/</guid>
+      
+      
+      
+      <category>hacking</category>
+      
+      <category>xmpp</category>
+      
+      
+      
+      <description>&lt;p&gt;I always struggled to find the right mail notification applet for my desktop. Furthermore I always stumble over the question: Why do I have to ask the mail server in a defined time interval “Do I have a new e-mail?”. Wouldn’t it be better if the mail server notifies me if a new e-mail arrives?&lt;/p&gt;
+&lt;p&gt;This is probably somehow a new form of the good old question “mailing list vs bulletin board” or in general: Do i have to fetch the information or does the information come to me? Personally i always preferred to get the information and not to hunt around for them.&lt;/p&gt;
+&lt;p&gt;Thinking about this question i realized that notification through &lt;a href=&#34;http://www.jabber.org&#34;&gt;Jabber&lt;/a&gt; would be perfect and the open &lt;a href=&#34;http://xmpp.org&#34;&gt;XMPP&lt;/a&gt; protocol virtually invites one to do such things.&lt;/p&gt;
+&lt;p&gt;The idea was born. Now the first step was to find a easy to use XMPP implementation for a scripting language like Python, Ruby or PHP. At the end I found a quite nice and easy to use &lt;a href=&#34;http://code.google.com/p/xmpphp/&#34;&gt;PHP library&lt;/a&gt;. While searching such a library I also found this &lt;a href=&#34;http://garv.in/serendipity/archives/947-Jabber-E-Mail-Notify.html&#34;&gt;guidance (German only)&lt;/a&gt;, borrowed some code from it and my solution was born:&lt;/p&gt;
+&lt;pre lang=&#34;PHP&#34; line=&#34;1&#34;&gt;&lt;?php
+// The script gets the input either as an argument, from a REQUEST-variable or from stdin
+// If you use it within procmail you will get the input through stdin 
+if ($argv[1]) {
+    $msg = $argv[1];
+} elseif ($_REQUEST[&#39;msg&#39;]) {
+    $msg = urldecode($_REQUEST[&#39;msg&#39;]);
+} else {
+    // open stdin. Only read the first 4096 character, this should be enough to match
+    // the FROM- and  SUBJECT-header
+    $stdin = fopen(&#39;php://stdin&#39;, &#39;r&#39;);
+    $msg   = fread($stdin, 4096);
+
+    if (empty($msg)) {
+        $msg = &#34;empty&#34;;
+    } else {
+        // Get FROM und SUBJECT
+        preg_match(&#39;@From:(.*)@i&#39;, $msg, $from);
+	preg_match(&#39;@Subject:(.*)@i&#39;, $msg, $subject);
+        $msg = &#34;\n&#34; . $from[0] . &#34;\n&#34; . $subject[0] . &#34;\n&#34;;
+    }
+}
+
+// now init xmpp and get the notification out
+include &#39;XMPPHP/XMPP.php&#39;;
+
+$conn = new XMPPHP_XMPP(&#39;schiessle.org&#39;, 5222, &#39;user&#39;, &#39;password&#39;, &#39;xmpphp&#39;, &#39;schiessle.org&#39;, $printlog=false, $loglevel=XMPPHP_Log::LEVEL_INFO);
+
+try {
+    $conn-&gt;connect();
+    $conn-&gt;processUntil(&#39;session_start&#39;);
+    $conn-&gt;presence();
+    $conn-&gt;message(&#39;me@jabber.server.org&#39;, $msg);
+    $conn-&gt;disconnect();
+} catch(XMPPHP_Exception $e) {
+    die($e-&gt;getMessage());
+}
+?&gt;
+&lt;/pre&gt;
+&lt;p&gt;Now I just had to tell procmail to pipe the mails through the PHP script. If you want to get notified about all mails you can simply put this line at the top of your procmail rules (Or maybe at least behind the spam filter rules 😉 ):&lt;/p&gt;
+&lt;pre lang=&#34;bash&#34; line=&#34;1&#34;&gt;:0c
+|php /home/schiessle/bin/mailnotification.php
+&lt;/pre&gt;
+&lt;p&gt;I want to get notified only about some specific mails so I extended my procmail rules in this way:&lt;/p&gt;
+&lt;pre lang=&#34;bash&#34; line=&#34;1&#34;&gt;:0
+* ^(To:|Cc:).*foo@bar-mailinglist.org
+{
+ 	:0c
+        |php /home/schiessle/bin/mailnotification.php
+
+        :0
+        .bar-list/
+}
+&lt;/pre&gt;
+&lt;p&gt;That’s it! All in all it was quite easy to get e-mail notification through Jabber. Now I don’t have to search for the right applet, configure it etc.. All I have to do is to start my Jabber client and I will get notified about new mails whatever desktop or computer i’m using.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

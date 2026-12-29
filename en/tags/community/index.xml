@@ -1,0 +1,174 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Community on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/community/</link>
+    <description>Recent content in Community on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Tue, 02 Jun 2026 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/community/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>Building Digital Sovereignty: Ten Years of Nextcloud</title>
+      <link>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</link>
+      <pubDate>Tue, 02 Jun 2026 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2026/06/02/building-digital-sovereignty-ten-years-of-nextcloud/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2026/10-years-nextcloud/Conference-2025-group-pic.jpg</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>DigitalSovereignty</category>
+      
+      <category>community</category>
+      
+      
+      
+      <description>&lt;p&gt;On June 2nd, 2016, Nextcloud was born. While the celebrations in our Berlin office are already in &lt;a href=&#34;https://mastodon.xyz/@nextcloud/116680419669943290&#34;&gt;full swing&lt;/a&gt;, this is my personal retrospective.&lt;/p&gt;
+&lt;p&gt;Shortly before that, I wrote a somewhat cryptic blog post about leaving ownCloud and that something new was coming, without revealing what it would be: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/05/26/road-ahead/&#34;&gt;&amp;ldquo;The Road Ahead&amp;rdquo;&lt;/a&gt;. A few weeks later, I could finally share more details and introduce Nextcloud, including one of our core principles that still defines us today: building a successful company without any proprietary components, developing 100% Free Software: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/06/15/freedom-for-whom/&#34;&gt;&amp;ldquo;Freedom for whom?&amp;rdquo;&lt;/a&gt;. Looking back, I’m especially proud that we stayed true to this promise and proved that this model works.&lt;/p&gt;
+&lt;p&gt;Back then, we were just twelve people with a shared belief: users and organizations should be in control of their data — and that you can build a successful company by developing Free Software only. No hype, no venture capital — just a small, highly motivated team determined to build something better. I was lucky enough to be one of the co-founders, and at the time, I was deep in the code as a Software Engineer, helping shape what Nextcloud would become.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/2026/10-years-nextcloud/2016.jpg&#34;
+       alt=&#34;One of the first Nextcloud meetups in 2016&#34;
+       &gt;
+  
+    &lt;figcaption&gt;One of the first Nextcloud meetups in 2016&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;In those early days, we weren’t just building features, we were defining principles. I worked on some of the core building blocks that still shape Nextcloud today: &lt;a href=&#34;https://schiessle.eu/en/articles/2016/07/04/history-and-future-of-cloud-federation/&#34;&gt;federated sharing&lt;/a&gt;, which later evolved into the &lt;a href=&#34;https://cs3org.github.io/OCM-API/&#34;&gt;OCM standard&lt;/a&gt; adopted by many other organizations, and the &lt;a href=&#34;https://nextcloud.com/blog/nextcloud-global-scale-how-it-works/&#34;&gt;global-scale architecture&lt;/a&gt; enabling deployments for millions of users. Beyond that, I contributed to many of the core file capabilities, including server-side and end-to-end encryption, a complete rewrite of the sharing system, versioning, and many more. It was intense, fast-paced, and incredibly collaborative. Decisions happened quickly, and everyone had a voice.&lt;/p&gt;
+&lt;p&gt;It really did feel like a family. You knew everyone. Not just their role, but their thinking, their quirks, their strengths. Every meeting felt personal.&lt;/p&gt;
+&lt;p&gt;As Nextcloud grew, so did the scope of what we were building and my own role evolved with it. What started primarily as a file sync and share solution has grown into a full content collaboration platform, with powerful capabilities like Nextcloud Talk, workflows, and fully privacy-respecting, on-premise AI, of course always opt-in, along with many other integrated services that go far beyond files. Our latest addition will be released in just a few days: our very own, deeply integrated &lt;a href=&#34;https://nextcloud.com/blog/euro-office-general-availability-set-for-june-9/&#34;&gt;office solution&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;All of this, and much more, would not be possible without a fast-growing ecosystem of contributors, ranging from traditional Open Source community contributors to a large network of partners building their own solutions on top of Nextcloud.&lt;/p&gt;
+&lt;p&gt;In 2019, I made the shift from Engineering into Sales Engineering. Instead of writing the code myself, I started working directly with customers to bring Nextcloud into their environments, helping them integrate it into complex workflows and, more importantly, helping them take back control over their data and digital infrastructure.&lt;/p&gt;
+&lt;p&gt;That transition gave me a completely new perspective. I could see how the things we built translated into real-world impact. One of the standout moments during that time was the &lt;a href=&#34;https://nextcloud.com/blog/magentacloud-t-systems-building-a-2m-user-nextcloud/&#34;&gt;MagentaCLOUD project&lt;/a&gt; with T-Systems, where we migrated more than 2 million active users to Nextcloud. What makes this especially remarkable to me is that it is fundamentally the same software, scaling from millions of users in large enterprise environments down to a small instance running in my own basement for my family.&lt;/p&gt;
+&lt;p&gt;In 2020, I took on the role of Team Lead for our PreSales team. What started as a small group quickly grew into a truly international team. Earlier this year, I stepped into the role of Director of Sales Engineering, now leading multiple teams of Sales Engineers distributed across many continents and time zones. It’s a diverse, highly skilled group and a reflection of how global Nextcloud has become. It’s a pleasure to work with all these great people every day.&lt;/p&gt;
+&lt;p&gt;And the company itself? We’ve grown from those original 12 people to nearly 170 today. That growth is visible everywhere, especially in our gatherings. What used to feel like a close-knit family meetup has transformed into large-scale events with hundreds of participants, from community conferences to enterprise days and company-wide meetings.&lt;/p&gt;
+&lt;p&gt;And yet, despite all that growth, something essential hasn’t changed.&lt;/p&gt;
+&lt;p&gt;The company spirit and our mission are still the same: enabling digital sovereignty — giving individuals, companies, and public institutions the tools to control their own data, on their own terms. That idea has only become more relevant over the past ten years.&lt;/p&gt;
+&lt;p&gt;Looking back, it’s incredible to see how far we’ve come, from a small founding team to a global company backed by a growing ecosystem of hobbyists and professionals. And personally, my own journey reflects that same evolution: from building core features as an engineer, to helping customers succeed with Nextcloud, to growing into a leadership role over the past years, first as Team Lead and now as Director of Sales Engineering. Today, my focus is on sharing my experience and enabling a growing team of Sales Engineers to succeed, scale our impact, and bring digital sovereignty to even more organizations around the world. Seeing the team grow and helping others succeed has become just as rewarding as writing the code in those early days.&lt;/p&gt;
+&lt;p&gt;And while the past ten years have been an amazing journey, what excites me even more is what lies ahead. The need for digital sovereignty is only increasing, and Nextcloud is in a unique position to shape how organizations collaborate, communicate, and stay in control of their data in the years to come. I’m proud to be part of this journey and even more excited about what we will build next.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Road Ahead</title>
+      <link>https://schiessle.eu/en/articles/2016/05/26/road-ahead/</link>
+      <pubDate>Thu, 26 May 2016 08:02:32 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2016/05/26/road-ahead/</guid>
+      
+      <image>https://schiessle.eu/img/articles/road-ahead.jpg</image>
+      
+      
+      
+      <category>community</category>
+      
+      <category>future</category>
+      
+      <category>owncloud</category>
+      
+      <category>personal</category>
+      
+      
+      
+      <description>&lt;p&gt;I just realized that at June, 1 it is exactly four years since I joined &lt;a href=&#34;https://owncloud.com/&#34;&gt;ownCloud Inc&lt;/a&gt;. That’s a perfect opportunity to look back and to tell you about some upcoming changes. I will never forget how all this get started. It was FOSDEM 2012 when I met &lt;a href=&#34;http://karlitschek.de&#34;&gt;Frank&lt;/a&gt;, we already knew each other from various Free Software activities. I told him that I was looking for new job opportunities and he told me about ownCloud Inc. The new company around the &lt;a href=&#34;https://owncloud.org/&#34;&gt;ownCloud&lt;/a&gt; initiative which he just started together with the help of others. I was directly sold to the idea of ownCloud and a few months later I was employee number six at ownCloud Inc.&lt;/p&gt;
+&lt;p&gt;This was a huge step for me. Before joining ownCloud I worked as a researcher at the University of Stuttgart, so this was the first time I was working as a full-time software engineer on a real-world project. I also didn’t write any noteworthy PHP code before. But thanks to a awesome community I got really fast into all the new stuff and could speed up my contributions. During the following years I worked on many different aspects of ownCloud, from sharing, over files versions to the deleted files app up to a complete re-design of the server-side encryption. I’m especially happy that I could contribute substantial parts to a feature called &lt;a href=&#34;https://schiessle.eu/en/articles/2016/03/14/federated-sharing-whats-new-in-owncloud-9-0/&#34;&gt;“Federated Cloud Sharing”&lt;/a&gt;, from my point of view one of the most important feature to move ownCloud to the next level. Today it is not only possible to share files across various ownCloud servers but also between other cloud solutions like Pydio.&lt;/p&gt;
+&lt;p&gt;But the technical part is only a small subset of the great experience I had over the last four years. Working with a great community is just amazing. It is important to note that with community I mean everyone, from co-workers and students to people who contributed great stuff to ownCloud in their spare time. We are all ownCloud, there should be no distinction! We not only worked together in a virtual environment but meet regularly in person at Hackathons, various conferences and at the annual ownCloud conference. I met many great people during this time which I can truly call friends today. I think this explains why ownCloud was never just a random job to me and why I spend substantial parts of my spare time going to conferences, giving talks or helping at booths. ownCloud combined all the important parts for me: People, Free Software, Open Standards and Innovation.&lt;/p&gt;
+&lt;p&gt;Today I have to announce that I will move on. May, 25 was my last working day at the ownCloud company. This is a goodbye and thank you to ownCloud Inc. for all the opportunities the company provided to me. But it is in no way a goodbye to all the people and to ownCloud as a project. I’m sure we will stay in contact! That’s one of many great aspects of Free Software. If it is done right a initiative is much more than any company which might be involved. Leaving a company doesn’t mean that you have to leave the people and the project behind.&lt;/p&gt;
+&lt;p&gt;Of course I will continue to work on Free Software and with great communities, especially I have no plans to leave the ownCloud community. Actually I hope that I can even re-adjust my Free Software and community focus in the future… Stay tuned.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Free Software, Open Source, FOSS, FLOSS – Same same but different</title>
+      <link>https://schiessle.eu/en/articles/2012/05/11/free-software-open-source-foss-floss-same-same-but-different/</link>
+      <pubDate>Fri, 11 May 2012 21:24:50 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2012/05/11/free-software-open-source-foss-floss-same-same-but-different/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.webp</image>
+      
+      
+      
+      <category>community</category>
+      
+      <category>floss</category>
+      
+      <category>foss</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>OpenSource</category>
+      
+      <category>terminology</category>
+      
+      <category>fsfe</category>
+      
+      
+      
+      <description>&lt;p&gt;There are two major terms connected to software you can freely use, study, share and improve: Free Software and Open Source. Based on them you can also find different combinations and translations like FOSS, Libre Software, FLOSS and so on. Reading articles about Free Software or listening to people involved in Free Software often raises the question: Why do they use one term or another and how they differ from each other?&lt;/p&gt;
+&lt;h2 id=&#34;historical-background&#34;&gt;Historical background&lt;/h2&gt;
+&lt;p&gt;Historically, Free Software was the first term, created somewhere around 1984 together with the &lt;a href=&#34;https://fsfe.org/about/basics/freesoftware&#34;&gt;Free Software definition&lt;/a&gt;. In 1997 Debian, a project aiming to create a completely free and community based GNU/Linux distribution, defined the &lt;a href=&#34;http://www.debian.org/social_contract#guidelines&#34;&gt;Debian Free Software Guidelines (DFSG)&lt;/a&gt; as a check-list to decide whether a program can be included in the distribution or not. In 1998 the Open Source Initiative was set up as a &lt;a href=&#34;http://web.archive.org/web/20021217003716/http://www.opensource.org/advocacy/faq.html&#34;&gt;marketing campaign&lt;/a&gt; for Free Software and introduced the &lt;a href=&#34;http://opensource.org/docs/osd&#34;&gt;Open Source definition&lt;/a&gt; by copying the DFSG and replacing “Free Software” with “Open Source”. According to a &lt;a href=&#34;http://lists.debian.org/debian-devel/1999/02/msg01641.html&#34;&gt;public statement&lt;/a&gt; by Bruce Perens, one of the founders of the OSI and author of the DFSG and Open Source Definition, the Open Source term was introduced as a synonym for Free Software. Perens eventually decided to return to the roots of the movement and to speak about Free Software again. This historical development shows that both Open Source and Free Software describe the complete set of software licenses granting the right to use, study, share and improve the software.&lt;/p&gt;
+&lt;p&gt;In the course of time people came up with even more terms. Today, terms such as Libre Software, FOSS (Free and Open Source Software) or FLOSS (Free, Libre and Open Source Software) are often used to describe Free Software. In some cases people also use terms like “organic software” or “ethical software”. Often the motivation for these terms is to stay out of the terminology debate and to avoid confusion generated by words like “open” or “free”. At the end those terms create more confusion than they help because they virtually invite people to search for differences between the terms where actually no differences exist, regarding the software they describe.&lt;/p&gt;
+&lt;p&gt;In short, these different terms share the same historical root and describe the same set of software, although the choice of one term over the others highlight different aspects of Free Software.&lt;/p&gt;
+&lt;h2 id=&#34;usage-of-the-terms-by-different-people-and-organisations-within-the-movement&#34;&gt;Usage of the terms by different people and organisations within the movement&lt;/h2&gt;
+&lt;p&gt;Today the Free Software movement is a large and diverse community. People have different interests in Free Software and different motivations to take part in this movement. But these differences are not necessarily related to the language they use. There are many people using the term Open Source and highlight the social and political dimensions of Free Software while on the other hand there are a people in our community who prefer the term Free Software but concentrate more on the practical benefits. This means that the terms Open Source and Free Software are not a good criterion to identify these different motivations.&lt;/p&gt;
+&lt;p&gt;Beside individuals there are also many well known organisations in the Free Software ecosystem. Many of them play an important role and emphasize different aspects of Free Software. For example, some organisations focus on the technical direction of Free Software projects, some on legal aspects, some on political, social and ethical aspects and some focus on license evaluation. These organisations typically have decided to use one or another term and sticked to it. But this should not lead to the conclusion that the term they use is the critical factor regarding their motivations. The critical factor are the people driving the organisation and the goals of the organisation as such. The practical experience with different organisations and people in the community shows that the line can’t be drawn along the language they use.&lt;/p&gt;
+&lt;p&gt;This diversity is good, as it reflects that Free Software provides many advantages in many different areas of our life. But we should not divide our community just by the term someone prefers. No matter what term someone uses and what his initial motivation is, at the end most of us work on the same set of software and on the enhancement of software freedom and any other aspect of Free Software.&lt;/p&gt;
+&lt;h2 id=&#34;license-evaluation&#34;&gt;License evaluation&lt;/h2&gt;
+&lt;p&gt;There are three entities in the Free Software movement which people look to for evaluations of Free Software licenses: The &lt;a href=&#34;http://www.debian.org&#34;&gt;Debian project&lt;/a&gt;, the &lt;a href=&#34;http://www.fsf.org&#34;&gt;Free Software Foundation (FSF)&lt;/a&gt; and the &lt;a href=&#34;http://www.opensource.org&#34;&gt;Open Source Initiative (OSI)&lt;/a&gt;. Most of the time they come to the same conclusion. In some corner cases they may disagree. In such cases the differences do not lie in different terms or different definitions, which as already shown have the same origin, but in the fact that it happens quite often that different people come to different conclusions for challenging legal questions. It would be a big mistake to use these cases to divide our community.&lt;/p&gt;
+&lt;h2 id=&#34;protective-and-non-protective-licenses&#34;&gt;Protective and non-protective licenses&lt;/h2&gt;
+&lt;p&gt;Looking at Free Software licenses there are two main categories, protective or &lt;a href=&#34;https://www.gnu.org/copyleft/&#34;&gt;Copyleft&lt;/a&gt; licenses and non-protective licenses. While Copyleft licenses are designed to protect the rights to use, study, share and improve the software non-protective licenses allow to distribute the software without those rights. Sometimes people think that the terms Free Software and Open Source are used to distinguish between protective and non-protective licenses. The lists of Free Software licenses by &lt;a href=&#34;http://www.debian.org/legal/licenses/&#34;&gt;Debian&lt;/a&gt;, the &lt;a href=&#34;https://www.gnu.org/licenses/license-list.html&#34;&gt;FSF&lt;/a&gt; and the &lt;a href=&#34;http://opensource.org/licenses/category&#34;&gt;OSI&lt;/a&gt; show that both protective and non-protective licenses comply with the Free Software definition and the Open Source definition. This means that neither the terms Open Source and Free Software nor the different definitions are suitable to distinguish between protective and non-protective licenses.&lt;/p&gt;
+&lt;img class=&#34;article-image center&#34; src=&#34;https://schiessle.eu/img/articles/softwaremodels.png&#34; alt=&#34;This graphic should visualise the different software categories and their connection&#34; title=&#34;This graphic visualises the different software categories and their connection&#34; /&gt;
+&lt;p&gt;Protective licenses and non-protective licenses are sub-classes of Free Software licenses recognized by the Open Source Initiative and the FSF. Copyleft or non-Copyleft is not a criteria suitable to distinguish between Open Source and Free Software, both terms describe the same set of software.&lt;/p&gt;
+&lt;h2 id=&#34;development-model&#34;&gt;Development model&lt;/h2&gt;
+&lt;p&gt;When looking at software we have to distinguish between the software model and the development model. While the software model describes the attributes of the software (e.g. free or proprietary) the development model describes different ways to develop software. As described at full length in &lt;a href=&#34;https://fsfe.org/freesoftware/enterprise/freesoftwarecompany&#34;&gt;“What makes a Free Software company?”&lt;/a&gt; the different development models are defined independently of the software models and work for both Free Software and proprietary software. Development models that leverage the advantage of an open and collaborative community can show their full strength in combination with the Free Software model. However this does not mean that an open, collaborative development process is a criterion for Free Software. There are Free Software projects developed by a single person or a company with little or no outside input. On the other hand developers of proprietary software have adapted collaborative development models to fit into their software model, e.g. SAP with its partnership program.&lt;/p&gt;
+&lt;p&gt;While the development model can be a crucial factor for the success of a software project it is not suitable to distinguish between proprietary software and Free Software or one of its synonyms.&lt;/p&gt;
+&lt;h2 id=&#34;why-do-i-still-insist-on-calling-it-free-software-if-it-is-all-the-same&#34;&gt;Why do I still insist on calling it Free Software if it is all the same?&lt;/h2&gt;
+&lt;p&gt;If all these terms describe the same software people may wonder why I insist on using the term Free Software. The easiest answer is that I simply have to choose a term if I want to talk about Free Software. As explained in the article all the terms describe the same set of software, therefore I don’t see any value in combining them (e.g. FOSS or FLOSS). Quite the contrary, this combinations often create more confusion than clarity. So the remaining terms are Free Software and Open Source and I decided to stick with Free Software.&lt;/p&gt;
+&lt;p&gt;Free Software is the oldest term. All other terms have their roots in the Free Software definition. It is a good tradition in science to use the first term and definition given by its author. Furthermore it is also advantageous if a term can be easily translated into different languages​​. This enables people to talk about Free Software in the most natural way, in their first language. In many cases Free Software even translates unambiguously into other languages, e.g. “logiciel libre” in French, “software libre” in Spanish, “software libero” in Italian or “Fri Software” in Danish which avoids the ambiguity between freedom and price of the English word “free”. I believe that it is important to use a clear terminology. I want to convey a strong message about freedom. Language is important because it frames how people think about a subject. Different terms focus on different aspects, even if they describe the same software and the language we use influences our thoughts about a subject. For me freedom is a core value of Free Software and I want that my language reflects this.&lt;/p&gt;
+&lt;p&gt;Free Software, which is easy to translate in different languages and emphasises the aspect of freedom for individuals, business and public institutions, together with the clear &lt;a href=&#34;https://fsfe.org/about/basics/freesoftware&#34;&gt;definition&lt;/a&gt; provides these values. All this makes Free Software the right choice for me and I invite you to &lt;a href=&#34;https://fsfe.org/documents/whyfs&#34;&gt;follow me&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;For historical reasons there are different terms to describe software that is free to use, study, share and improve. All terms, Open Source, Free Software or one of the combinations have the same roots and describe the same set of software. When it comes to people and groups within the Free Software movement we see a large diversity of motivations, different people or groups focus on different aspects of Free Software. But whatever the motivation may be it is not the doing of the software, it is the people. Neither is it possible to distinguish the people according to the term they use nor is it the business of the Free Software movement or part of the Free Software definition to find and define groups within our community. The Free Software movement identifies Free Software and works on the enhancement and adoption of it with all its positive aspects. Regarding licenses, different groups agree in their evaluation of Free Software licenses except for some corner cases which shows the complexity of legal documents but not a division between people, movements or software along the terms they use. Protective (Copyleft) and non-protective licenses are sub-classes of Free Software licenses and are recognised as such by all groups in the Free Software movement. These two categories are not suitable to separate Open Source and Free Software.&lt;/p&gt;
+&lt;p&gt;Even if all these terms describe the same set of software the terminology we use is still important because it frames how people think about a subject. Different terms focus on different aspects, even if they describe the same software. I want to put freedom first, for me freedom is a core value of Free Software and I want to respect the naming by the founder of the Free Software movement. These are the main reasons why I invite you to join me and &lt;a href=&#34;https://fsfe.org/documents/whyfs&#34;&gt;speak about Free Software&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;But no matter which term we use, we should not allow people to split our community just because of different terminology. At the end most of us work on the same set of software, improve it and foster software freedom no matter what our motivation or preferred term is. The community needs to stay together to have an impact on all levels of involvement and to improve Free Software in all aspects. Don’t let others use the strategy of “divide and conqueror” to harm our movement.&lt;/p&gt;
+&lt;p&gt;In this context you should also read &lt;a href=&#34;https://fsfe.org/freesoftware/enterprise/chargeofitsbrand&#34;&gt;“It’s time for the community to take charge of its brand”&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,79 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gpl on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/gpl/</link>
+    <description>Recent content in Gpl on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Thu, 08 Nov 2007 21:30:24 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/gpl/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Quick Guide to GPLv3</title>
+      <link>https://schiessle.eu/en/articles/2007/11/08/quick-guide-to-gplv3/</link>
+      <pubDate>Thu, 08 Nov 2007 21:30:24 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2007/11/08/quick-guide-to-gplv3/</guid>
+      
+      <image>https://schiessle.eu/img/articles/2007/gplv3.png</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>gpl</category>
+      
+      
+      
+      <description>&lt;p&gt;The FSF has released a &lt;a href=&#34;http://www.fsf.org/licensing/licenses/quick-guide-gplv3.html&#34;&gt;Quick Guide to GPLv3&lt;/a&gt;. This article explains all major changes in an easy-to-understand overview. So it is a good staring point for everyone who wants to understand GPLv3.&lt;/p&gt;
+&lt;p&gt;It is also a good resource for developers who plan to release their software under the GPLv3.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Test your knowledge of the GPL and LGPL</title>
+      <link>https://schiessle.eu/en/articles/2006/12/15/test-your-knowledge-of-the-gpl-and-lgpl/</link>
+      <pubDate>Fri, 15 Dec 2006 18:17:14 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2006/12/15/test-your-knowledge-of-the-gpl-and-lgpl/</guid>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>gpl</category>
+      
+      
+      
+      <description>&lt;p&gt;While reading some &lt;a href=&#34;http://www.fsf.org/blogs&#34;&gt;FSF Blogs&lt;/a&gt; i found a link to a &lt;a href=&#34;http://www.gnu.org/cgi-bin/license-quiz.cgi&#34;&gt;license quiz&lt;/a&gt; where you can test your knowledge of the GPL and LGPL.. If you want to test your knowledge of the GPL and LGPL than try the license quiz.&lt;/p&gt;
+&lt;p&gt;I remember that i had found this test already some years ago but forgot about it. So i tried it again to see if my licensing knowledge has improved. The last time i did the test i remember that i answered a few questions wrongly but this time everything was correct. Too bad that in a few months we will have a new &lt;a href=&#34;http://gplv3.fsf.org/&#34;&gt;GPL and LGPL.&lt;/a&gt; 😉&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

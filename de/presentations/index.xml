@@ -1,0 +1,16 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/presentations/</link>
+    <description>Recent content on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <atom:link href="https://schiessle.eu/de/presentations/" rel="self" type="application/rss+xml" />
+    
+  </channel>
+</rss>

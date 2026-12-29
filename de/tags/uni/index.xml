@@ -1,0 +1,55 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Uni on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/tags/uni/</link>
+    <description>Recent content in Uni on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Thu, 31 Jan 2008 22:28:23 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/tags/uni/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Vortrag an der Universität Stuttgart</title>
+      <link>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</link>
+      <pubDate>Thu, 31 Jan 2008 22:28:23 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</guid>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      <category>uni</category>
+      
+      
+      
+      <description>&lt;p&gt;Gestern (am 30. Januar 2008) habe ich an der Universität Stuttgart im Rahmen der &lt;a href=&#34;http://fachschaft.informatik.uni-stuttgart.de/studium/infmisc/index.php&#34;&gt;inf.misc&lt;/a&gt; Reihe einen Vortrag über Freie Software gehalten. Inf.misc ist ein Veranstaltung der Fachschaft Informatik und Softwaretechnik, die von Studenten für Studenten gehalten wird. Dabei geht es um Themen, die von offiziellen Veranstaltungen der Fakultät nicht gelehrt werden.&lt;/p&gt;
+&lt;p&gt;Thema des Vortrags war die Bedeutung von Software in der Informationsgesellschaft. Neben Freier Software im allgemeinen habe ich einen Überblick über die verschiedenen Lizenzmodelle in der Freien Software Welt gegeben und die 3. Version der GNU General Public License (GPL) sowie die &lt;a href=&#34;http://www.fsfeurope.org&#34;&gt;FSFE&lt;/a&gt; vorgestellt.&lt;/p&gt;
+&lt;p&gt;Die Folien des Vortrags können &lt;a href=&#34;http://www.schiessle.org/data/freie_software.pdf&#34;&gt;hier&lt;/a&gt; heruntergeladen werden.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

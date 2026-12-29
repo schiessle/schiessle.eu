@@ -1,0 +1,52 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fosdem on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/en/tags/fosdem/</link>
+    <description>Recent content in Fosdem on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>en-US</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Sat, 07 Mar 2020 08:00:00 +0200</lastBuildDate>
+    <atom:link href="https://schiessle.eu/en/tags/fosdem/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>Real-time communication and collaboration in a file sync &amp; share environment - A introduction to Nextcloud Talk</title>
+      <link>https://schiessle.eu/en/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/</link>
+      <pubDate>Sat, 07 Mar 2020 08:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/en/articles/2020/03/07/real-time-communication-and-collaboration-in-a-file-sync-share-environment-a-introduction-to-nextcloud-talk/</guid>
+      
+      <image>https://schiessle.eu/img/nextcloud-talk.png</image>
+      
+      
+      
+      <category>Nextcloud</category>
+      
+      <category>fosdem</category>
+      
+      <category>cs3</category>
+      
+      
+      
+      <description>&lt;p&gt;At the beginning of this year I gave two times a presentation about Nextcloud Talk. First at the annual CS3 conference in Copenhagen and just one week later at FOSDEM in Brussels. Nextcloud Talk provides a full featured real-time communication platform. Completely Free Software, self-hosted and nicely integrated with all the other aspects of Nextcloud. You can download the slides &lt;a href=&#34;https://schiessle.eu/data/slides/cs3-fosdem-2020-talk.pdf&#34;&gt;here&lt;/a&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

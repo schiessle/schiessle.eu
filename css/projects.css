@@ -1,0 +1,273 @@
+/* Projects section: the banner, features, screenshots and call to action
+   of the project pages. The cards of the overview are in cards.css. */
+
+.project-hero {
+  background: var(--green-gradient);
+  color: var(--white);
+  padding: 140px 0 120px;
+}
+
+.project-hero p,
+.project-cta p {
+  color: var(--white);
+}
+
+.project-hero--list {
+  padding-bottom: 70px;
+  text-align: center;
+}
+
+.project-hero__inner {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.project-hero__icon {
+  flex: none;
+  width: 140px;
+  height: 140px;
+  padding: 26px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25);
+}
+
+.project-hero__kicker {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+#subpage h1.project-hero__title {
+  color: var(--white);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  margin: 0.25rem 0 0.75rem;
+  text-align: left;
+}
+
+.project-hero--list h1.project-hero__title {
+  text-align: center !important;
+}
+
+#subpage h1.project-hero__title::after {
+  display: none;
+}
+
+.project-hero__tagline {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  max-width: 40em;
+  margin: 0 0 1.75rem;
+  opacity: 0.95;
+}
+
+.project-hero--list .project-hero__tagline {
+  margin: 0 auto;
+}
+
+.project-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.project-hero__facts {
+  margin: 1.5rem 0 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.project-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--white);
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.project-btn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.project-btn--primary {
+  background-color: var(--white);
+  border-color: var(--white);
+  color: var(--green-dark);
+}
+
+.project-btn--primary:hover {
+  background-color: var(--green-transparent);
+  color: var(--green-dark);
+}
+
+/* The big screenshot overlaps the hero */
+.project-shot {
+  margin: -80px auto 0;
+  max-width: 1000px;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background: var(--white);
+}
+
+.project-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-page {
+  padding: 3rem 0 4rem;
+}
+
+.project-intro {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+.project-intro h2 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+.project-intro pre {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  text-align: left;
+}
+
+/* Features */
+.project-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0 3rem;
+}
+
+.project-feature {
+  background: var(--white);
+  border-radius: 1rem;
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+}
+
+.project-feature i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  font-size: 1.4rem;
+  color: var(--green-primary);
+  background: var(--green-transparent);
+}
+
+.project-feature h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.project-feature p {
+  margin: 0;
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+/* Gallery */
+.project-gallery {
+  margin-top: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.project-gallery figure {
+  margin: 0;
+}
+
+.project-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease;
+}
+
+.project-gallery a:hover img {
+  transform: translateY(-4px);
+}
+
+.project-gallery figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  text-align: center;
+}
+
+/* Call to action at the end */
+.project-cta {
+  background: var(--green-gradient);
+  color: var(--white);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.project-cta h2 {
+  color: var(--white);
+  margin: 0 0 0.75rem;
+}
+
+.project-cta p {
+  max-width: 40em;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+
+.project-cta a:not(.project-btn) {
+  color: var(--white);
+}
+
+.project-cta .project-hero__actions {
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .project-hero {
+    padding-top: 110px;
+  }
+
+  .project-hero__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .project-hero__icon {
+    width: 96px;
+    height: 96px;
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+  }
+}

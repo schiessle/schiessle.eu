@@ -1,0 +1,719 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Articles on Björn Schießle - I came for the code but stayed for the freedom</title>
+    <link>https://schiessle.eu/de/articles/</link>
+    <description>Recent content in Articles on Björn Schießle - I came for the code but stayed for the freedom</description>
+    <generator>Hugo -- gohugo.io</generator>
+    
+    
+    
+    <language>de-DE</language>
+    
+    
+    
+    <managingEditor>bjoern@schiessle.org (Björn Schießle)</managingEditor>
+    <webMaster>bjoern@schiessle.org (Björn Schießle)</webMaster>
+    <copyright>Creative Commons Attribution-ShareAlike 4.0 International License.</copyright>
+    <lastBuildDate>Wed, 23 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://schiessle.eu/de/articles/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      
+      
+      
+      
+      	
+      <title>&#39;Public Money; Public Code&#39; - der logische nächste Schritt?!</title>
+      <link>https://schiessle.eu/de/articles/2025/04/23/public-money-public-code-der-logische-n%C3%A4chste-schritt/</link>
+      <pubDate>Wed, 23 Apr 2025 00:00:00 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2025/04/23/public-money-public-code-der-logische-n%C3%A4chste-schritt/</guid>
+      
+      <image>https://schiessle.eu/img/pmpc.jpg</image>
+      
+      
+      
+      <category>politik</category>
+      
+      <category>FreieSoftware</category>
+      
+      <category>PMPC</category>
+      
+      <category>PublicCode</category>
+      
+      <category>DigitaleSouveränität</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;em&gt;Jetzt da die ganze Welt das Prinzip &amp;ldquo;Public Money; Public Code&amp;rdquo; verinnerlicht hat ist es an der Zeit für den zweiten Schritt, jetzt muss neben der Entwicklung Freier Software auch der langfristige Einsatz und damit die langfristige Finanzierung folgen.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://publiccode.eu&#34;&gt;&amp;ldquo;Public Money; Public Code&amp;rdquo;&lt;/a&gt; ist einer der erfolgreichsten Initiativen der Free Software Foundation Europe (FSFE) der letzten Jahre, vielleicht sogar &lt;em&gt;die&lt;/em&gt; erfolgreichste. Ich bin immer wieder im Alltag überrascht von wem ich diesen Slogan alles höre und auf welchen Laptops ich entsprechende Sticker finde. Es ist mittlerweile eine Selbstverständlichkeit geworden und gehört zum guten Ton, diesem Prinzip in der öffentlichen Verwaltung zu folgen.&lt;/p&gt;
+&lt;p&gt;Was man bei aller Euphorie aber nicht vergessen darf ist das Software, anders als physikalische Produkte, nie fertig ist. Wird an (nicht mit!) einer Software nicht mehr gearbeitet ist sie wertlos. Software muss ständig gewartete werden, Fehler müssen behoben werden, Funktionen müssen an neue Bedingungen angepasst werden und nicht zuletzt muss Software sicher gehalten werden. Daher ist die Finanzierung neuer Funktionen oder auch komplett neuer Freier Software ein guter erster Schritt. Für eine nachhaltige europäische Softwarelandschaft ist aber die dauerhafte Finanzierung der Schlüssel zum Erfolg.&lt;/p&gt;
+&lt;p&gt;Diese dauerhafte Finanzierung lässt sich für Community getriebene Projekte durch Spenden oder non-profit Organisationen wie der &lt;a href=&#34;https://www.opentech.fund&#34;&gt;Open Technology Fund (OTF)&lt;/a&gt; realisieren. Sie haben aber ein großen Nachteil, sie sind vom guten Willen anderer abhängig. Spenden sind häufig auch das, was in schwierigen Zeiten als erstes gekürzt wird. Live kann man das gerade beim OTF mitverfolgen, nachdem Donald Trump die Mittel der für die Förderung zuständige US Agency for Global Media so weit gekürzt hat, &lt;a href=&#34;https://www.deutschlandfunkkultur.de/open-technology-fund-vor-dem-aus-100.html&#34;&gt;dass sie nicht mehr handlungsfähig ist&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Daher brauchen wir etablierte Wirtschaftskreisläufe um die viele Unternehmen zu finanzieren die schon heute Freie Software in Europa entwickeln und um ihr langfristiges bestehen am Markt zu sichern. Das ganze ist kein Selbstzweck, nur so können wir eine nachhaltige Softwarelandschaft in Europa aufbauen und die so dringend nötige Unabhängigkeit sichern.&lt;/p&gt;
+&lt;p&gt;Daher habe ich die Aussage von Jutta Horstmann (zu dem Zeitpunkt noch Vorsitzende der Geschäftsführung des ZenDiS) auf dem &lt;a href=&#34;https://fsfe.org/news/2025/news-20250409-01.de.html&#34;&gt;Fachtag der FSFE&lt;/a&gt; sehr begrüßt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;„Wir können uns kritische Abhängigkeiten unserer öffentlichen IT-Infrastruktur von den USA nicht länger leisten. Die öffentliche Verwaltung muss zwischen Alternativen wählen können, sie muss mitgestalten und auf Anbieter Einfluss nehmen können. Am besten geht das mit Open-Source-Software. &lt;strong&gt;Wir fordern daher einen verpflichtenden, schrittweise steigenden Mindestanteil von Open-Source-Software bei der Software-Beschaffung der öffentlichen Hand.&lt;/strong&gt;“&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Eine ähnlich deutliche Forderung hat es leider nicht in den Koalitionsvertrag der kommenden Regierung geschafft. Trotzdem, jetzt da alle &amp;ldquo;Public Money; Public Code&amp;rdquo; verinnerlicht haben brauchen wir den zweiten Schritt: Die öffentliche Verwaltung muss nicht nur die Entwicklung Freier Software unterstützen sondern diese am Ende auch für den täglichen Einsatz beschaffen und sich dadurch nachhaltig an der Finanzierung der Software beteiligen.&lt;/p&gt;
+&lt;p&gt;Nur wenn es selbstverständlich ist, dass nicht nur bei der Entwicklung neuer Software(-Funktionen) sondern auch bei der Beschaffung fertiger Lösungen Freie Software bevorzugt wird. Wenn es zu einer Selbstverständlichkeit wird, dass man über die gesamte Betriebszeit vertraglich zugesichert den Hauptentwicklern und denen die Dienste darum herum anbieten ähnliche Beträge zahlt wie man sonst für proprietäre Lösungen ausgeben würde. Nur dann werden wir ein nachhaltiges Freie Software Ökosystem in Deutschland und Europa aufbauen können welche uns die dringend benötigte digitale Souveränität sichert.&lt;/p&gt;
+&lt;p&gt;Zum Abschluss noch etwas positives, wir müssen nicht bei Null anfangen. &lt;a href=&#34;https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/Presse/PI/2024/CdS/241125_cds_open-source-strategie&#34;&gt;Schleswig-Holstein&lt;/a&gt; geht hier bereist in die richtig Richtung. Es bleibt zu hoffen, dass sich andere hieran ein Beispiel nehmen.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Eine Einführung in Freie Software</title>
+      <link>https://schiessle.eu/de/articles/2018/10/17/eine-einf%C3%BChrung-in-freie-software/</link>
+      <pubDate>Wed, 17 Oct 2018 21:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2018/10/17/eine-einf%C3%BChrung-in-freie-software/</guid>
+      
+      <image>https://schiessle.eu/img/articles/htw-dresden.jpg</image>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>FreeSoftware</category>
+      
+      
+      
+      <description>&lt;p&gt;In diesem Wintersemester organisiert die Hochschulgruppe &lt;a href=&#34;https://fsfw-dresden.de&#34;&gt;&amp;ldquo;Freie Software und Freies Wissen Dresden&amp;rdquo;&lt;/a&gt; die Ringvorlesung &lt;a href=&#34;https://wiki.fsfw-dresden.de/doku.php/ringvorlesung/ws2018&#34;&gt;&amp;ldquo;Freie Software und Freies Wissen als Beruf&amp;rdquo;&lt;/a&gt; an der HTW Dresden. Im Rahmen dieser Vorlesung wurde ich eingeladen eine Einführung in die Geschichte und Philosophie der Freien Software zu halten. Obwohl die Vorlesung zu später Stunde von 17:00 bis 18:30 stattfand war der Hörsaal gut gefüllt. Schon während des Vortrags wurden viele interessierte Fragen gestellt, welche im Anschluss noch zu weiteren anregenden Diskussionen geführt haben.&lt;/p&gt;
+&lt;p&gt;Freie Software und Freies Wissen spielen in Gesellschaft, Politik und Wirtschaft eine immer zentralere Rolle. Daher würde ich mir wünschen, dass es solche Vortragsreihen regelmäßig an allen Hochschulen gibt.&lt;/p&gt;
+&lt;p&gt;Wie man an der &lt;a href=&#34;https://wiki.fsfw-dresden.de/doku.php/ringvorlesung/ws2018&#34;&gt;Themenliste&lt;/a&gt; sieht, gibt es noch viele weitere spannende Vorträge von bekannten Vertretern aus der Freie Software und Freie Wissen Community welche man auf keinen Fall verpassen sollte.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Software Freiheit in der Cloud - Ein Vortrag auf den Chemnitzer Linux-Tagen 2018</title>
+      <link>https://schiessle.eu/de/articles/2018/03/11/software-freiheit-in-der-cloud-ein-vortrag-auf-den-chemnitzer-linux-tagen-2018/</link>
+      <pubDate>Sun, 11 Mar 2018 21:00:00 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2018/03/11/software-freiheit-in-der-cloud-ein-vortrag-auf-den-chemnitzer-linux-tagen-2018/</guid>
+      
+      <image>https://schiessle.eu/img/articles/cloud-in-your-hand.jpg</image>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>cloud</category>
+      
+      <category>saas</category>
+      
+      <category>clt</category>
+      
+      
+      
+      <description>&lt;p&gt;Auf den diesjährigen Chemnitzer Linux-Tagen habe ich einen Vortrag mit dem Title &amp;ldquo;Freie Software im Zeitalter der Cloud&amp;rdquo; gehalten. Dabei ging es um den Einfluss von SaaS (Software as a Service) und der Cloud auf Freie Software und wie wir Software Freiheit unter diesen neuen Gegebenheiten erhalten können. Ausgangspunkt für mein Vortrag war der Artikel &lt;a href=&#34;https://www.schiessle.org/articles/2017/11/14/software-freedom-in-the-cloud/&#34;&gt;&amp;ldquo;Software Freedom im the Cloud&amp;rdquo; (en)&lt;/a&gt; welchen ich vor ein paar Monaten verfasst habe. Die Grundthese war, dass wir ähnlich wie Richard Stallman vor 35 Jahren eine positive Vision für die Zukunft erarbeiten müssen, anstatt den Fortschritt zu ignorieren. Der Vortrag wurde aufgezeichnet und wird in den nächsten Tagen Online abrufbar sein. Ich werde dann einen entsprechenden Link hier einfügen.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Freie Software auf den Fellbacher Weltwochen</title>
+      <link>https://schiessle.eu/de/articles/2017/09/22/freie-software-auf-den-fellbacher-weltwochen/</link>
+      <pubDate>Fri, 22 Sep 2017 22:44:52 +0200</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2017/09/22/freie-software-auf-den-fellbacher-weltwochen/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>fsfe</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;Am 20. Oktober werde ich auf den &lt;a href=&#34;http://weltwochen.ichbinbaff.de/&#34;&gt;Fellbacher Weltwochen&lt;/a&gt; zum Thema Freie Software sprechen. Der Titel meines Vortrags lautet &amp;ldquo;Digitale Abhängigkeit vermeiden - Mit Freier Software für gute Bildung und eine starke und unabhängigen Wirtschaft sorgen&amp;rdquo; und darum geht es:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Software ist heute aus dem Alltag nicht mehr weg zu denken. Laut einer
+Studie interagieren wir im Schnitt mehr als 300 mal am Tag mit
+Software. Damit nimmt Software eine Schlüsselrolle in unserem Leben
+ein. Sie entscheidet über unsere Möglichkeiten am kulturellen Leben
+teilzunehmen, über unsere Bildung und unsere Möglichkeiten am
+Arbeitsmarkt. Proprietäre Software, also Software welche als eine Art
+Black-Box ausgeliefert wird, macht es unmöglich diese zu verstehen und
+eigene Lösungen darauf aufzubauen. Niemand außer dem Hersteller,
+welcher in der Regel aus einem reichen westlichen Land kommt, ist in
+der Lage Fehler zu beheben oder die Software an lokale Gegebenheiten
+anzupassen. Mit dem Export dieser Software in wirtschaftlich schwächere
+Länder laufen wir Gefahr neue, diesmal digitale, Kolonien zu errichten
+indem wir den Menschen zwar auf den ersten Blick nützliche Werkzeuge in
+die Hand geben, sie aber gleichzeitig abhängig von wenigen großen
+Unternehmen machen. Damit nehmen wir den Menschen jegliche Möglichkeit
+diese neue Kulturtechnik zu verstehen und für sich zu nutzen. Freie
+Software, also Software die jeder verwenden, studieren, anpassen und
+weitergeben kann, bietet hier einen Ausweg. Mit Freier Software
+exportieren wir nicht nur Werkzeuge sondern Wissen, was die Basis für
+gute Bildung, Unabhängigkeit und nicht zuletzt für eine starke lokale
+Wirtschaft bildet.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Interessant? Dann freue ich mich auf euren Besuch und spannende Diskussionen am 20. Oktober in der Volkshochschule Fellbach, Theodor-Heuss-Str. 18, im Raum Nummer 07. Einlass 18:30 Uhr.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Rolle Rückwärts in München: Diese Fragen sollte man sich stellen</title>
+      <link>https://schiessle.eu/de/articles/2017/02/14/rolle-ruckwarts-in-munchen-diese-fragen-sollte-man-sich-stellen/</link>
+      <pubDate>Tue, 14 Feb 2017 11:08:50 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2017/02/14/rolle-ruckwarts-in-munchen-diese-fragen-sollte-man-sich-stellen/</guid>
+      
+      
+      
+      <category>limux</category>
+      
+      <category>münchen</category>
+      
+      <category>fsfe</category>
+      
+      <category>politik</category>
+      
+      
+      
+      <description>&lt;img src=&#34;https://schiessle.eu/img/articles/limux.png&#34; width=&#34;320&#34; style=&#34;float: right; padding: 20px;&#34; /&gt;
+&lt;p&gt;Bereits diesen Mittwoch soll die Entscheidung fallen: München will bis 2021 die Nutzung des GNU/Linux-Desktop-Clients “LiMux” beenden und damit ein erfolgreiches Leuchtturmprojekt beenden. Ich habe dazu einen ausführlichen &lt;a href=&#34;https://netzpolitik.org//2017/kommentar-die-abkehr-von-freier-und-unabhaengiger-software-in-muenchen-waere-falsch/&#34;&gt;Artikel auf Netzpolitik.org veröffentlicht&lt;/a&gt;. Bürger haben ein Recht darauf, dass der Stadtrat verantwortungsvoll und professionell arbeitet. Angesichts der Tragweite der Entscheidung sollte auf jede der folgenden Fragen den beteiligten Stadträten die Antwort daher bereits vorliegen. Gerne dürfen diese Fragen auch als Grundlage verwendendet werden um die Entscheidungsträger zu kontaktieren.&lt;/p&gt;
+&lt;h2 id=&#34;die-drängendsten-fragen-zur-entscheidung-über-die-zukünftige-it-startegie-in-münchen&#34;&gt;Die drängendsten Fragen zur Entscheidung über die zukünftige IT Startegie in München&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Warum ignoriert der Stadtrat mit seiner Entscheidung die von ihm selbst beauftragten Studien (MitKonkret, it@M Plus, Accenture) welche alle übereinstimmend mit der it@M die Organisationsstrukturen als Ursprung aller Probleme erkannt haben?&lt;/li&gt;
+&lt;li&gt;Existiert ein Zusammenhang zwischen dem Umzug von Microsoft nach München und der Rückkehr zu Microsoft?&lt;/li&gt;
+&lt;li&gt;Wieso werden immer wieder kostenintensive Gutachten und externe Firmen beansprucht, wenn der Stadtrat letztendlich diesen Empfehlungen nicht folgt? Siehe u.a. auch bereits Mitkonkret, die damals eine volle GmbH oder ein IT-Referat empfohlen haben aber von einer Mischform abrieten.&lt;/li&gt;
+&lt;li&gt;Auf wessen Kompetenz fundiert der Stadtratsbeschluss und die darin enthaltene Einschätzung dass Accenture, it@M und alle beteiligten IT-Experten falsch liegen und die Ursachen sich mit einer technologischen Entscheidung lösen ließen?&lt;/li&gt;
+&lt;li&gt;Diese Entscheidung des Stadtrates hat tiefgreifende technische Konsequenzen. Welcher IT-Architekt hat den Stadtrat diesbezüglich beraten und entschieden, dass die kostenintensive Umstellung auf Microsoft Windows eine notwendige Maßnahme ist?&lt;/li&gt;
+&lt;li&gt;Wie glaubt der Stadtrat in zwei Jahren eine komplett neue Infrastruktur zu schaffen angesichts der Tatsache dass auch die bestehende Infrastruktur mit der geplanten Grösse ihre Schwierigkeiten hat. Wie sollen in diesem Zeitraum 30.000 Mitarbeiter geschult, über 9.000 Vorlagen umgebaut, Wollmux und hunderte von komplexen Makros ersetzt werden?&lt;/li&gt;
+&lt;li&gt;Ist dem Stadtrat bewusst, wie er durch den Antrag die Leistung der IT-Mitarbeiter der Stadt herabwürdigt und dass dieses Verhalten die Attraktivität der Landeshauptstadt München als Arbeitgeber für kompetente IT-Spezialisten nachhaltig schädigt?&lt;/li&gt;
+&lt;li&gt;Was passiert mit den Mitarbeitern, die zur Zeit für den Basisclient und LibreOffice entwickeln? Werden diese entlassen oder wird ihnen eine angemessene Zeit zur Umschulung gegeben?&lt;/li&gt;
+&lt;li&gt;Welche Auswirkung hat diese Entscheidung auf den Betrieb der GNU/Linux-Server und das erst kürzlich neu aufgebaute Rechenzentrum der Stadt?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;weiter-fragen-die-man-sich-zu-dem-thema-stellen-sollte&#34;&gt;Weiter Fragen die man sich zu dem Thema stellen sollte&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Wieso glaubt der Stadtrat an, Fachentscheidungen besser treffen zu können als die mit dem Thema beauftragten Fachleute?&lt;/li&gt;
+&lt;li&gt;Haben die Stadträte des Antrags geschäftliche Verbindungen zu Microsoft oder Microsoft-nahen Firmen?&lt;/li&gt;
+&lt;li&gt;Auf welcher Basis wurde entschieden, dass Windows das geeignete System sei?&lt;/li&gt;
+&lt;li&gt;Die Entscheidung ist nicht produktneutral und benachteiligt u.a. deutsche Anbieter und den Wirtschaftsstandort München. Ist das legal oder drohen der Stadt und den für die Entscheidung Verantwortlichen rechtliche Konsequenzen und Regressforderungen?&lt;/li&gt;
+&lt;li&gt;Erratische und unabgestimmte Entscheidungen können auch dazu führen dass viele Firmen bei Ausschreibungen der Landeshauptstadt München in Zukunft nicht mehr teilnehmen. Wie will der Stadtrat dies verhindern wenn Ausschreibungen, Projekte und betriebsfähige Software durch diese Entscheidung einfach weggeworfen werden?&lt;/li&gt;
+&lt;li&gt;Soll die technische Umstellung die notwendige administrative Umstellung ersetzen?&lt;/li&gt;
+&lt;li&gt;Wie verhält sich die geplante Entscheidung zum Teil der Entscheidungsvorlage in der die Notwendigkeit einer heterogenen, von Windows unabhängigen, Infrastrukturstrategie hervorgehoben wird?&lt;/li&gt;
+&lt;li&gt;Wie verhält sich diese Entscheidung insbesondere zu der “Web First”-Strategie, welche ebenfalls in der Entscheidung angesprochen wird?&lt;/li&gt;
+&lt;li&gt;Es gab schon in der Vergangenheit Gerüchte, dass der Stadtrat sich nicht an die Vorgaben der Stadt gehalten hat und unbetreute Windowsclients im Backbone der Stadt oder für Stadtratsaufgaben eingesetzt hat. Dies wäre u.A. eine grob fahrlässige Gefährdung der IT-Sicherheit. Entsprechen diese Gerüchte den Tatsachen?&lt;/li&gt;
+&lt;li&gt;Worauf begründet der Stadtrat seinen Optimismus, dass es keine Reibungsverluste zwischen den DiKas, der GmbH und dem Eigenbetrieb geben wird?&lt;/li&gt;
+&lt;li&gt;Soll der Stadtratsbeschluss zu einer Abschaffung der städtischen Infrastruktur führen bei der alle Daten der Bürger in der Accenture/Microsoft-Cloud gespeichert werden?&lt;/li&gt;
+&lt;li&gt;Wie sieht der Stadtrat die Gewährleistung des Datenschutzes, insbesondere angesichts der Executive Order von Präsident Trump welche den Datenschutz für nicht-US-Bürger abgeschafft hat.&lt;/li&gt;
+&lt;li&gt;Der Stadtrat zwingt mit dieser Entscheidung die Bürger der Landeshauptstadt München zum Einsatz von Microsoft Office für die Kommunikation mit der Verwaltung. Übernimmt der Stadtrat auch die Kostenfolgen dieser Entscheidung für die Bürger die aktuell nicht über Microsoft Office verfügen?&lt;/li&gt;
+&lt;li&gt;Der Stadtrat hat verlauten lassen, dass der Dokumentenaustausch wegen mangelnder Kompatibilität problematisch sei. Auf welche Art und Weise hat der Stadtrat vor, den Austausch von Dokumenten per E-Mail auszubauen? Angesichts von Viren, Erpressungs-Crypto-Trojanern und staatlichen Angreifern mit dem Ziel der Wirtschaftsspionage und
+Manipulation scheint dieses Ziel in die falsche Richtung zu gehen. Stellt dies nicht eine Gefährdung der Sicherheit der städtischen IT durch die Entscheidung des Stadtrats dar?&lt;/li&gt;
+&lt;li&gt;Wie beeinflusst die Entscheidung des Stadtrats die Kosteneffizenz des Gutachtens?&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Werkzeugkasten Freie Software</title>
+      <link>https://schiessle.eu/de/articles/2016/12/15/werkzeugkasten-freie-software/</link>
+      <pubDate>Thu, 15 Dec 2016 10:44:48 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2016/12/15/werkzeugkasten-freie-software/</guid>
+      
+      <image>https://schiessle.eu/img/articles/werkzeugkasten-freie-software.jpg</image>
+      
+      
+      
+      <category>education</category>
+      
+      <category>oer</category>
+      
+      <category>school</category>
+      
+      <category>FreeSoftware</category>
+      
+      
+      
+      <description>&lt;p&gt;Nach viel Arbeit, die dank einem tollen Autoren-Team und Herausgeber mindestens genauso viel Spaß gemacht hat, freue ich mich das der &lt;a href=&#34;http://www.medien-in-die-schule.de/werkzeugkaesten/werkzeugkasten-freie-software/&#34;&gt;Werkzeugkasten Freie Software&lt;/a&gt; veröffentlicht wurde. Ganz im Sinn der &lt;a href=&#34;https://en.wikipedia.org/wiki/Open_educational_resources&#34;&gt;Open Education Resources&lt;/a&gt; ist der Werkzeugkasten unter der &lt;a href=&#34;https://creativecommons.org/licenses/by-sa/4.0/deed.de&#34;&gt;Creative Commons By-SA Lizenz&lt;/a&gt; erhältlich. Damit können alle Inhalte im und außerhalb des Unterrichts frei verwendet werden, solange die Quelle benannt wird. Auch Anpassungen und Erweiterungen sind durch die Lizenz erlaubt. Hierfür steht der vollständige Werkzeugkasten als HTML, PDF, DOCX und ODT zum Download bereit.&lt;/p&gt;
+&lt;p&gt;Das Konzept &lt;a href=&#34;https://fsfe.org/about/basics/freesoftware.de.html&#34;&gt;Freie Software&lt;/a&gt; ist für die Schule wie geschaffen. Freie Software erlaubt es die Software für jeden Zweck zu verwenden, sie zu untersuchen, anzupassen und weiterzugeben. Dadurch können Schüler ohne Hindernisse, wie restriktive Lizenzen, mit der Software ihrer Wahl arbeiten. Durch die Möglichkeit die Software frei zu kopieren ist sicher gestellt, dass alle Schüler die gleichen Chancen haben und der Erfolg im Unterricht nicht vom Geldbeutel der Eltern abhängt. Beim Einsatz Freier Software kann auch der Lehrer bedenkenlos die Software an die Schüler ausgeben, so dass zu Hause und in der Schule mit der selben Software gearbeitet werden kann. Schüler können zusammen lernen und die Software untereinander austauschen, dies ist eine Art der Zusammenarbeit wie sie in vielen anderen Bereichen der Schule selbstverständlich ist. Da Software fachübergreifend in nahezu jedem Bereich eingesetzt wird, kommt ihr eine besondere Bedeutung bei der Frage zu, welche Art des Miteinander und der Zusammenarbeit wir in Schulen vermitteln wollen.&lt;br&gt;
+Sollte die Neugier groß genug sein, ermöglicht Freie Software auch das sich die Schüler das Innenleben der Software anschauen und diese vielleicht sogar selber anpassen. Dadurch können Schüler spielerisch ein besseres Verständnis für die Technologie erwerben die sie im Alltag umgibt. Grundzüge dieser Technologie zu verstehen wird in Zukunft genauso wichtig sein wie das Lesen und Schreiben. Mit Freier Software haben Schulen die einmalige Gelegenheit Schülern nicht nur die Bedienung einer Black-Box beizubringen, sondern zur Erlangung nachhaltigem Wissens beizutragen.&lt;/p&gt;
+&lt;p&gt;Proprietäre Software verwendet oft seine ganz eigenen, undokumentierten Dateiformate. Dadurch besteht die Gefahr das man frühzeitig Dokumente in Formaten anhäuft welche man in Zukunft entweder gar nicht mehr lesen kann oder die einen dazu zwingen weiterhin Software des gleiche Herstellers einzusetzen. Dieser Lock-In Effekt ist einer der Gründe warum Hersteller ihre proprietäre Software oft bereitwillig günstig oder vollständig kostenlos an Schulen ausgegeben. Man sollte sich gut überlegen ob man ein solches zweifelhaftes “Geschenk” annehmen will. Im Gegensatz dazu basiert Freie Software oft auf standardisierten Dateiformaten. Diese erhöhen die Chancen, dass man seine Dokumente auch noch viele Jahre nach der Erstellung lesen und weiterverarbeiten kann. Auch die Möglichkeiten die Software zu wechseln sind dadurch deutlich besser.&lt;/p&gt;
+&lt;p&gt;Ich hoffe, dass es uns mit dem Werkzeugkasten Freie Software gelungen ist sowohl die grundlegenden Prinzipien und Vorteile Freier Software zu vermitteln, also auch ganz konkrete Softwarelösungen und Einsatzmöglichkeiten für den Alltag in der Schule vorzustellen. Ich bin schon sehr gespannt wie das Ergebnis angenommen wird und freue mich über jede Art von Rückmeldung.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Freie Software im Koalitionsvertrag Baden-Württemberg</title>
+      <link>https://schiessle.eu/de/articles/2016/05/10/freie-software-im-koalitionsvertrag-baden-wurttemberg/</link>
+      <pubDate>Tue, 10 May 2016 19:30:18 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2016/05/10/freie-software-im-koalitionsvertrag-baden-wurttemberg/</guid>
+      
+      <image>https://schiessle.eu/img/articles/baden-wuerttemberg.png</image>
+      
+      
+      
+      <category>bawü</category>
+      
+      <category>cdu</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>grüne</category>
+      
+      <category>politik</category>
+      
+      <category>fsfe</category>
+      
+      <category>election</category>
+      
+      
+      
+      <description>&lt;p&gt;Am 13. März wurde in Baden-Württemberg der neue Landtag gewählt. Die nächsten 5 Jahre werden politisch von einer Koalition aus Bündnis 90/Die Grünen und der CDU gestaltet. Am letzten Wochenende wurde hierfür der &lt;a href=&#34;https://www.baden-wuerttemberg.de/de/regierung/landesregierung/koalitionsvertrag/&#34;&gt;Koalitionsvertrag&lt;/a&gt; von beiden Parteien bestätigt. Ich nahm diese Gelegenheit zum Anlass, um mir den Koalitionsvertrag genauer anzusehen, insbesondere mit Blick auf &lt;a href=&#34;https://fsfe.org/about/basics/freesoftware.de.html&#34;&gt;Freie Software&lt;/a&gt;. Dabei wurde ich an mehreren Stellen fündig.&lt;/p&gt;
+&lt;p&gt;So heißt es im Abschnitt “Chance zur Entbürokratisierung”:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wir werden die E-Government-Richtlinien und das Beschaffungswesen des Landes bei der IT-Beschaffung in Richtung Open Source weiterentwickeln.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Dies ist sehr zu begrüßen. Unter anderem fordern Organisationen wie die &lt;a href=&#34;https://fsfe.org/activities/procurement/&#34;&gt;Free Software Foundation Europe (FSFE)&lt;/a&gt; oder die &lt;a href=&#34;http://rdir.de/form.do?agnCI=856&amp;amp;agnFN=fullview&amp;amp;agnUID=nc.A.B.BEmP.Cfw.BPMwR.t2Q_9BaKGebAGx4_ENwQhw&#34;&gt;Open Source Business Alliance (OSBA)&lt;/a&gt; schon seit längerem, dass durch die Öffentlichkeit finanzierte Software unter einer Freie-Software-Lizenz veröffentlicht werden soll und dass bei Ausschreibungen Freie Software stärker beachtet wird. Gerade in diesem Jahr möchten beide Organisationen hierzu auch verstärkt aktiv werden.&lt;/p&gt;
+&lt;p&gt;Weiter heißt es im selben Abschnitt:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Auch die Bereitstellung freier Software und offener Bildungsressourcen (OER) durch das Landesmedienzentrum begrüßen und unterstützen wir.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Gerade Schulen, in denen die nächste Generation mit Software und Bildungsressourcen zum ersten Mal systematisch in Kontakt kommt, ist es von großer Bedeutung, dass von Anfang an ein Verständnis dafür entwickelt wird, wie man im Informationszeitalter nachhaltig Wissen und Information erarbeitet und veröffentlicht. Wie könnte dies besser geschehen als durch den praktischen Einsatz von Freier Software und &lt;a href=&#34;https://de.wikipedia.org/wiki/Open_Educational_Resources&#34;&gt;freien Lerninhalten&lt;/a&gt;?&lt;/p&gt;
+&lt;p&gt;Im Abschnitt “Allianz Wirtschaft 4.0 für die Digitalisierung im Mittelstand” ist sogar ein ganzer Abschnitt Freier Software gewidmet. So heißt es dort:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Kleine und mittlere IT-Unternehmen im Land sind besonders aktiv in der Entwicklung von freier, quelloffener Software (Open Source) und in den damit verbundenen Dienstleistungen. Open Source bietet ebenso wie freie Standards und offene Formate große Chancen für ein herstellerunabhängiges Software-Ökosystem. Diese Ansätze wollen wir unterstützen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Hier wird zurecht der Vorteil Freier Software zur Stärkung des Standorts gewürdigt. Freie Software ermöglicht es, lokale Unternehmen zu fördern und sowohl Wissen als auch Wirtschaftsleistung im Land zu halten. Darüber hinaus wird auf die Wichtigkeit eines herstellerunabhängigen Software-Ökosystems hingewiesen. Man darf gespannt sein, wie die konkrete Unterstützung und Förderung in den nächsten Jahren aussehen wird.&lt;/p&gt;
+&lt;p&gt;Der Abschnitt “DIGITAL@BW: Schulen mit Digitalisierung und Medienkompetenz” wird noch einmal ausführlicher auf die Rolle von Freier Software und Open Education Resources (OER) eingegangen:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Wir werden die pädagogisch begleitete Nutzung von E-Learning-Programmen im Unterricht vorantreiben und ihr Potenzial hin zu einer genau auf den einzelnen Schüler abgestimmten individuellen Förderung erschließen. Digitale Medien sind fächerübergreifend ebenso wie im Fachunterricht hilfreich. Entscheidend ist weniger die Technik als vielmehr das pädagogische Konzept. Wir setzen uns dafür ein, dass an den Schulen verstärkt freie Lern- und Lehrmaterialien (Open Educational Resources und Freie Software) genutzt werden können.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Gerade bei der fortschreitenden Digitalisierung der Schulen besteht die Gefahr, dass mit dem Einsatz von proprietärer Software frühzeitig Produktschulung betrieben wird, anstelle dass Konzepte gelehrt werden. Des Weiteren kann es schnell passieren, dass der Unterricht mehr oder weniger direkt zur Werbung für einzelne Unternehmen und Produkte genutzt wird. Auch darf der Lock-In Effekt nicht unterschätzt werden. Haben Schüler über viele Jahre hinweg gelernt, mit einer bestimmten Software zu arbeiten und viele Dokumente in proprietären Formaten erstellt, wird ein späterer Wechsel viel schwieriger. Dieses Risiko kann gemindert werden, indem die Schulen darauf achten, dass Dokumente in offen standardisierten Formaten erstellt und bereitgestellt werden.&lt;/p&gt;
+&lt;p&gt;Es ist zu begrüßen, wenn durch den Einsatz von Freier Software und Offenen Standards eine Bindung an einzelne Programme oder Unternehmen verhindert oder zumindest reduziert wird. Dies gelingt natürlich nur, wenn der Unterricht auch entsprechend aufgebaut ist. Die Wahl von freien Werkzeugen und offen Bildungsressourcen sorgen aber schon einmal für gute Grundvoraussetzungen.&lt;/p&gt;
+&lt;p&gt;Die Bekundungen zu Freier Software, Offenen Standards und offenen Bildungsressourcen hören sich durchweg positiv an. Wie man aus vergangenen Koalitionsverträgen weiß, bedeutet das aber nicht immer, dass auch alles entsprechend umgesetzt wird. Von daher bleibt es spannend zu beobachten was in den nächsten fünf Jahren in Baden-Württemberg im Bezug auf Freie Software passiert. Ich werde es mit großem Interesse verfolgen und freue mich, wenn ich im Laufe dieser Zeit über konkrete Umsetzungen berichten kann.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Freie Software in Politik und Gesellschaft bei der Grünen Jugend Baden-Württemberg</title>
+      <link>https://schiessle.eu/de/articles/2014/10/25/freie-software-in-politik-und-gesellschaft-bei-der-gr%C3%BCnen-jugend-baden-w%C3%BCrttemberg/</link>
+      <pubDate>Sat, 25 Oct 2014 19:22:56 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2014/10/25/freie-software-in-politik-und-gesellschaft-bei-der-gr%C3%BCnen-jugend-baden-w%C3%BCrttemberg/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>grüne</category>
+      
+      <category>politik</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>fsfe</category>
+      
+      
+      
+      <description>&lt;p&gt;Ich war heute bei der Grünen Jugend Baden Württemberg zu einem Workshop in Karlsruhe
+eingeladen. Thema des Workshops war die politische und gesellschaftliche Bedeutung
+Freier Software. Der Workshop wurde sehr gut angenommen und es ergaben sich
+anschließend noch viele interessante Diskussionen.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>140 Zeichen – Eine Menschenrechtsverletzung?</title>
+      <link>https://schiessle.eu/de/articles/2012/10/30/140-zeichen-eine-menschenrechtsverletzung/</link>
+      <pubDate>Tue, 30 Oct 2012 17:31:25 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2012/10/30/140-zeichen-eine-menschenrechtsverletzung/</guid>
+      
+      
+      
+      <category>grüne</category>
+      
+      <category>netzpolitik</category>
+      
+      <category>piraten</category>
+      
+      <category>politik</category>
+      
+      
+      
+      <description>&lt;p&gt;Gerade habe ich einen Bericht auf &lt;a href=&#34;http://www.zeit.de/politik/deutschland/2012-10/schloemer-roth-treffen&#34;&gt;Zeit-Online&lt;/a&gt; über eine Matinee des Zeit-Verlages mit dem Titel “Demokratie 2.0” gelesen. Hierbei trafen Claudia Roth von Bündnis90/Die Grünen und Bernd Schlömer von der Piratenpartei zum ersten mal aufeinander. Während der Diskussion antwortete Frau Roth auf die Frage, ob sie denn auch twittere mit “Nein, denn für mich ist es fast eine Menschenrechtsverletzung, immer nur mit 140 Zeichen zu kommunizieren”.&lt;/p&gt;
+&lt;p&gt;Auch wenn es Frau Roth in dieser Situation vermutlich gar nicht bewusst war, so hat sie dennoch eine sehr wichtige Erkenntnis formuliert die weit über Twitter und dessen Zeichenbegrenzung hinaus geht. Internet und Computer bieten eine Unmenge von neuen Möglichkeiten. Sie revolutionieren die Art wie wir kommunizieren, lernen und arbeiten. Wir müssen aber aufpassen wer diese Medien kontrolliert und damit die Regel aufstellt, nach denen wir in Zukunft diesen Tätigkeiten nachgehen. Denn mit der Kontrolle dieser neuen Medien erhält man auch die Entscheidungshoheit darüber, wer mit wem in welcher Form kommuniziert kann, was unser Computer können und nicht zuletzt auch über den Zugang zu unseren Daten. Im Fall von Twitter sind das die zitierten 140 Zeichen und egal wie sehr jemand will oder wie dringlich es erscheint eine ausführlichere Antwort zu formulieren, die Regeln stehen fest und lassen keine Ausnahme zu.&lt;/p&gt;
+&lt;p&gt;Beim lesen des Berichts ist mir auch ein Beispiel von Lawrence Lessig aus seinem Buch &lt;a href=&#34;http://www.code-is-law.org&#34; title=&#34;Code is Law&#34;&gt;“Code and other laws of Cyberspace”&lt;/a&gt; wieder eingefallen. Hier beschreibt er Chat-Räume bei AOL (American Online) die auf 23 Personen begrenzt sind. Aber warum genau 23? Warum nicht 22? Oder 24? Könnte die Anzahl der Teilnehmer nicht auch offen bleiben? Mit solchen Entscheidungen kann man sehr genau festlegen welche Möglichkeiten der Diskussion, der Teilhabe und der Verbreitung von Information möglich sind. Solche Entscheidungen können ein Werkzeug sehr mächtig und nützlich machen oder so stark einschränken, dass man es kaum noch sinnvoll nutzen kann. Die Macht die von der Möglichkeit ausgeht solche Regeln festzulegen ist enorm.&lt;/p&gt;
+&lt;p&gt;Unsere Kommunikation hängt heute immer mehr von Computern, dem Internet und damit in letzter Konsequenz von Software ab. Wer immer diese Software kontrolliert entscheidet über Zugang, Form und Möglichkeiten der Kommunikation. Wir als Gesellschaft sollten diese Kontrolle nicht einzelnen Unternehmen überlassen. Die Kontrolle über diese zentrale Infrastruktur der Informationsgesellschaft gehört in die Hände der Gesellschaft und wir sollten bei der Wahl unsere Werkzeuge sehr genau darauf achten wer diese eigentlich kontrolliert. Nur so können wir gesellschaftlichen Werte wie Chancengleichheit, Demokratie und auch die von Frau Roth richtig herangezogenen Menschenrechte im digitalen Zeitalter wahren. Dies ist keine graue Theorie, es gibt bereits Projekte die sich genau dies zum Ziel gesetzt haben, der Gesellschaft wieder die Kontrolle über ihr (digitales) Leben zurück zu geben. Angefangen von Computer-Systemen wie &lt;a href=&#34;http://www.gnu.org&#34;&gt;GNU/Linux&lt;/a&gt; über freie und dezentrale alternativen zu Twitter wie &lt;a href=&#34;http://www.status.net&#34;&gt;Status.Net&lt;/a&gt;, dezentralen und freien &lt;a href=&#34;http://www.socialswarm.net&#34;&gt;sozialen Netzwerken&lt;/a&gt;, bis hin zu freien sogenannten “Cloud” Lösungen, zum Beispiel in der Form von &lt;a href=&#34;http://www.owncloud.org&#34;&gt;ownCloud&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Wir haben die Möglichkeit und die Verantwortung uns die richtigen Werkzeuge auszuwählen, mit denen wir uns in der digitalen Welt bewegen. Ich bin fest davon überzeugt, dass wir unsere hart erkämpften Werte nur dann in das Informationszeitalter übertragen können wenn wir darauf achten, dass unsere Werkzeuge alle drei Anforderungen erfüllen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://fsfe.org/about/basics/freesoftware&#34;&gt;Freie Software&lt;/a&gt;, so dass jeder die Software verstehen, anwenden, teilen und anpassen kann.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://fsfe.org/activities/os/def&#34;&gt;Offene Standards&lt;/a&gt; zusammen mit dezentralen Strukturen um uns unabhängig miteinander zu vernetzen und auszutauschen&lt;/li&gt;
+&lt;li&gt;Die volle &lt;a href=&#34;http://userdatamanifesto.org/&#34;&gt;Kontrolle über unsere Daten&lt;/a&gt; die wir Online bereitstellen, teilen und archivieren&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Wenn wir alle zusammen darauf achten, dann kann sich Frau Roth zusammen mit uns allen ganz frei in der digitalen Welt bewegen, an Diskussionen und Entscheidungen teilnehmen und, um den Kreis zu schließen, dabei völlig frei entscheiden wie viel Zeichen sie dafür benötigt.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Rückblick auf den Augsburger Linux-Infotag 2012</title>
+      <link>https://schiessle.eu/de/articles/2012/03/26/ruckblick-auf-den-augsburger-linux-infotag-2012/</link>
+      <pubDate>Mon, 26 Mar 2012 17:54:33 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2012/03/26/ruckblick-auf-den-augsburger-linux-infotag-2012/</guid>
+      
+      <image>https://schiessle.eu/img//articles/augsburg.jpg</image>
+      
+      
+      
+      <category>augsburg</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>fsfe</category>
+      
+      
+      
+      <description>&lt;p&gt;Letztes Wochenende war es wieder so weit, der &lt;a href=&#34;http://www.luga.de/Aktionen/LIT-2012/&#34;&gt;“Augsburger Linux-Infotag”&lt;/a&gt; stand vor der Tür. Dank der Organisation von Rolf und Wolfgang war die &lt;a href=&#34;http://www.fsfe.org&#34;&gt;FSFE&lt;/a&gt; auch dieses Jahr wieder mit einem Stand vertreten. Auch durch die strategisch gute Position unseres Standes, ungefähr in der Mitte des Gangs direkt gegenüber den Räumen in denen die Vorträge statt fanden,  konnten wir uns über zahlreichen Besuch an unserem Stand zwischen den Vorträgen freuen.&lt;/p&gt;
+&lt;p&gt;&lt;figure class=&#34;image-box&#34;&gt;
+  &lt;img src=&#34;https://schiessle.eu/img/articles/augsburg-linux-info-tag-2012.png&#34;
+       alt=&#34;Ein paar Eindrücke vom Augsburger Linux Tag&#34;
+       &gt;
+  
+    &lt;figcaption&gt;Ein paar Eindrücke vom Augsburger Linux Tag&lt;/figcaption&gt;
+  
+&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Wie sich bereits in den letzten Wochen abzeichnete, war das Thema &lt;a title=&#34;Free Your Android&#34; href=&#34;http://www.FreeYourAndroid.org&#34; target=&#34;_blank&#34;&gt;“Free Your &lt;/a&gt;&lt;a title=&#34;Free Your Android&#34; href=&#34;http://www.FreeYourAndroid.org&#34; target=&#34;_blank&#34;&gt;Android”&lt;/a&gt; eines der meist diskutierten und gefragten Themen an unserem Stand. Viele Besucher waren daran interessiert, was sich hinter dem Slogan verbirgt, wie sie ihr Android befreien können bzw. auf was sie beim Kauf eines neuen Handys achten sollten um möglichst problemlos ein alternatives Android-System installieren zu können.&lt;/p&gt;
+&lt;p&gt;Neben dem Stand habe ich dieses Jahr einen Vortrag über die bevorstehenden Herausforderungen für die Freie Software Bewegung gehalten. Ziel des Vortrags war es neue Entwicklungen aufzuzeigen und Denk- bzw. Diskussionsanstöße zu geben, wie wir als Freie Software Gemeinschaft auf diese Herausforderungen reagieren können. Die Themen des Vortrags reichten von &lt;a href=&#34;https://www.fsf.org/campaigns/secure-boot-vs-restricted-boot/statement&#34;&gt;RestrictedBoot&lt;/a&gt; und der Frage “Wer entscheidet in Zukunft darüber, was wir auf unseren Computer installieren können?” über Cloud Computing und Verteilte soziale Netzwerke bis hin zu der Frage, wie wir mit der Herausforderungen umgehen, vor die uns neue Geräte wie Tablets und Smartphones stellen, die immer mehr den klassischen PC ablösen. Von den Tablets und Smartphones habe ich dann noch den Bogen zu Freier Software, eBooks und Tablets in der Schule gespannt und abschließend noch das Thema &lt;a href=&#34;https://fsfe.org/projects/os/os.html&#34;&gt;Offene Standards&lt;/a&gt; angesprochen, was so kurz vor den &lt;a title=&#34;Document Freedom Day&#34; href=&#34;http://www.documentfreedom.org&#34; target=&#34;_blank&#34;&gt;Document Freedom Day&lt;/a&gt; natürlich nicht unerwähnt bleiben konnte. Der Vortrag wurde mit großem Interesse aufgenommen. Die Themen &lt;a href=&#34;https://fsfe.org/projects/education/education.html&#34;&gt;Freie Software in Schulen&lt;/a&gt; und &lt;a href=&#34;http://www.socialswarm.org&#34;&gt;verteilten sozialen Netzwerke&lt;/a&gt; haben am meisten Zustimmung gefunden und für reichlich Diskussionsstoff im Anschluss an den Vortrag gesorgt.&lt;/p&gt;
+&lt;p&gt;Insgesamt war der Augsburger Linux-Infotag eine schöne Veranstaltung mit vielen interessanten Diskussionen, sowohl während meines Vortrags als auch an unserem Info-Stand. Für mehr Eindrücke von der Veranstaltung findet man &lt;a title=&#34;Weitere Bilder von Augsburger Linux-Infotag&#34; href=&#34;http://www.bildereintopf.de/index.php?r=gallery/picture&amp;id=195217#picture&#34; target=&#34;_blank&#34;&gt;hier&lt;/a&gt; weitere Bilder.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Fellowship Treffen Stuttgart – Freie Software in der Bildung</title>
+      <link>https://schiessle.eu/de/articles/2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/</link>
+      <pubDate>Sun, 31 Jan 2010 12:47:01 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/31/fellowship-treffen-stuttgart-freie-software-in-der-bildung/</guid>
+      
+      
+      
+      <category>education</category>
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;In den letzten Monaten gab es leider keine Treffen der &lt;a href=&#34;http://wiki.fsfe.org/groups/Stuttgart&#34;&gt;Fellowship-Gruppe Stuttgart&lt;/a&gt;. Das wollen wir im Jahr 2010 wieder ändern! Daher möchte wir euch am Donnerstag, den 11. Februar zum Fellowship-Treffen in Stuttgart einladen. Wir werden uns in &lt;a href=&#34;http://www.sophies-brauhaus.de&#34;&gt;Sophies Brauhaus&lt;/a&gt; ab 20 Uhr treffen.&lt;/p&gt;
+&lt;p&gt;An diesem Tag wird auch Thomas Jensch, Koordinator des &lt;a href=&#34;http://fsfe.org/projects/education&#34;&gt;Edu-Teams&lt;/a&gt; der &lt;a href=&#34;http://fsfe.org&#34;&gt;FSFE&lt;/a&gt;, anwesend sein. Thomas wird über den aktuellen Stand des Edu-Teams, geplante Aktivitäten und allgemein über &lt;a href=&#34;http://fsfe.org/about/basics/freesoftware&#34;&gt;Freie Software&lt;/a&gt; in der Bildung berichten. Wenn Ihr euch für das Thema interessiert oder schon selber Erfahrung mit Freier Software in der Bildung gesammelt habt, dann ist dieses Treffen genau das richtige für euch. Gerne dürft Ihr auch Freunde und Bekannte mitbringen die sich allgemein für Freie Software oder gezielt für Freie Software in der Bildung interessieren.&lt;/p&gt;
+&lt;p&gt;Wenn darüber hinaus noch etwas Zeit bleibt, dann würde ich die Gelegenheit gerne nutzen um mit euch über den Neustart eines regelmäßigen &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellowship&lt;/a&gt;-Treffen in Stuttgart zu sprechen. Was sind eure Interessen? Was erwartet bzw. erhofft Ihr euch von einem regelmäßigen Fellowship-Treffen in Stuttgart? usw.&lt;/p&gt;
+&lt;p&gt;Thomas und ich freuen uns schon darauf euch am Donnerstag, den 11. Februar in Stuttgart zu treffen.&lt;/p&gt;
+&lt;p&gt;Um einen ausreichend großen Tisch reservieren zu können, würde ich mich über eine kurze Rückmeldung freuen!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Freie Software – Mehr als nur ein Entwicklungsmodell</title>
+      <link>https://schiessle.eu/de/articles/2010/01/30/freie-software-mehr-als-nur-ein-entwicklungsmodell/</link>
+      <pubDate>Sat, 30 Jan 2010 21:41:55 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/30/freie-software-mehr-als-nur-ein-entwicklungsmodell/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;strong&gt;Freie Software – Mehr als nur ein Entwicklungsmodell&lt;/strong&gt;, dass war der Titel meines Vortrags auf der diesjährigen &lt;a href=&#34;http://www.stuttgart-open-fair.de/&#34;&gt;Stuttgart Open Fair&lt;/a&gt; (eine Parallelveranstaltung zum Weltsozialforum) im Rahmen des Workshops “Gemeingüter zwischen traditionellem Wissen und neuartigen Produktionsweisen”.&lt;/p&gt;
+&lt;p&gt;Der Workshop war gut besucht und es ergaben sich während und nach dem Vortrag noch interessante Diskussionen.
+Ich habe zum ersten mal einen anderen Ansatz versucht und meine Folien hauptsächlich mit Bildern gestaltet, welche das aktuelle Thema optisch unterstreichen sollten. Nach ersten Rückmeldungen kam dies Art der Präsentation und der Vortrag im allgemeinen gut an.&lt;/p&gt;
+&lt;p&gt;Da die Folien, durch weniger Text und mehr Bildern, diesmal nicht ganz so aussagekräftig sind, möchte ich an dieser Stelle eine kurze Zusammenfassung des Vortrags geben:&lt;/p&gt;
+&lt;p&gt;Angefangen habe ich mit der Freie-Software-Definition, um dem sehr gemischten Publikum eine kleine Einführung in Freie Software zu geben. Anschließend habe ich versucht zu veranschaulichen, wie sehr unser Leben heute von Software durchdrungen ist. Eine Interessante Zahl die ich in dem Zusammenhang aus einem Vortrag von &lt;a href=&#34;http://fsfe.org/about/greve/greve&#34;&gt;Georg Greve&lt;/a&gt; habe: Der Mensch interagiert im Durschnitt pro Tag 300 mal mit Software. Eine erstaunliche Zahl, wie ich finde.
+Ausgehend von der Erkenntnis, wie sehr unser Leben heute von Software durchdrungen ist und wie viele unserer täglichen Handlungen von Software abhängig sind habe ich gesellschaftlichen Implikationen von Software, wie Chancengleichheit und Demokratie, angeschnitten. Den Bereich Chancengleichheit habe ich auf zwei Arten veranschaulicht. Als erstes Beispiel diente Freie Software in der Bildung, durch dessen Einsatz alle Schüler die gleichen Chancen im Unterricht haben. Das zweite Beispiel bezog sich auf Entwicklungsländer, denen Freie Software die Möglichkeit bietet am Wissen der Industriestaaten zu lernen um eigenes Wissen und eine eigene Industrie aufzubauen. Zum Bereich Demokratie habe ich ausgeführt, wie Freie Software es ermöglicht die Regeln (“Gesetze”) der Informationsgesellschaft zu verstehen und diese als Gesellschaft zu kontrollieren und zu beeinflussen.&lt;/p&gt;
+&lt;p&gt;Abschließend wurden mögliche Entwicklungsmodelle, Geschäftsmodelle auf der Basis von Freier Software beschrieben.&lt;/p&gt;
+&lt;p&gt;Der Vortrag ging gut 30 Minuten und wurde von anregenden Diskussionen begleitet. Abschließend lässt sich sagen, dass es eine interessante Veranstaltung war, der Workshop hat sehr viel Spaß gemacht und das gemischte Publikum wirkte sehr interessiert.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>FSFE mit Theodor-Heuss-Medaille ausgezeichnet</title>
+      <link>https://schiessle.eu/de/articles/2010/01/26/fsfe-mit-theodor-heuss-medaille-ausgezeichnet/</link>
+      <pubDate>Tue, 26 Jan 2010 16:59:07 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2010/01/26/fsfe-mit-theodor-heuss-medaille-ausgezeichnet/</guid>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      
+      
+      <description>&lt;p&gt;Die überparteiliche &lt;a href=&#34;http://www.theodor-heuss-stiftung.de&#34;&gt;Theodor Heuss Stiftung&lt;/a&gt; wurde 1964 gegründet und trägt den Namen des ersten Bundespräsidenten der Bundesrepublik Deutschland. Die Stiftung vergibt seit ihrer Gründung alljährlich den Theodor Heuss Preis und die dem Preis ebenbürtigen Theodor Heuss Medaillen, um bürgerschaftliche Initiative und Zivilcourage zu fördern. Die Stiftung will damit “auf etwas hinweisen, was in unserer Demokratie getan und gestaltet werden muss, ohne dass es bereits vollendet ist” (Carl Friedrich v. Weizsäcker, 1965).&lt;/p&gt;
+&lt;p&gt;Dieses Jahr wurde die &lt;a href=&#34;http://www.fsfe.org&#34;&gt;Free Software Foundation Europe (FSFE)&lt;/a&gt; zusammen mit &lt;a href=&#34;http://www.oxfam.de&#34;&gt;Oxfam Deutschland&lt;/a&gt; mit der Theodor-Heuss-Medaille ausgezeichnet. Die Verleihung wird am 8. Mai in Stuttgart stattfinden.&lt;/p&gt;
+&lt;p&gt;Die Theodor Heuss Stiftung schreibt hierzu:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Die Theodor Heuss Medaillen 2010 gehen an die Free Software Foundation Europe e. V. (Düsseldorf) und an Oxfam Deutschland e.V. (Berlin), die sich durch neue Strategien der kooperativen Wertschöpfung und durch verantwortungsvolles Handeln für eine gerechtere Welt einsetzen.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;In der &lt;a href=&#34;http://fsfe.org/news/2010/news-20100126-01.de.html&#34;&gt;Pressemitteilung der FSFE&lt;/a&gt; sagt Karsten Gerloff: “Freie Software ist die unverzichtbare Komponente einer freiheitlichen Gesellschaft im digitalen Zeitalter. Sie sichert den gleichberechtigten Zugang aller Menschen zur Informationsgesellschaft” und zeigt sich hoch erfreut über die Auszeichnung. “Die Free Software Foundation Europe wurde im November 2000 von einer kleinen Gruppe von Menschen ins Leben gerufen, die ihrer Zeit voraus waren und unermüdlich und unter großem persönlichen Einsatz für ihren Erfolg gearbeitet haben. Insbesondere zu nennen sind hier der Initiator der FSFE, Georg Greve, der die FSFE unter erheblichem persönlichen Risiko gegründet und bis zum Juni 2009 aufgebaut und geleitet hat, sowie Mitgründer Bernhard Reiter, der das deutsche Team über lange Jahre zu einer der stärksten Gruppen für Freie Software in Europa gemacht hat.”, so der Präsident der FSFE.&lt;/p&gt;
+&lt;p&gt;Ich selbst bin mittlerweile seit 2005 ehrenamtlich für die FSFE aktiv. Angefangen als &lt;a href=&#34;http://wiki.fsfe.org/Fellows/schiessle&#34;&gt;Fellow&lt;/a&gt; und Übersetzer bis hin zur Mitgliedschaft im deutschen Team und seit einem guten Jahr im europäischen Kernteam. An Tagen wie diesen freue ich mich besonders über die Anerkennung, welche die FSFE mittlerweile aus vielen verschiedenen Richtungen erfährt. Dies alles wäre ohne den vielen &lt;a href=&#34;http://fsfe.org/about/team.de.html&#34;&gt;Menschen&lt;/a&gt;, &lt;a href=&#34;http://fellowship.fsfe.org&#34;&gt;Fellows&lt;/a&gt;, &lt;a href=&#34;http://fsfe.org/contribute/contribute.de.html&#34;&gt;Unterstützer&lt;/a&gt; und &lt;a href=&#34;http://fsfe.org/donate/thankgnus.de.html&#34;&gt;Spender&lt;/a&gt;, welche hinter der FSFE stehen nicht möglich.&lt;/p&gt;
+&lt;p&gt;Auch das Web- und Übersetzer-Team soll an dieser Stelle nicht unerwähnt bleiben, welches in den letzten Tagen hart gearbeitet hat um die Webseiten zu aktualisieren und die Pressemitteilung rechtzeitig zur Bekanntgabe der Auzeichnung in viele Sprachen übersetzt hat.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>English</category>
+        
+      
+      
+      	
+      <title>“Frühjahrsfestival zum Datenschutz” at Stuttgart</title>
+      <link>https://schiessle.eu/de/articles/2009/03/25/fruhjahrsfestival-zum-datenschutz-at-stuttgart/</link>
+      <pubDate>Wed, 25 Mar 2009 10:19:58 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2009/03/25/fruhjahrsfestival-zum-datenschutz-at-stuttgart/</guid>
+      
+      <image>https://schiessle.eu/img/fsfs.jpg</image>
+      
+      
+      
+      <category>cccs</category>
+      
+      <category>fsfe</category>
+      
+      <category>FreeSoftware</category>
+      
+      <category>privacy</category>
+      
+      <category>stuttgart</category>
+      
+      <category>slides</category>
+      
+      
+      
+      <description>&lt;p&gt;Today the &lt;a href=&#34;http://www5.stuttgart.de/stadtbuecherei/MeineDaten/&#34;&gt;“Frühjahrsfestival zum Datenschutz”&lt;/a&gt; (engl. “spring festival of privacy”) starts at the public library of Stuttgart. This will be a 4 day event from 25. to 28. March 2009.&lt;/p&gt;
+&lt;p&gt;Today the event will start at 19:30 with a speech by Padeluun, he is a member of the &lt;a href=&#34;http://www.bigbrotherawards.org/&#34;&gt;Big Brother Award&lt;/a&gt; panel in Germany and a chairman of the &lt;a href=&#34;http://www.foebud.org/&#34;&gt;FoeBuD e.V.&lt;/a&gt;, an association which works for civil rights and privacy. The title of his talk will be “Datenkraken. Die Kommunikationsgesellschaft und ihre Feinde” (engl: The communication-society and their enemies). Don’t miss it!&lt;/p&gt;
+&lt;p&gt;The next days there will be a lot of workshops for pupils, parents and teenagers and other interesting talks.&lt;/p&gt;
+&lt;p&gt;The last day (Saturday, 28. March) will be organised by the &lt;a href=&#34;http://www.cccs.de&#34;&gt;Chaos Computer Club Stuttgart (CCCS)&lt;/a&gt; with a lot of interesting &lt;a href=&#34;http://www.cccs.de/wiki/bin/view/Main/StadtBuecherei200903&#34;&gt;speeches&lt;/a&gt; and practical examples how to improve privacy. At 14:00 I will give a speech about “Freie Software und Datenschutz” (engl: Privacy and Free Software). This are the slides to my talk:&lt;/p&gt;
+&lt;p&gt;Don’t miss the event! I’m sure it will be great!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>25 Jahre GNU!</title>
+      <link>https://schiessle.eu/de/articles/2008/09/05/25-jahre-gnu/</link>
+      <pubDate>Fri, 05 Sep 2008 18:21:35 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2008/09/05/25-jahre-gnu/</guid>
+      
+      <image>https://schiessle.eu/img/gnus.jpg</image>
+      
+      
+      
+      <category>FreeSoftware</category>
+      
+      <category>gnu</category>
+      
+      
+      
+      <description>&lt;p&gt;&lt;a href=&#34;http://www.gnu.org/fry/happy-birthday-to-gnu.html&#34;&gt;&lt;img src=&#34;https://schiessle.eu/img/articles/25-years-gnu.png&#34; class=&#34;article-image&#34; style=&#34;float: right; width: 320px; padding: 20px&#34; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Dieses Jahr gibt es was zu feiern, &lt;a href=&#34;http://www.gnu.org&#34; title=&#34;The GNU Operating System&#34;&gt;GNU&lt;/a&gt; wird 25 Jahre alt und niemand geringeres als Stephen Fry hat die &lt;a href=&#34;http://www.gnu.org/fry/happy-birthday-to-gnu.html&#34; title=&#34;Happy Birthday GNU&#34;&gt;Geburtstagsrede&lt;/a&gt; gehalten.&lt;/p&gt;
+&lt;p&gt;Vor 25 Jahren begann alles, als sich Richard Stallman mit der zunehmenden Proprietarisierung von Software nicht abfinden wollte und sich entschloss ein vollständig freies Betriebssystem zu schreiben: GNU. Schnell fand er viele Mitstreiter und Anfang der 90er war das Betriebssystem so gut wie fertig. Es fehlte nur noch ein Kernel, dass Programm das für die Steuerung der Hardware zuständig ist. Hier kommt Linus Torvalds ins Spiel, der einen Kernel namens Linux schrieb und diesen als &lt;a href=&#34;http://www.fsfeurope.org/documents/freesoftware.de.html&#34; title=&#34;Was ist Freie Software?&#34;&gt;Freie Software&lt;/a&gt; unter der GPL veröffentlichte. Von diesem Tag an war es möglich, indem man GNU und Linux kombiniert (daher auch der Name &lt;a href=&#34;http://www.gnu.org/gnu/linux-and-gnu.de.html&#34; title=&#34;Warum GNU/Linux&#34;&gt;GNU/Linux&lt;/a&gt;),  ein vollständig freies Betriebssystem zu verwenden. Seitdem ist die Freie Software Gemeinschaft immer größer geworden und es sind in den letzten 25 Jahren viele großartige Projekte entstanden, die heute in vielen Bereichen gar nicht mehr wegzudenken sind.&lt;/p&gt;
+&lt;p&gt;Da bleibt mir nur noch zu sagen…&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Happy Birthday GNU!&lt;/strong&gt; Und auf die nächsten 25 Jahre!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      
+      
+      
+	<category>Deutsch</category>
+        
+          
+          
+        
+      
+      
+      	
+      <title>Vortrag an der Universität Stuttgart</title>
+      <link>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</link>
+      <pubDate>Thu, 31 Jan 2008 22:28:23 +0000</pubDate>
+      <author>Björn Schießle (bjoern@schiessle.org)</author>
+      <guid>https://schiessle.eu/de/articles/2008/01/31/vortrag-an-der-universitat-stuttgart/</guid>
+      
+      
+      
+      <category>fsfe</category>
+      
+      <category>stuttgart</category>
+      
+      <category>uni</category>
+      
+      
+      
+      <description>&lt;p&gt;Gestern (am 30. Januar 2008) habe ich an der Universität Stuttgart im Rahmen der &lt;a href=&#34;http://fachschaft.informatik.uni-stuttgart.de/studium/infmisc/index.php&#34;&gt;inf.misc&lt;/a&gt; Reihe einen Vortrag über Freie Software gehalten. Inf.misc ist ein Veranstaltung der Fachschaft Informatik und Softwaretechnik, die von Studenten für Studenten gehalten wird. Dabei geht es um Themen, die von offiziellen Veranstaltungen der Fakultät nicht gelehrt werden.&lt;/p&gt;
+&lt;p&gt;Thema des Vortrags war die Bedeutung von Software in der Informationsgesellschaft. Neben Freier Software im allgemeinen habe ich einen Überblick über die verschiedenen Lizenzmodelle in der Freien Software Welt gegeben und die 3. Version der GNU General Public License (GPL) sowie die &lt;a href=&#34;http://www.fsfeurope.org&#34;&gt;FSFE&lt;/a&gt; vorgestellt.&lt;/p&gt;
+&lt;p&gt;Die Folien des Vortrags können &lt;a href=&#34;http://www.schiessle.org/data/freie_software.pdf&#34;&gt;hier&lt;/a&gt; heruntergeladen werden.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

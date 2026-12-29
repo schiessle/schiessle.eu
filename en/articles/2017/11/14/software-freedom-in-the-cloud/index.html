@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="map[avatar:profile.jpg bio:Active in the Free Software movement since 1995.&lt;br&gt; Board member at FSFE.&lt;br&gt;Co-founder and Director Sales Engineering at Nextcloud.&lt;br&gt; email:bjoern@schiessle.org fediverse:@bjoern@social.schiessle.eu fediverseaccounts:[https://mastodon.social/@bjoern https://gruene.social/@bjoern https://social.schiessle.eu/@bjoern] firstname:Björn frontimage:frontimage.jpg lastname:Schießle name:Björn Schießle]" >
+    <meta name="description" content="My random thoughts about politics, society and technology">
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-32/favicon.png" sizes="32x32" />
+    <link rel="shortcut icon" type="image/x-icon" href="https://schiessle.eu/img/favicon-192/favicon.png" sizes="192x192" />
+    <title>Software freedom in the Cloud</title>
+    <meta name="generator" content="Hugo 0.172.4">
+    <link rel="stylesheet" type="text/css" href="/css/fonts.css" >
+    <link rel="stylesheet" type="text/css" href="/css/main.css" >
+    <link rel="stylesheet" type="text/css" href="/css/pages.css" >
+    <link rel="stylesheet" type="text/css" href="/css/blog.css" >
+    <link rel="stylesheet" type="text/css" href="/css/cards.css" >
+    <link rel="stylesheet" type="text/css" href="/css/projects.css" >
+    <link rel="stylesheet" type="text/css" href="/css/comments.css" >
+    <link rel="alternate" type="application/rss+xml" href="/en/articles/index.xml" title="Björn Schießle's Weblog">
+    <link rel="stylesheet" type="text/css" href="/3rdparty/fork-awesome/1.1.7/css/fork-awesome.min.css" >
+    
+
+    
+    <meta property="og:title" content="Software freedom in the Cloud">
+    <meta property="og:type" content="article" >
+    <meta property="og:url" content="https://schiessle.eu/en/articles/2017/11/14/software-freedom-in-the-cloud/">
+    <meta property="og:image" content="https://schiessle.eu/img/articles/cloud-in-your-hand.jpg">
+
+    <meta property="og:description" content="Software freedom in the Cloud">
+    <meta property="og:locale" content="en-US">
+    <meta name="fediverse:creator" content="@bjoern@social.schiessle.eu">
+    
+    <link rel="me" href="https://mastodon.social/@bjoern">
+    
+    <link rel="me" href="https://gruene.social/@bjoern">
+    
+    <link rel="me" href="https://social.schiessle.eu/@bjoern">
+    
+    
+  </head>
+
+  <body id="subpage" class="blogpage">
+    <div id="wrap">
+      
+          <div class = "nav-background">
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="https://schiessle.eu/en" class="logo">Björn<span>Schießle</span></a>
+            <ul class="nav-links">
+              
+                
+                  <li><a href="/en/articles/" rel="me" class="nav-link"    >Blog</a></li>
+                
+                  <li><a href="/en/presentations" rel="me" class="nav-link"    >Speaking</a></li>
+                
+                  <li><a href="/en/projects/" rel="me" class="nav-link"    >Projects</a></li>
+                
+                  <li><a href="/en/publications/" rel="me" class="nav-link"    >Publications</a></li>
+                
+                 
+              
+            </ul>
+            <button class="mobile-menu-btn">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    </div>
+
+      
+              
+                <img class="header-image" src="/img/articles/cloud-in-your-hand.jpg" title="By Lionel Abrial (Unsplash: https://unsplash.com/photos/0DosbK_etK8)" />
+              
+      <div class="container">
+        <div class="blog-title">
+          <h1>
+            <strong>Software freedom in the Cloud</strong>
+          </h1>
+        </div>
+        <div class="blog-meta">
+          <h4>
+           November 14, 2017  &#150; 9 minutes reading time
+          </h4>
+          <h4>
+            
+            <a class="article-tag green" href="/en/tags/freesoftware">FreeSoftware</a>
+            
+            <a class="article-tag green" href="/en/tags/cloud">cloud</a>
+            
+            <a class="article-tag green" href="/en/tags/saas">saas</a>
+            
+            <a class="article-tag green" href="/en/tags/freedom">freedom</a>
+            
+          </h4>
+        </div>
+        <div class="blogpost">
+              <p>What does software freedom actually means, in a world where more and more software no longer runs on our own computer but in the cloud? I keep thinking about this topic for quite some time and from time to time I run into some discussions about this topic. For example a few days ago at <a href="https://mastodon.social/@bjoern/98906420670923130">Mastodon</a>. Therefore I think it is time to write down my thoughts on this topic.</p>
+<p>Cloud is a huge marketing term which can actually mean a lot. In the context of this article cloud is meant as something quite similar to SaaS (software as a service). This article will use this terms interchangeable, because this are also the two terms the Free Software community uses to discuss this topic.</p>
+<h2 id="the-original-idea-of-software-freedom">The original idea of software freedom</h2>
+<p>At the beginning every software was free. In the 80s, when computer become widely used and people start to make software proprietary in order to maximise their profit, Richard Stallman come up with a incredible hack. He used copyright to reestablish software freedom by defining these four essential freedoms:</p>
+<ol>
+<li>The freedom to run the software for every purpose</li>
+<li>The freedom study how the program works and adapt it to your needs</li>
+<li>The freedom to distribute copies</li>
+<li>The freedom to distribute modified versions of the program</li>
+</ol>
+<p>Every software licensed in a way that grants the user this four freedoms is called Free Software. This are the basic rules to establish software freedom in the world of traditional computing, where the software runs on our own devices.</p>
+<p>Today almost no company can exist without using at least some Free Software. This huge success was possible due to a pragmatic move by Richard Stallman, driven by a vision on how a freedom respecting software world should look like. His idea was the starting point for a movement which come up with a complete new set of software licenses and various Free Software operating systems. It enabled people to continue to use computers in freedom.</p>
+<h2 id="saas-and-the-cloud">SaaS and the cloud</h2>
+<p>Today we no longer have just one computer. Instead we have many devices such as smart phones, tablets, laptops, smartwatches, small home servers, IoT devices and maybe still a desktop computer at our office. We want to access our data from all this devices and switch during work between the devices seamlessly. That&rsquo;s one of the main reasons why software as a service (SaaS) and the cloud became popular. Software which runs on a server and all the devices can connect to it. But of course this comes with a price, it means that we are relaying more and more on someones else computer instead of running the programs on our own computer. We lose control. This is not completely new, some of this solutions are quite old, others are rather new, some examples are mail servers, social networks, source code hosting platforms, file sharing services, platforms for collaborative work and many more. Many of this services are build with Free Software, but the software only runs on the server of the service provider and so the freedom never arrives at the user. The user stays helpless. We hand over the data to servers we don&rsquo;t control. We have no idea what happens to our data and for many services we have no way to get our data again out of the service. Even if we can export the data we are often helpless because without the software which runs the original service, we can&rsquo;t perform the same operations on our own servers.</p>
+<h2 id="we-cant-turn-back-the-time">We can&rsquo;t turn back the time</h2>
+<p>We can&rsquo;t stop the development of such services. History tells us that we can&rsquo;t stop technological progress, whether we like it or not. Telling people not to use it will not have any notable impact. Quite the opposite, we the Free Software movement would lose the reputation we build over the last decades and with it any influence. We would no longer be able to change things for the better. Think again what Richard Stallman did about thirty years ago. He grew up in a world where software was free by default. When computers become a mass market product more and more manufactures turned software into a proprietary product. Instead of developing the powerful idea of Free Software, Richard Stallman could have decided to no longer use this modern computers and ask people to follow him. But would have many people joined him? Would it have stopped the development? I don&rsquo;t think so. We would still have all the computers as we know them today, but without Free Software.</p>
+<p>That&rsquo;s why I strongly believe that, like thirty years ago, we need again a constructive and forward looking answer to the new challenges, brought to us by the cloud and SaaS. We, the Free Software community, need to be the driving force to lead this new way of computing into a way that respect the users freedom. Same as Richard Stallman did it back then by starting the Free Software movement. All this is done by people, so it&rsquo;s people like us who can influence it.</p>
+<p>Finding answers to this questions requires us to think in new directions. The software license is still the corner stone. Without the software being Free Software everything else is void. But being Free Software is by no means enough to establish freedom in the world of the cloud.</p>
+<h2 id="what-does-this-mean-to-software-freedom">What does this mean to software freedom?</h2>
+<p>Having a close look at cloud solutions, we realise that it contains most of the time two categories of software. Software that runs on the server itself and software served by the server but executed on the users computer, so called JavaScript.</p>
+<p>Following the principle of the well established definition of software freedom, the software distributed to the user needs to be Free Software. I would call this the necessary precondition. But by just looking at the license of the JavaScript code we are trying to solve today&rsquo;s problems with the tools of the past, completely ignoring that in the world of SaaS your computer is no longer the primary device. Getting the source code of the JavaScript under a Free Software license is nice but it is not enough to establish software freedom. The JavaScript is tightly connected to the software which runs of the server so users can&rsquo;t change it a lot without breaking the functionality of the service. Further, with each page reload the user gets again the original version of the JavaScript. This means that, with respect to the users freedom, access to the JavaScript code alone is insufficient. Free JavaScript has mainly two benefits: First, the user can study the code and learn how it works and second, maybe reuse parts of it in their own projects. But to establish real software freedom a service needs to fulfil more criteria.</p>
+<p>The user needs access to the whole software stack, both the software which runs on the server and the software which runs the browser. Without the right to use, study, share and improve the whole software stack, freedom will not be possible. That&rsquo;s why the <a href="https://www.gnu.org/licenses/agpl-3.0">GNU AGPLv3</a> is incredible important. Without going into too much details, the big difference is how the license defines the meaning of &ldquo;distribute&rdquo;. This term is critical to the Free Software definition. It defines at which point the rights to use, study, share and improve the software gets transferred to a user. Typically that happens when the user gets a copy of the software. But in the world of SaaS you no longer get a real copy of the software, you just use it over a network connection. The GNU AGPLv3 makes sure that this kind of usage already entitles you to get the source code. Only if both, the software which runs on the server and the software which runs on the browser is Free Software, users can start to consider exercising their freedom. Therefore my minimal definition of freedom respecting services would be that the whole software stack is Free Software.</p>
+<p>But I don&rsquo;t think we should stop here. We need more in order to drive innovation forward in a freedom respecting way. This is also important because various software projects already work on it. Telling them that these extra steps are only &ldquo;nice to have&rdquo; but not really important sends the wrong message.</p>
+<p>If the whole software stack is Free Software we achieved the minimum requirement to allow everyone to set up their own instance. But in order to avoid building many small islands we need to enable the instances to communicated with each other. A feature called federation. We see this already in the area of freedom respecting <a href="https://en.wikipedia.org/wiki/Distributed_social_network">social networks</a> or in the area of <a href="https://www.schiessle.org/articles/2016/07/04/history-and-future-of-cloud-federation/">file sync and share</a>. About a year ago I wrote an article, arguing that this is a feature needed for the <a href="https://www.schiessle.org/articles/2016/02/12/the-next-generation-of-code-hosting-platforms/">next generation code hosting platforms</a> as well. I&rsquo;m happy to see that GitLab started to look into exactly <a href="https://gitlab.com/gitlab-org/gitlab-ce/issues/4013">this</a>. Only if many small instances can communicate with each other, completely transparent for the user so that it feels like one big service, exercising your freedom to run your own server becomes really interesting. Think for a moment about the World Wide Web. If you browse the Internet it feels like one gigantic universe, the web. It doesn&rsquo;t matter if the page you navigate to is located at the same server or on a different ones, thousands of kilometres away from each other.</p>
+<p>If we reach the point where the technology is build and licensed in a way that people can decide freely where to run a particular service, there is one missing piece. We need a way to migrate from one server to another. Let&rsquo;s say you start using a service provided by someone but at some point you want to move to a different provider or decide to run your own server. In this case you need a way to export your data from the first server and import it to the new one. Ideally in a way which allows you to keep the connection to your friends and colleagues, in case of a service which provides collaboration or social features. Initiatives like the <a href="https://userdatamanifesto.org/">User Data Manifesto</a> thought already about it and gave some valuable answers.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>How do we achieve practical software freedom in the world of the cloud? In my opinion this are the corner stones:</p>
+<ol>
+<li>
+<p><em>Free Software</em>, the whole software stack, this means software which runs on the server and on the users browser, needs to be free. Only then people can exercise their freedom.</p>
+</li>
+<li>
+<p><em>Control</em>, people need to stay in control of their data and need to be able to export/import them in order to move.</p>
+</li>
+<li>
+<p><em>Federation</em>, being able to exercise your freedom to run your own instance of a service without creating small islands and losing the connection to your friends and colleagues.</p>
+</li>
+</ol>
+<p>This is my current state of thinking, with respect to this subject. I&rsquo;m happy to hear more opinions about this topic.</p>
+
+            
+
+
+        </div>
+      </div>
+      
+    </div>
+    
+    
+<div class="footer"></div>
+
+
+
+
+<script src="/js/menu.js"></script>
+
+
+
+
+    
+  </body>
+</html>
