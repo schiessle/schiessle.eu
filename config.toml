@@ -10,9 +10,9 @@ defaultContentLanguageInSubdir = true
   [languages.de]
     contentDir = 'content/de'
     disabled = false
-    languageCode = 'de-DE'
-    languageDirection = 'ltr'
-    languageName = 'de'
+    locale = 'de-DE'
+    direction = 'ltr'
+    label = 'de'
     title = 'Björn Schießle - I came for the code but stayed for the freedom'
     weight = 1
     [languages.de.params]
@@ -53,9 +53,9 @@ defaultContentLanguageInSubdir = true
   [languages.en]
     contentDir = 'content/en'
     disabled = false
-    languageCode = 'en-US'
-    languageDirection = 'ltr'
-    languageName = 'en'
+    locale = 'en-US'
+    direction = 'ltr'
+    label = 'en'
     title = 'Björn Schießle - I came for the code but stayed for the freedom'
     weight = 2
     [languages.en.params]
