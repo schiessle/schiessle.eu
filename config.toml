@@ -1,6 +1,6 @@
 baseurl = "https://schiessle.eu/"
 title = "Björn Schießle - I came for the code but stayed for the freedom"
-theme = "schiessle.eu-theme-2026"
+theme = "schiessle.eu-theme"
 copyright = "Creative Commons Attribution-ShareAlike 4.0 International License."
 
 defaultContentLanguage = 'en'
