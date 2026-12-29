@@ -33,6 +33,11 @@ defaultContentLanguageInSubdir = true
       identifier = "speaking"
       url = "/de/presentations"
     [[languages.de.menu.main]]
+      name = "Projekte"
+      identifier = "projects"
+      weight = 150
+      url = "/de/projects/"
+    [[languages.de.menu.main]]
       name = "Veröffentlichungen"
       identifier = "publications"
       weight = 200
@@ -71,6 +76,11 @@ defaultContentLanguageInSubdir = true
       identifier = "speaking"
       url = "/en/presentations"
     [[languages.en.menu.main]]
+      name = "Projects"
+      identifier = "projects"
+      weight = 150
+      url = "/en/projects/"
+    [[languages.en.menu.main]]
       name = "Publications"
       identifier = "publications"
       weight = 200
@@ -95,6 +105,9 @@ articles = "/articles/:year/:month/:day/:slug"
 
 [params]
   blogHeaderImage = "writing.jpg"
+  # Lists with up to this many entries are shown as wide cards below each
+  # other, longer lists as a grid (see the README of the theme)
+  cardsWideMax = 5
   #custom_css = ['css/custom.css', 'css/mastodon-timeline.min.css']
   #custom_js  = ['js/mastodon-timeline.umd.js', 'js/embed-mastodon.js']
 
